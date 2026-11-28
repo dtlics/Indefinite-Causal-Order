@@ -1,0 +1,132 @@
+\section{Adaptive ordinary bound for fresh pairs}
+\label{sec:pair-proof}
+\paragraph{One-pair converse.}
+Let $H$ be the shared-frame experiment and $J$ the independent-frame
+experiment. Write $\mathrm{TV}_{\rm ord}$ for the supremum difference of
+binary acceptance probabilities over ordinary testers, equivalently the
+largest achievable output trace distance. We obtain
+\begin{equation}
+ \mathrm{TV}_{\rm ord}(H,J)\le \beta_d
+ =\frac{5d^2+9d+2}{2d(d+2)(d+3)}<\frac{5}{2d}.
+ \label{eq:fresh-beta}
+\end{equation}
+The constant is an upper bound. The proof uses the unnormalized Choi
+convention with legs $(1,2,3,4)=(A_{\rm in},A_{\rm out},B_{\rm in},B_{\rm out})$.
+Let $W_H=\mathbb E[J(\Delta_U)\otimes J(\Delta_U)]$ and
+$W_J=\mathbb E[J(\Delta_U)]^{\otimes2}$. Here $J(\Phi)$ denotes the
+Choi matrix of a channel. Under partial transpose $\Gamma$ on legs $1,3$,
+each Choi copy becomes $\sum_i P_i^U\otimes P_i^U$.
+Set $K=\sum_{ij}|i i j j\rangle\langle i i j j|$.
+Thus $W_H^\Gamma$ is the $U^{\otimes4}$ Haar twirl of $K$, while
+\[
+ W_J^\Gamma=\frac{(I+V_{(12)})(I+V_{(34)})}{(d+1)^2}.
+\]
+Here $V_\pi$ permutes tensor factors according to $\pi\in S_4$.
+
+By Schur--Weyl duality the twirl belongs to the span of the permutation
+operators. Both moments are invariant under left and right multiplication
+by $G=\langle (12),(34)\rangle$. The permutations are linearly independent
+for $d\ge4$ (apply them to a tensor of four distinct basis elements).
+Consequently $(W_H-W_J)^\Gamma=\sum_\pi c_{j(\pi)}V_\pi$, with one
+coefficient per double coset, indexed by
+$j(\pi)=|\pi(\{1,2\})\cap\{3,4\}|\in\{0,1,2\}$.
+For representatives $\sigma=e,(23),(13)(24)$, taking traces against
+$V_\sigma$ gives $d^2,d,d$ for the shared term, since a permutation mixing the
+two blocks fixes $|i i j j\rangle$ only for $i=j$. For the independent
+term the corresponding traces are $d^2,d,2d/(d+1)$. Summing
+$\mathrm{Tr}(V_\sigma V_\pi)=d^{\#\mathrm{cycles}(\sigma\pi)}$ over each
+class and dividing by $d(d+1)$ gives
+\[
+\begin{pmatrix}
+d(d+1)&4(d+1)&2\\
+d+1&d^2+3d+4&d+1\\
+2&4(d+1)&d(d+1)
+\end{pmatrix}
+\begin{pmatrix}c_0\\c_1\\c_2\end{pmatrix}
+=\begin{pmatrix}0\\0\\(d-1)/(d+1)^2\end{pmatrix}.
+\]
+Its solution is
+\[
+ c_0=\frac{2}{d(d+1)^2(d+2)(d+3)},\qquad
+ c_1=\frac{-1}{d(d+1)(d+2)(d+3)},\qquad
+ c_2=\frac{1}{d(d+1)(d+3)}.
+\]
+
+Let $T_+,T_-\ge0$ be a binary tester and $D=T_++T_-$.
+Ordinary causality gives $D=\Xi_{123}\otimes I_4$,
+$\mathrm{Tr}_3\Xi=\rho_1\otimes I_2$, $\mathrm{Tr}\rho=1$, with
+$\Xi,\rho\ge0$ (the \href{https://arxiv.org/abs/0904.4483}{two-slot
+tester normalization}). In particular $\mathrm{Tr} D=d^2$.
+To bound $\mathrm{Tr}[(T_+-T_-)V_\pi^\Gamma]$, draw the permutation wire
+from input leg $k$ to output leg $\pi(k)$. Transposing the odd legs turns
+each odd-to-even wire into a ket Bell pair and each even-to-odd wire into
+a bra Bell pair. Let $m$ be the number of pairs on each side. In indices,
+the original factor $\delta_{y_{\pi(k)},x_k}$ becomes
+$\delta_{y_{\pi(k)},y_k}$ when $k$ is odd and $\pi(k)$ even, or
+$\delta_{x_{\pi(k)},x_k}$ in the reverse case. The other deltas rearrange
+the free indices. With normalized Bell vectors this means
+$V_\pi^\Gamma$ is $d^m$ times a partial isometry with initial and final
+projectors $P_R,P_L$ given by the respective Bell links, and identity on
+all free legs. Hilbert--Schmidt Cauchy--Schwarz bounds each outcome term
+by $d^m\sqrt{\mathrm{Tr}(T_\pm P_R)\mathrm{Tr}(T_\pm P_L)}$.
+Summing the two bounds and applying Cauchy--Schwarz once more gives
+\[
+ |\mathrm{Tr}[(T_+-T_-)V_\pi^\Gamma]|
+ \le d^m\sqrt{\mathrm{Tr}(D P_R)\,\mathrm{Tr}(D P_L)} .
+\]
+
+Write $P_{ab}$ for a normalized Bell projector on legs $a,b$ with
+identity elsewhere. For a single link touching leg 4,
+$\mathrm{Tr}(D P_{a4})=\mathrm{Tr}\Xi/d=1$. For the link $12$ it
+equals $d\,\mathrm{Tr}[(\rho_1\otimes I_2)P_{12}]=1$. For the
+remaining link $23$, use $\mathrm{Tr}(D P_{23})\le d^2$.
+For two disjoint links, tracing leg 4 gives
+$\mathrm{Tr}(D P_{12}P_{34})=d^{-2}$ and
+$\mathrm{Tr}(D P_{14}P_{23})\le1$. These rules give the following
+multiplicities among the 24 permutations. The columns count terms with
+the indicated contraction bound.
+\[
+\begin{array}{c|rrrr|l}
+ j & 1 & d & d^2 & d^3 & \text{sum of bounds}\\ \hline
+ 0 & 1 & 2 & 1 & 0 & (d+1)^2\\
+ 1 & 0 & 9 & 6 & 1 & d(d+3)^2\\
+ 2 & 0 & 0 & 4 & 0 & 4d^2
+\end{array}
+\]
+The unique $d^3$ term is $(23)$, whose bra and ket both have the $23$
+link. Multiplying the final column by $|c_j|$ and summing gives
+$2\beta_d$. Since $\mathrm{Tr}[D(W_H-W_J)]=0$, the acceptance-probability
+difference is half the signed expectation. This proves
+(\ref{eq:fresh-beta}) for arbitrary memory and final measurements.
+
+\paragraph{Several pairs and a matching ordinary strategy.}
+The two-slot moment is $W_r=rW_H+(1-r)W_J$. To compare two values
+on $n$ independent pairs, replace one pair at a time. In each hybrid,
+all other pairs and their disorder are independent of the selected pair.
+They can be sampled and implemented internally as auxiliary operations
+of a two-slot tester, even if the algorithm interleaves their contacts.
+The law is exchange symmetric, so classical choice of which member to
+visit first obeys the same bound. Unused slots may be discarded.
+The triangle inequality gives complete output trace distance at most
+$n|r_1-r_0|\beta_d$. A balanced test with error at most $\delta<1/2$
+must therefore use at least $(1-2\delta)/(|r_1-r_0|\beta_d)$ pairs.
+
+For achievability an ordinary experiment sends half a maximally entangled
+pair through both measurements in sequence and tests return to the
+initial Bell state. Under $H$, $\Delta_U^2=\Delta_U$, giving Bell
+return probability $1/d$. Under $J$, the average serial channel is
+$\Lambda^2$, where $\Lambda(X)=(X+\mathrm{Tr}(X)I)/(d+1)$, giving
+probability $2/[d(d+1)]$. Thus the mean is
+\[
+ p_{\rm ord}(r)=\frac{2+r(d-1)}{d(d+1)} .
+\]
+The sample mean, thresholded between the two hypotheses, has variance
+at most $1/(dn)$ and mean gap $|r_1-r_0|(d-1)/[d(d+1)]$.
+Chebyshev's inequality gives any fixed error with
+$O(d/|r_1-r_0|^2)$ pairs, matching the dimension dependence of the
+converse. The bounds do not establish the optimal dependence on a
+shrinking gap. At known $L>0$, the length $\ell=-L/\log r$ is locally
+identifiable for $0<r<1$. Inferring a law for an actual sample requires
+several separations and a common noise model. Repeated visits to the
+same realization or access to its records would define a different
+experimental resource.

@@ -1,0 +1,7 @@
+finite-angle-0.5-0.95-r0.25-fp0.05.json all coefficients certified; uniform gain >= 1.06506624
+finite-angle-0.7-0.9-r0.25-fp0.05.json all coefficients certified; uniform gain >= 1.11718965
+finite-r0.25-x0.8-fp0.05.json ordinary <= 792373600513/6000000000000 switch 498021133/3276800000 gain >= 1.15085097
+finite-r0.5-x0.8-fp0.05.json ordinary <= 19309392091/200000000000 switch 1260973/12800000 gain >= 1.02036890
+finite-rectangle-0-0.4-x0.8-fp0.05.json all coefficients certified; uniform gain >= 1.08401947
+finite-rectangle-0-0.5-x0.8-fp0.05.json all coefficients certified; uniform gain >= 1.02005035
+finite-rectangle-0-0.75-x0.8-fp0.json all coefficients certified; uniform gain >= 1.06764126

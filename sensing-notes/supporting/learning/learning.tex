@@ -1,0 +1,15 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.9in]{geometry}
+\usepackage{amsmath,amssymb,microtype,xcolor}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\setlength{\emergencystretch}{2em}
+\title{Learning complete waveforms through hidden Weyl pairs}
+\author{Technical research note}
+\date{}
+\begin{document}
+\maketitle
+\noindent A stochastic kick source encodes a field in its sign probability. A deterministic source encodes a waveform in its commutator phase. The first permits ordinary sampling after one switched interrogation. The second permits coherent accumulation through time. Both expose the same kind of hidden gates to the ordinary learner. The three sections give precision bounds, a fixed-order receiver that can exploit temporal quantum memory, and a chronological algorithm that reads all signed coefficients of a deterministic grid waveform. The lower bounds assume independent private frames and one pass per port. Each packet has two constituent gate calls.
+\input{stochastic-learning}
+\input{ordinary-power}
+\input{coherent/grid}
+\end{document}

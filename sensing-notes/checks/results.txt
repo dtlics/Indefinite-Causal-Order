@@ -1,0 +1,2634 @@
+Python 3.12.14.  281 checks.
+
+PASS  01-waveforms/check_ac_jump_current.py
+    SHA-256 db45fb35fd8c12cd0fcdef0992778a168b29db7d71dc875942f17f1e37aaf468
+    phase 0 degrees, ideal 0.578592675, lossy 0.563660067, direct count 0.674189320, ordinary upper 0.554727430
+    resolved transitions, ideal 0.593140214, lossy 0.575443573, ordinary upper 0.564982785
+    phase 20 degrees, ideal 0.574082474, lossy 0.560006804, direct count 0.663970913, ordinary upper 0.554727430
+    resolved transitions, ideal 0.587590585, lossy 0.570948374, ordinary upper 0.564982785
+
+PASS  01-waveforms/check_continuous_force_window.py
+    SHA-256 b022bce4b92ce3e6acf832da83a0a5eb40f912e28388eadfbc2339ea3c00aaeb
+    x=0.04: single-shot hits vacuum=0.03921056, centered switch=0.11305330, optimum Fock=0.11453645
+    x=0.25: single-shot hits vacuum=0.22119922, centered switch=0.52341645, optimum Fock=0.56192456
+    x=1.00: single-shot hits vacuum=0.63212056, centered switch=0.88911190, optimum Fock=1.00000000
+    detuning*T/pi=-1: plain=0.63661977, midpoint rotation=0.00000000
+    detuning*T/pi=+1: plain=0.63661977, midpoint rotation=0.90031632
+    Exact rational energy certificates, Weyl paths, and frequency-filter tests passed.
+
+PASS  01-waveforms/check_director_frequency_precision.py
+    SHA-256 a20d42b1cd3978fdf055ea1949fd929977e7598eaabf6bbbab19890070c3b6bc
+    150 conditional correct >= 0.7234331139580257 0.7255393007551252 ordinary <= 0.716490552494862 excluded ordinary pairs 160
+    100 conditional correct >= 0.831587700764908 0.6573515960564457 ordinary <= 0.7300576246686725 excluded ordinary pairs 114
+    switched information / all-lag ordinary ceiling 1.2567752466845243
+    continuous band MSE switch <= 0.00020199812155999552 ordinary >= 0.00022759719376402922
+
+PASS  01-waveforms/check_director_line_recurrences.py
+    SHA-256 a828c125176e3572c4119ecc7cc685b5701e06f6b9639689ea5b75a2a5015f8b
+    q=3/4, switch: 0.055787740
+    q=3/4, ordinary: 0.017651590
+    q=3/4, coherent forward upper: 0.018983328
+    q=2/3, switch: 0.034828012
+    q=2/3, ordinary: 0.011019801
+    q=2/3, coherent forward upper: 0.011019801
+
+PASS  01-waveforms/check_finite_director_pulses.py
+    SHA-256 3432cefb951c14e39145d3aa705216b0432ad8f345a1ce66316f783da762ff8b
+    All k in [0, .40]: switched power > 0.061052116, ordinary power < 0.058860583, null 0.0016875
+    All k in [0, .25], adjustable pulse area: ordinary < 0.057713779
+    All k in [0, .25], coherent positive gains: ordinary < 0.059430114
+
+PASS  01-waveforms/check_frequency_tracking.py
+    SHA-256 80ea96ae3a5d48e25698965972a7dcc2bc0a27e39ecb8aa1bd3c68d365fff7d3
+    128 modes: switch RMS <= 0.231083942; ordinary RMS >= 0.348549239; ramp endpoint 0.470277638
+    With dead time .75/D each interval: switch RMS <= 0.342063675
+    Reference supplied on 7.5% of committed captures: ordinary floor 0.233525112
+    Unknown linewidth and visibility: switch <= 0.434609974; ordinary >= 0.553287428
+
+PASS  01-waveforms/check_global_frequency.py
+    SHA-256 36144dbb34360127a9603b19c388e52bff23cbacad0c0e8931f60787156556bc
+    Global RMS 0.1D: 2179 switch pairs, 1089.5/D versus >= 5768.345318/D
+    All wrap branches correct for tested widths and every tested extreme angular error sequence.
+
+PASS  01-waveforms/check_held_bispectrum.py
+    SHA-256 87f08810f026d3654df65d0588f988128c9395b2c8a7984e58e367444abe2813
+    15 blocks, 240 triplets: error [0.0557404773,0.0557404971]
+    16 blocks, 256 triplets: error [0.0499858905,0.0499859093]
+    17 blocks, 272 triplets: error [0.0448740455,0.0448740633]
+    d=16, ideal definite order needs at least 370 equal-time opportunities
+    d=24, ideal definite order needs at least 400 equal-time opportunities
+
+PASS  01-waveforms/check_locating_director_lines.py
+    SHA-256 46f629e397530cc6bfaea2d7b6b32832fc6de40ebea198b20be4c5b10031d6ed
+    2:1 prior decisional success 0.7054571940104166 ordinary bound 0.6946131847027388
+    3 bands correct worst case >= 0.11478601575945457 wrong <= 0.0011761875 ordinary correct <= 0.09513290399932786
+    3 finite intervals 0.10888336812394572 0.0015227014428437523 0.09735974996997479
+    20-pair binary power 0.5039929311722429 false label 0.0003730588768257326 ; 29 ordinary excluded 0.7189429741750654 > 0.7178773098
+
+PASS  01-waveforms/check_locating_interactions.py
+    SHA-256 a241c1ad3c04dbd5cfa614d667b0b60de8703debc3bdf0578f12f895d2dfb897
+    Switched success: 71 = 0.664417485511; 72 = 0.671018285312
+    d=16: D4=0.000016670488221228, Holevo upper=0.000016421089516423, ordinary >= 130401
+    d=64: D4=5.0118136979741e-8, Holevo upper=4.9369675293450e-8, ordinary >= 43373265
+
+PASS  01-waveforms/check_phase_cycled_parity.py
+    SHA-256 f55158dc7898b32561d39b000d97203e13527aec995c6668348bb16fb59b6969
+    gain 1, 95% sign decision: 2215 source triplets, error 0.049963893
+    gain 2, 95% sign decision: 110 source triplets, error 0.049410306
+
+PASS  01-waveforms/check_phase_diffusion.py
+    SHA-256 2a23225b2e41bb108b07cecc20a0423236098165837e380003c0e2870dbfc6f2
+    Line center: success 0.802279258 in 30.5/D; ordinary >= 106.007981/D
+    Flag-aware votes: 0.801927193 in 24.5/D, including every attempt.
+    Line shape: success (0.8034180296108504, 0.8232939768794566) in 17 t0; ordinary >= 25.600000 t0
+    Local line-center information per unit exposure ratio >= 7.628348
+    Tracer example: 12.25 versus >= 53.004 s.
+    Localization threshold 0.6319 um; rates 0.2384, 0.9259
+
+PASS  01-waveforms/check_precessing_noise_director.py
+    SHA-256 df7535fb48942cd3a440f87d05aeb2ad6deedf2c4fe85f8c15bb8a442637aa37
+    octave switch >= 0.09170755004882812 ordinary <= 0.061865541651671095 false alarm 0.0016875
+    32 bins switch >= 0.06357628440856934 ordinary <= 0.04305990363552388 false alarm 0.0016875
+    32:1 continuum switch >= 0.06170086669921875 ordinary <= 0.04305990363552388 false alarm 0.0016875
+    half-line switch >= 0.06170086669921875 ordinary <= 0.0418061944344474 false alarm 0.0016875
+    27 octave shots: null alarm 0.0005035966014530226 worst power 0.5082427639076631 29 ordinary excluded; cos lower 0.7189429741750654
+
+PASS  01-waveforms/check_repeatable_chirp.py
+    SHA-256 3910df6b7e33ac7f4a74ae61c22d38351d67b3d12579801fa6100b2f3da668c4
+    Four-point chirp on a 1.5-unit replay:
+      two masked switched intervals: bias 0.1842632854; 21 blocks; success 0.8056363454; 42 pairs; 84 encounters
+      four released coherent endpoints: bias 0.1492532612; 31 blocks; success 0.8002374642; 124 pairs; 248 encounters
+      four released phase-cycled endpoints: bias 0.0186566577; 2035 blocks; success 0.8000491104; 8140 pairs; 16280 encounters
+      switched charged exposure 21.0; elapsed replay span 31.5; released coherent/classical spans 46.5/3052.5 before preparation/read time
+      common budget of 248 one-photon encounters (fair ties):
+        masked switch: 62 blocks; success 0.9275199108
+        released coherent: 31 blocks; success 0.8002374642
+        released phase-cycled: 31 blocks; success 0.5417033693
+      masked ordinary lower bounds: T >= 106.00798132; replays >= 213; pairs >= 328 (encounters >= 656)
+      ramp-specific bound: lag 0.350228850, kernel 0.071025996864, pairs >= 747 (encounters >= 1494)
+    Single interval with known carrier, D=kappa=1, t=1:
+      masked switched interval: bias 0.1587337193; 29 blocks; success 0.8072285941; 29 pairs; 58 encounters
+      masked ordinary lower bounds: T >= 106.00798132; replays >= 319; pairs >= 328 (encounters >= 656)
+      ramp-specific bound: lag 0.416599029, kernel 0.083635949826, pairs >= 634 (encounters >= 1268)
+
+PASS  01-waveforms/check_spectral_doublets.py
+    SHA-256 1cf48971fe8b0283dc25959df23aa96d24c52668d7fd912ebf27da4e89156baf
+    Weak field, 1189 two-kick bursts: errors 0.330306, 0.332933; ordinary lower bound 924,064; parity information fraction 0.0005042946.
+    Dark sign, gap*T=0.40: p=0.009966711; information fractions [0.000946746, 0.001008081]; 110 switched; >= 11,723 ordinary.
+
+PASS  01-waveforms/check_transient_false_alarms.py
+    SHA-256 82f89dd10eca217f3e4c0a5cc412105172608b498c8eee608f6e563383b5ed6b
+    d=128, K=5: tilted=7.5898, Gaussian=12.7430, Bures=259.5869, r=2.4369, w^2=3.3655
+    d=128, K=100: tilted=12.9715, Gaussian=22.3217, Bures=301.2508, r=2.4014, w^2=3.3998
+    d=128, K=1000000: tilted=29.5282, Gaussian=51.7944, Bures=313.6725, r=2.3668, w^2=3.4343
+    d=128, K=1000000000000000000000000000000: tilted=128.8896, Gaussian=228.6329, Bures=313.7992, r=2.3331, w^2=3.4689
+    d=1024, K=5: tilted=15.9724, Gaussian=12.7430, Bures=2076.6952, r=2.0253, w^2=6.9305
+    d=1024, K=100: tilted=27.4771, Gaussian=22.3217, Bures=2410.0066, r=1.9753, w^2=7.1364
+    d=1024, K=1000000: tilted=62.8901, Gaussian=51.7944, Bures=2509.3800, r=1.9512, w^2=7.2403
+    d=1024, K=1000000000000000000000000000000: tilted=275.4507, Gaussian=228.6329, Bures=2510.3939, r=1.9277, w^2=7.3448
+    d=1000000, K=5: tilted=227.1725, Gaussian=12.7430, Bures=2028022.6635, r=1.4550, w^2=158.8565
+    d=1000000, K=100: tilted=402.8310, Gaussian=22.3217, Bures=2353522.0875, r=1.4221, w^2=170.1097
+    d=1000000, K=1000000: tilted=945.5013, Gaussian=51.7944, Bures=2450566.4027, r=1.4015, w^2=177.7296
+    d=1000000, K=1000000000000000000000000000000: tilted=4206.8714, Gaussian=228.6329, Bures=2451556.5666, r=1.3867, w^2=183.4953
+
+PASS  01-waveforms/check_transient_monitor.py
+    SHA-256 04ba24d078a8376df60f531747107d6059989c8c36c4b0ab4e78afe85316839d
+    Longest all-null watch: 2000 paid half-linewidth bins.
+    Rule: deterministic reflected-walk threshold 26.
+    Null probability of an alarm in envelope [0.040271232458, 0.040271232497]
+    Worst grid-aligned timely detection in envelope [0.801766438344, 0.801766438347]
+    Minimizing grid onset 0, fully shifted bins 282
+    Continuous-time guard: pulse duration 141.5/D.
+    h=26, persistent signal, mean attempts [211.03368, 211.03369] mean exposure 105.51684/D
+    h=26, null, mean attempts [45278.82934, 45278.82935] mean exposure 22639.41467/D
+    h=30, persistent signal, mean attempts [248.03961, 248.03962] mean exposure 124.01981/D
+    h=30, null, mean attempts [134788.68181, 134788.68182] mean exposure 67394.34091/D
+    Any committed delay: worst timely power at d=128 <= 0.54262747
+    Any committed delay: worst timely power at d=1024 <= 0.11595365
+    Four disjoint windows require length >= 253.50298928
+    Fixed rhythm: worst conditional ordinary mean delay >= 253.38046607
+    Unwrapped phase, width 70: false <= 0.03779714, timely >= 0.84385774
+    Even a full phase record needs length >= 13.81738085
+    Unknown sign, L=200/D: false <= 0.04166104, timely >= 0.82766570
+
+PASS  01-waveforms/check_wilson_bispectrum.py
+    SHA-256 4c381fd70cc64065a98f8f180035a7210485775e945510ce9df96c640342485f
+    a=0.5: C=0.028439379 C_jitter=0.026749752; ideal 3,345 noisy 12,293 noisy+jitter 13,895; d=8 stationary necessary 485,301,733
+    a=0.6: C=0.047132014 C_jitter=0.044331872; ideal 1,217 noisy 4,475 noisy+jitter 5,058; d=8 stationary necessary 176,619,281
+    a=0.7: C=0.071219147 C_jitter=0.066988122; ideal 533 noisy 1,959 noisy+jitter 2,215; d=8 stationary necessary 77,287,366
+    fixed spatial order, dimension 8 minimum launch triplets 361590
+    fixed spatial order, dimension 16 minimum launch triplets 5160465
+    ordinary sign-only and broadband cube 9 11 129
+    routed coupled-versus-independent, simultaneous per-class 95% guarantee 19630
+    stationary, repeated source phase, all three heralds 0.6117403801864992 consecutive errors 0.05008243575972499 0.04999614321082049 independent source holds 984 launched triplets 118080
+    unflagged held-block fraction 0.05 triplets 47066520
+    unflagged held-block fraction 0.1 triplets 11798160
+
+PASS  01-waveforms/check_wilson_ringdown.py
+    SHA-256 ee8f7636752f3a95255beb1908d41fd6500b2f65e16bb7ecc233f9a06b136b05
+    52 six-visit records, 312 packets: each sign error <= 0.047962479
+    31 six-sample records, 186 packets: each sign error <= 0.047270968
+    67 peak-only records, 67 packets: each sign error <= 0.049673691
+    20% survival, 1236 six-bin launches: each sign error <= 0.049591463
+    5% survival, 1100 peak-only launches: each sign error <= 0.048613105
+    577 records (fixed grid) or packets (best time), as applicable: distance <= 0.899817733
+    1283 records (fixed grid) or packets (best time), as applicable: distance <= 0.899814187
+    114 peak-only records, 114 packets: each sign error <= 0.049489470
+
+PASS  01-waveforms/check_wilson_spectrum.py
+    SHA-256 7a869771ee5434ac384c13110dbfdecdb037584ec04c4f9ba69a542141037b3d
+    grid ideal-gate certificate 17182 finite-gate N 17500 decision threshold 380.041776 margin 5.630725
+    presence ideal-gate certificate 18386 finite-gate N 18500 decision threshold 403.792855 margin 1.929814
+    location ideal-gate certificate 65880 finite-gate N 66000 decision threshold 1761.789671 margin 1.129851
+    uncalibrated static bias grid ideal-gate certificate 26555 finite-gate N 27000 decision threshold 527.682809 margin 6.330643
+    uncalibrated static bias presence ideal-gate certificate 25225 finite-gate N 25500 decision threshold 474.557575 margin 3.985112
+    fixed ideal: free, predetermined, completed 32100 64199 33960
+    stationary presence, elementary / phase-integrated 270907 271020
+    stationary presence, uniformly timed line mixture bound 329541
+    frequency identification, completed fixed / stationary Fano 14281 158756
+    gate attenuation at band edge 6.254861661947331e-08
+
+PASS  02-open-systems/check_central_charge.py
+    SHA-256 4e01001d7ac2055be39c8fd279eba877a34e63541ea3b1d0602c0df6657d1408
+    Matched charge dimensions, chronological spectra and covariant 2/q readout checked for q=2,3,4,5,6,8. Two-order pinching identity checked with a meter.
+    Optimal ordinary minimum for equal-prior 80%: 1768 independent specimens
+      1767: 0.7999589584
+      1768: 0.8000536636
+    Switched 21 specimens: (0.8098813039332492, 0.8007898675530614); local information ratio 86.082342
+    Unknown angle: ordinary calibration fraction 0.489959, information 1.052941
+    Three-sector trine probabilities and uniform 412-specimen RMS budget checked.
+
+PASS  02-open-systems/check_dynamic_twist.py
+    SHA-256 4b4cf5ad1af971295709e5d7d4b64a3d3c9fbe9aad8e73e1f26bcb2b9de5f615
+    Four-contact marginals, scalar phases, finite visibilities and history bounds passed. Endpoint success 92.37060547%.
+
+PASS  02-open-systems/check_hidden_thermal.py
+    SHA-256 fc8c70fccbfd2c4cdcf0587d3c453d0f07d25ac5280442a4c70921b011deb22e
+    Exact tester positivity, universal sign and 264 simulator comparisons passed.
+    g=3/4, r=1/4: raw switch 117/1972 ordered binary test 63504/754007
+
+PASS  02-open-systems/check_identical_mechanical_kicks.py
+    SHA-256 c873d73c22e67433503d9a2507e4173d5c9088e8573c83d9f83b174bc0c5bbc1
+    Identical-kick checks passed. Single-phonon 95.61046102%; circular parities 96.06269669% and 95.19361523%.
+
+PASS  02-open-systems/check_identical_rotors_thermal.py
+    SHA-256 e773037aa51abea12796542823ed9f953a0ba196a7c2e191845a1fb7d5197c6a
+    d=0.00: P(dark)=0.178571429; downward/upward line ratio=0.250000000
+    d=0.10: P(dark)=0.153571429; downward/upward line ratio=0.303030303
+    1454 switched specimens: equal-prior success 0.900015748.
+    2395 switched specimens: equal-prior success 0.950019542.
+    Four ordinary contacts per specimen, residual harmonics .005: success <= 0.5718500.
+    Independent 10-degree rms jitter retains 61.422874% contrast.
+    Covariant coherent memory, held-angle echo, controlled energy inversion, outer-level preparation and fractional pulses verified.
+
+PASS  02-open-systems/check_identical_thermal_attenuators.py
+    SHA-256 d1bf0e2940c1f3c340a0b4d1cbbe053cef6c806997c29f546da9ef27ec6e8ca9
+    Fresh pair: switch nuisance-adjusted FI >= 0.0741301610, passive ordinary <= 0.0645850489; gain >= 14.779136%.
+    Full switch known-background FI <= 0.0742428847. Six-contact ordinary FI 0.0760681946 per two contacts, dose 0.0208180896 vs 0.0208333333. Coherent comparator 0.08000000.
+    Bath detection (w=0.1, t=0.5): ordinary hit 0.173553719, switched hit 0.142332415.
+    All 300 thermal-occupation / three-mode passive determinant comparisons passed.
+
+PASS  02-open-systems/check_interaction_map.py
+    SHA-256 0e1612748c03db3163fd59182239103907ded720e4ea5ae7e1d1265dca0f7224
+    Weak-qubit ordinary bound: 23,311 images; local ratio >= 3547.955285
+    17 switched configurations: null 0.696204319, interaction 0.674858579
+    ordinary requires at least 5,871 configurations for two-thirds
+    local square-plaquette Fisher ratio lower bound: 869.415604
+    32 passive side modes, two photons allowed: ordinary >= 28
+    64 passive side modes, two photons allowed: ordinary >= 118
+    128 passive side modes, two photons allowed: ordinary >= 484
+    survival 0.90: 23 configurations, success (0.675225078028077, 0.6739519632753274)
+    survival 0.80: 36 configurations, success (0.6776635049418345, 0.6670838225839824)
+    survival 0.70: 62 configurations, success (0.6772091086170889, 0.6686998566023724)
+    survival 0.60: 115 configurations, success (0.6772928111576364, 0.6686136396489127)
+
+PASS  02-open-systems/check_multispin_chain.py
+    SHA-256 df8d69bf443824526b6a20d58404a06cf3a2efe12e9ac5819f1b9a2891931a2f
+    Exact spin marginals, analytic two-point spectrum, and innovation moments agree.
+    Five switched four-spin parities identify coupling sign with 83.27009% success.
+
+PASS  02-open-systems/check_parity_kinetics.py
+    SHA-256 10b3ca1f735485ed6338a81b6c14d39f4f4233bf1320630e6e50306e3ababe5a
+    Checked 72 rings against all Walsh coefficients and both rate bounds.
+    Five switch attempts, total 2.7/Gamma: null 0.815372698, power 0.803460001
+    Ordinary time lower bounds, in 1/Gamma, at leak 0%, 5%, 10%: 108.02753476, 5.13612815, 2.94537543
+
+PASS  02-open-systems/check_pauli_bath.py
+    SHA-256 75090c3b6df8a8c419ccbd139080c2f4025f2ecda551b4870e9abc9885a9e7d5
+    Instantaneous matched-pair success: 0.952418709
+    lambda*w=0.05  spin=0.96970458  hard classical=0.03013556  classical ceiling=0.07716250  worst P>=0.94627104  lossy worst P>=0.82131515
+    lambda*w=0.10  spin=0.94123349  hard classical=0.05814936  classical ceiling=0.14509506  worst P>=0.89806921  lossy worst P>=0.78660983
+    lambda*w=0.20  spin=0.88928992  hard classical=0.10840705  classical ceiling=0.25805822  worst P>=0.81561585  lossy worst P>=0.72724341
+    lambda*w=0.30  spin=0.84330010  hard classical=0.15185600  classical ceiling=0.34676150  worst P>=0.74826930  lossy worst P>=0.67875390
+    lambda*w=0.50  spin=0.76626414  hard classical=0.22190919  classical ceiling=0.47279555  worst P>=0.64673429  lossy worst P>=0.60564869
+    lambda*w=0.75  spin=0.69197723  hard classical=0.28513376  classical ceiling=0.56856980  worst P>=0.56170372  lossy worst P>=0.54442667
+    lambda*w=1.00  spin=0.63567885  hard classical=0.32892487  classical ceiling=0.62405958  worst P>=0.50580964  lossy worst P>=0.50418294
+    x=0.1: allowed phase second moment / nominal = 3.818815; success with unrestricted cross-correlations >= 0.73963934
+    x=0.2: allowed phase second moment / nominal = 1.782701; success with unrestricted cross-correlations >= 0.65159466
+
+PASS  02-open-systems/check_poisson_qutrit_noise.py
+    SHA-256 22197fb1bcdeeaf5db6c48769c674fb4cc3379202e3408794ccffc296be52068
+    mean .20 per source: cyclic 0.616555830, ordered upper 0.591929681, cyclic at eta*V=.81 0.594410223
+    calibrated per-slot readout success 0.684080633
+    same jump fraction 0.000, cyclic at eta*V=.81: 0.500000000
+    same jump fraction 0.500, cyclic at eta*V=.81: 0.542040727
+    same jump fraction 0.900, cyclic at eta*V=.81: 0.583177881
+    same jump fraction 0.975, cyclic at eta*V=.81: 0.591569059
+    same jump fraction 0.980, cyclic at eta*V=.81: 0.592135554
+    same jump fraction 1.000, cyclic at eta*V=.81: 0.594410223
+    mean 0.15, ideal cyclic 16 triples <= 0.945328514, 17 >= 0.950760205, ideal chronological 17 <= 0.949612587
+    mean 0.20, ideal cyclic 19 triples <= 0.947836196, 20 >= 0.952270955, ideal chronological 20 <= 0.951333970
+    two positive dwells (0.03,0.57), noisy switch >= 0.574227924, best ordinary at total <=.60 <= 0.567293540
+    90% survival at each contact, 90% measured visibility, 4%/96% split: routed success >= 0.568176222
+
+PASS  02-open-systems/check_qutrit_dwell_allocation.py
+    SHA-256 beb25450697fe937ac060add38c16a4f133c4687ce11c50fa8a1b69515f4b173
+    +/-5% duration, 1352 sorted grid points, ideal ordered success <= 0.593917355
+    +/-50% duration, 5202 sorted grid points, ideal ordered success <= 0.611880911
+
+PASS  02-open-systems/check_resolved_qutrit_edges.py
+    SHA-256 77f614d82159c57a70f1208d02685172310c134ca5829da75115a06991d29d34
+    mean counts 0.00/0.00, trits [0.9999999999999996, 4.4408920985006237e-16, 3.8347405114910297e-32], J=0.000000000
+    mean counts 0.20/0.00, trits [0.5753260326995926, 0.3498268236527938, 0.07484714364761799], J=0.274979680
+    mean counts 0.30/0.00, trits [0.46208643245460046, 0.40720559878927953, 0.13070796875611762], J=0.276497630
+    mean counts 0.20/0.07, trits [0.515234438629164, 0.31136893322281656, 0.17339662814801762], J=0.137972305
+    mean counts 0.11/0.11, trits [0.5741910505760729, 0.21290447471196344, 0.21290447471196278], J=0.000000000
+    event overlap 0.00, noisy success 0.500000000
+    event overlap 0.40, noisy success 0.549794440
+    event overlap 0.75, noisy success 0.587593378
+    event overlap 0.96, noisy success 0.607740552
+    event overlap 0.97, noisy success 0.608653396
+    event overlap 1.00, noisy success 0.611366770
+    cyclic 0.637489840, two routes 0.619069694, ordinary <= 0.608440712
+    unequal bonds with private cyclic relabeling, J=0.104499809
+
+PASS  02-open-systems/check_rotational_linewidth.py
+    SHA-256 9baa686db507de8668426cc6766f7d35d2f604db87605ac3498fa056067657bd
+    q=1/4, C2=.9, V= 1.0 Gamma * FI/time >= 0.03282385295493819 ordinary <= 0.0234375 ratio >= 1.4004843927440296 with Gamma * switch-only reset=.01 >= 1.2790837224403322
+    q=1/4, C2=.9, V= 0.995 Gamma * FI/time >= 0.026774734501825256 ordinary <= 0.0234375 ratio >= 1.1423886720778775 with Gamma * switch-only reset=.01 >= 1.0433609704796682
+    Four contacts, 21 fresh packets: diffusion/renewal bin probabilities: 0.40408642660776484 0.14979423868312758 false alarm/miss 0.08229107552344478 0.08949644020709248
+
+PASS  02-open-systems/check_shared_spin_sources.py
+    SHA-256 b2cdfd27ec2effc2565c6fb1d44da8d76f584eb427c74e9fdaae6039a025e4da
+    Direct SU(2) fringes, coarse spectral laws, and three-contact echo agree to 7.77e-16.
+    Presence in 11 trials: false positive 0.015235297, worst miss 0.032714844.
+    Exact count success for m=0,...,4: 0.99984125 0.98217737 0.93446978 0.98759688 0.93886550
+    Minimum equal-rate total pulse area for c=-0.77: 2.64980212.
+    Robust 13-trial presence test: false positive 0.02450784, worst miss <= 0.04378905.
+    Four candidate couplings and the no-overlap case are identified by the ideal sequential filter.
+
+PASS  02-open-systems/check_stationary_flows.py
+    SHA-256 7b9845f995fcb89ca5e4b4411f1e116910f7746d81a12a18092964bdd6aba2f7
+    Finite-lag forward flows W (rows L,R,D) [[0.22297576111121112, 0.05906746695517355, 0.07325088958067416], [0.030058097526111514, 0.05020452431310118, 0.05856090757255203], [0.10226025900973623, 0.02955153814348995, 0.3740705557879503]]
+    Stationary bond current 0.403529412/ms. Endpoint entropy bound 0.245580341, path value 1.231931183 kB/ms
+    Clock characteristic 0.470876262 + i 0.075368553; noisy sign vote p=0.533915849
+    95 percent majority: 587 specimens, p=0.950121032; previous odd size p=0.949831717
+    Direct endpoints: overlap 0.987820411, at most 188 pairs suffice for 95 percent
+    Flagged ideal endpoints on 10 percent of fresh specimens: at least 682 attempted pairs for 95 percent
+    All six flows within .02 with simultaneous probability .95: 8286 reads per quadrature, 49716 total
+    Thermal example: a heat quantum changes side with probability 3/20 F_g 75/68
+
+PASS  02-open-systems/check_thermal_contacts.py
+    SHA-256 0a6cc8b0b36c3671aa7efa164006b9b1dfe1e4cdccb96f5f42694cb53265ce16
+    At p=1/5 and g=1/2: ordered optimum 50/9; bare switch <= 1175/216.
+    18 rational Kraus gauges, both order branches, and detailed balance passed.
+
+PASS  02-open-systems/check_thermal_exchange_activity.py
+    SHA-256 1ee8fe2f84f62179bb701f474ae10746ee374d2990d5bc0f563f8655d7285992
+    Direct finite Fock traces, two-quadrature inversion and initial parity tags passed.
+    Endpoint D=1.06289042818e-05, all-output D=0.000471132142626, specimen bounds 179364, 4047
+    220 switched trials: false alarms 0.032331721, detection 0.821141408. Freely replaceable vacuum seed: 68 trials.
+    Ordinary ideal controlled-exchange bypass: dark 0.016603217, 97 trials.
+    Ordinary with full final modes and 1%, 2.5%, 5% purification: [801, 427, 241]
+
+PASS  02-open-systems/check_three_state_cycle_current.py
+    SHA-256 e8a6d883cb4bf5a9e861aad5c66ebde73c7b81f9306c532e682f6d305b8862aa
+    k+=1, k-=0, optimum lag=0.604599788, J=0.233119093
+    success: ideal switch 0.600943528, efficiency*visibility=.72 0.572679340, ordered 0.567295686, stationary 0.558279773, camera 0.616559547
+    k+=9, k-=1, optimum lag=0.062453347, J=0.189741140
+    success: ideal switch 0.582160324, efficiency*visibility=.72 0.559155433, ordered 0.554773549, stationary 0.547435285, camera 0.594870570
+    Per-endpoint camera crossover = 0.859762939
+
+PASS  02-open-systems/check_winding_sector.py
+    SHA-256 e76a93193a966a901515311ac9e234a23e6f1f7d9e91fc01e4315fb4ccd1afdf
+     L    q       correct (binary)     wrong (binary)
+     2  1/20     0.90500000000000   0.09500000000000
+     2  1/10     0.82000000000000   0.18000000000000
+     2   1/5     0.68000000000000   0.32000000000000
+     2  3/10     0.58000000000000   0.42000000000000
+     2  9/20     0.50500000000000   0.49500000000000
+     2   1/2     0.50000000000000   0.50000000000000
+     3  1/20     0.97044947271144   0.02955052728856
+     3  1/10     0.88089608591917   0.11910391408083
+     3   1/5     0.66612403705060   0.33387596294940
+     3  3/10     0.54793446400000   0.45206553600000
+     3  9/20     0.50074999975000   0.49925000025000
+     3   1/2     0.50000000000000   0.50000000000000
+     4  1/20     0.96465752695159   0.03534247304841
+     4  1/10     0.86009855469499   0.13990144530501
+     4   1/5     0.62323286631119   0.37676713368881
+     4  3/10     0.52167077673455   0.47832922326545
+     4  9/20     0.50007556833778   0.49992443166222
+     4   1/2     0.50000000000000   0.50000000000000
+    95% at L=8, q=.30: ordinary at least 13604, straight-loop majority sufficient 1340281, switch sufficient 4.
+    Exact noisy switch error, 3 and 4 attempts: 0.066336000, 0.041657600.
+    Cold q=.01, L=8 ordinary error at most 0.035586485.
+    Balanced slip-rate FI ratio at least 4194.304.
+
+PASS  02-open-systems/hidden-thermal-certificate/check_finite_bayes.py
+    SHA-256 8f0c30c3f3eda70bd70c017bc569d04f8359bd8acc24810947441e383a19ae01
+    pi_hot=0.50, switch success 0.575244728, ordered <= 0.566303000
+     control-only success with V=.9 0.567720256
+     at FPR 0.082053780, switch TPR 0.232543237, ordered <= 0.214659780
+    pi_hot=0.43, switch success 0.623222937, ordered <= 0.602025000
+     control-only success with V=.9 0.610900644
+     at FPR 0.082053780, switch TPR 0.232543237, ordered <= 0.183245708
+    pi_hot=0.50, switch success 0.528743568, ordered <= 0.524695000
+     control-only success with V=.9 0.525869212
+     at FPR 0.137722406, switch TPR 0.195209543, ordered <= 0.187112406
+
+PASS  02-open-systems/hidden-thermal-certificate/check_readout.py
+    SHA-256 e89852c79a19c3dfe8f15541a1b146365bd06582ba586c5af5aa4ecdf65e1348
+    g=1/50, B=1/4, r=1/2, coherent ordinary upper 2.627079e-07
+     perfect control-only FI 3.392190381e-07; B-unknown FI 3.35144986e-07
+     perfect B-unknown gain 1.27573242
+     all r, B unknown, V=.999 gain >= 1.22731339
+     all r, eta=.99, V=.999, B calibrated gain >= 1.11266188
+     all r, Brownian axis correlation 199/200, V=.999 gain >= 1.06387102
+     local F_logT 1.32838315e-07, ideal pairs for 10% s.e. 752794855
+     exponential T1/T2 68.6192
+    g=4/125, B=11/20, r=3/5, coherent ordinary upper 2.1636781e-06
+     perfect control-only FI 2.35867691e-06; B-unknown FI 2.380132171e-06
+     perfect B-unknown gain 1.10003987
+     all r, B unknown, V=.999 gain >= 1.05007891
+     all r, eta=.99, V=.999, B calibrated gain >= 1.00329255
+     all r, Brownian axis correlation 399/400, V=.999 gain >= 1.02317368
+     local F_logT 9.76088707e-07, ideal pairs for 10% s.e. 102449705
+     exponential T1/T2 18.3819
+
+PASS  02-open-systems/hidden-thermal-certificate/check_two_gap.py
+    SHA-256 d70ed4a501a8f454c1b18c22e466d2d19adc5f340636528cad68a2916d7a30ea
+    nominal: adaptive ordered gap selection and coherent memory <= 6351/1000000
+    V=1: FI_logT, unknown coupling [0.0091997283, 0.0091997283]
+                unknown coupling and dephasing [0.0087016099, 0.0087016109]
+                switch/ordered lower ratio with both unknown: 1.3701165
+    V=0.999: FI_logT, unknown coupling [0.0091655836, 0.0091655836]
+                unknown coupling and dephasing [0.0086614238, 0.0086614247]
+                switch/ordered lower ratio with both unknown: 1.3637890
+    V=0.99: FI_logT, unknown coupling [0.0088690715, 0.0088690715]
+                unknown coupling and dephasing [0.0083107900, 0.0083107910]
+                switch/ordered lower ratio with both unknown: 1.3085798
+    V=0.95: FI_logT, unknown coupling [0.0077505797, 0.0077505797]
+                unknown coupling and dephasing [0.0069608776, 0.0069608784]
+                switch/ordered lower ratio with both unknown: 1.0960286
+    V=0.9: FI_logT, unknown coupling [0.0066908738, 0.0066908738]
+                unknown coupling and dephasing [0.0056409153, 0.0056409160]
+                switch/ordered lower ratio with both unknown: 0.8881932
+    commensurate: adaptive ordered gap selection and coherent memory <= 2791/500000
+    V=1: FI_logT, unknown coupling [0.0079582703, 0.0079582703]
+                unknown coupling and dephasing [0.0074867901, 0.0074867912]
+                switch/ordered lower ratio with both unknown: 1.3412379
+    V=0.999: FI_logT, unknown coupling [0.0079305513, 0.0079305513]
+                unknown coupling and dephasing [0.0074538148, 0.0074538160]
+                switch/ordered lower ratio with both unknown: 1.3353305
+    V=0.99: FI_logT, unknown coupling [0.0076893041, 0.0076893042]
+                unknown coupling and dephasing [0.0071654859, 0.0071654871]
+                switch/ordered lower ratio with both unknown: 1.2836772
+    V=0.95: FI_logT, unknown coupling [0.0067705334, 0.0067705334]
+                unknown coupling and dephasing [0.0060451043, 0.0060451053]
+                switch/ordered lower ratio with both unknown: 1.0829639
+    V=0.9: FI_logT, unknown coupling [0.0058870362, 0.0058870362]
+                unknown coupling and dephasing [0.0049334833, 0.0049334841]
+                switch/ordered lower ratio with both unknown: 0.8838200
+    external: adaptive ordered gap selection and coherent memory <= 5909/1000000
+    V=1: FI_logT, unknown coupling [0.0079865144, 0.0079865144]
+                unknown coupling and dephasing [0.0066870869, 0.0066870880]
+                switch/ordered lower ratio with both unknown: 1.1316783
+    V=0.999: FI_logT, unknown coupling [0.0079598618, 0.0079598618]
+                unknown coupling and dephasing [0.0066562434, 0.0066562445]
+                switch/ordered lower ratio with both unknown: 1.1264585
+    V=0.99: FI_logT, unknown coupling [0.0077275167, 0.0077275168]
+                unknown coupling and dephasing [0.0063870757, 0.0063870768]
+                switch/ordered lower ratio with both unknown: 1.0809064
+    V=0.95: FI_logT, unknown coupling [0.0068363996, 0.0068363996]
+                unknown coupling and dephasing [0.0053499976, 0.0053499984]
+                switch/ordered lower ratio with both unknown: 0.9053981
+    V=0.9: FI_logT, unknown coupling [0.0059700916, 0.0059700916]
+                unknown coupling and dephasing [0.0043348259, 0.0043348266]
+                switch/ordered lower ratio with both unknown: 0.7335972
+
+PASS  02-open-systems/hidden-thermal-certificate/check_weak_memory.py
+    SHA-256 7bcab495382cc5df62cdad316aef6f5a852d8892dadb167969c5c5ad75063c14
+    Exact surjectivity: rank 28 modulo 1009 for the bright-sector skew map.
+
+PASS  02-open-systems/hidden-thermal-certificate/exact_bounds.py
+    SHA-256 d4f23147546d578345098f45945fe459cf4d5b82e3601a7e8e38fad483515e73
+    Exact one-pair ordered bracket: [1203977/6250000, 9631817/50000000]
+    Decimal bracket: [0.19263632, 0.19263634]
+    Exact optimized bare switch: 117/1972 = 0.0593306288
+
+PASS  02-open-systems/hidden-thermal-certificate/verify_davies.py
+    SHA-256 f34246e4b777671e210d5bf2cc75c6fcde01dd80ab18fcdfce7f9add5f10c30d
+    g=19/100, B=9/40, u=1/4: F_ord,log(u) in [0.0464561627, 0.0464561635], coherent ordinary per-pair upper 0.0464561954
+      V=1: F_sw,log(u)>=0.0659256420, F_sw,log(T)>=0.0604786739, guaranteed ratio>=1.41909258
+      V=19/20: F_sw,log(u)>=0.0572205006, F_sw,log(T)>=0.0524927765, guaranteed ratio>=1.23170871
+      V=9/10: F_sw,log(u)>=0.0506191270, F_sw,log(T)>=0.0464368276, guaranteed ratio>=1.08960983
+    g=9/25, B=1/10, u=1/4: F_ord,log(u) in [0.0817484334, 0.0817484352], coherent ordinary per-pair upper 0.0817505343
+      V=1: F_sw,log(u)>=0.1043609162, F_sw,log(T)>=0.0957383141, guaranteed ratio>=1.27657779
+      V=19/20: F_sw,log(u)>=0.0954916820, F_sw,log(T)>=0.0876018818, guaranteed ratio>=1.16808634
+      V=9/10: F_sw,log(u)>=0.0877159128, F_sw,log(T)>=0.0804685692, guaranteed ratio>=1.07297051
+
+PASS  02-open-systems/hidden-thermal-certificate/verify_dephased.py
+    SHA-256 4bde77e2f79b023860a84100a69a74c1704bc051168766b0dd441a07d199e369
+    g=1/50, B=1/4, r=1/2, exact switch FI = 3191/9330255000 (3.420056579e-07)
+     one-pair ordered bracket [1303559/5000000000000, 1303561/5000000000000]
+     one-pair ratio >= 1.31181302
+     coherent-memory per-pair upper 2627079/10000000000000; ratio >= 1.30184763
+     all r, coherent memory, ratio >= 1.29235767
+     all r, V=999/1000, coherent memory, ratio >= 1.25145865
+    g=4/125, B=11/20, r=3/5, exact switch FI = 1457976/610540919375 (2.388007018e-06)
+     one-pair ordered bracket [335741/156250000000, 2685929/1250000000000]
+     one-pair ratio >= 1.11135059
+     coherent-memory per-pair upper 21636781/10000000000000; ratio >= 1.10367943
+     all r, coherent memory, ratio >= 1.08100906
+     all r, V=999/1000, coherent memory, ratio >= 1.05328699
+
+PASS  02-open-systems/hidden-thermal-certificate/verify_squared_loss.py
+    SHA-256 026042c5dd27565832d7c997bb577e305edb641b15a42a44bcf33ce92a76f027
+    two ordinary normalized risk (0.9511228521, 0.951122852509221)
+      V≥1.00: switch normalized risk≤0.9315615201; guaranteed total risk reduction≥0.0205665672; prior variance reduction ratio≥1.40021427
+      V≥0.95: switch normalized risk≤0.9385136707; guaranteed total risk reduction≥0.0132571533; prior variance reduction ratio≥1.25797703
+      V≥0.90: switch normalized risk≤0.9443697403; guaranteed total risk reduction≥0.0071001467; prior variance reduction ratio≥1.13816501
+    wide ordinary normalized risk (0.9084847336, 0.9084847350949078)
+      V≥1.00: switch normalized risk≤0.8783930312; guaranteed total risk reduction≥0.0331229588; prior variance reduction ratio≥1.32881620
+      V≥0.95: switch normalized risk≤0.8896138618; guaranteed total risk reduction≥0.0207718095; prior variance reduction ratio≥1.20620463
+      V≥0.90: switch normalized risk≤0.8993132994; guaranteed total risk reduction≥0.0100953091; prior variance reduction ratio≥1.10021753
+    three ordinary normalized risk (0.9902519035428572, 0.9902519073117555)
+      V≥1.00: switch normalized risk≤0.9858963567; guaranteed total risk reduction≥0.0043984231; prior variance reduction ratio≥1.44680999
+      V≥0.95: switch normalized risk≤0.9874828458; guaranteed total risk reduction≥0.0027963166; prior variance reduction ratio≥1.28406139
+      V≥0.90: switch normalized risk≤0.9887886009; guaranteed total risk reduction≥0.0014777074; prior variance reduction ratio≥1.15011163
+
+PASS  03-models/check_damage_limited_polarimetry.py
+    SHA-256 178a91c9f077a83c027e4e1af758cddce9a4368874379d5a2a0117c9f2fb7485
+    40 complex response pairs passed feedback, Fock, gauge and derivative checks.
+    Axes +/-7.5 degrees, a=0.95: minimum worst-case absorption 6.277219656
+    Axes +/-7.5 degrees, a=0.99: minimum worst-case absorption 1.170823598
+    Axes +/-7.5 degrees, a=0.995: minimum worst-case absorption 0.641090808
+    Sample dose with downstream throughput 1, .98, .90: 0.16372261, 0.17478555, 0.22755196
+    Decision before first damage (error-free and 90% conditional accuracy): 0.05990517, 0.13741512
+    Verified unequal and common transparent-axis limits.
+
+PASS  03-models/check_dark_matter_cavities.py
+    SHA-256 ea8a93617999f2e28e4c2c61019b263ec40d4cdc8855863858323b93e53cc144
+    Fixed windows: switch hit 0.498300493; optimal ordinary hit 0.483694318; relative gain 3.019712%.
+    Two-time single hold: hit 0.590163934. Seed fraction matching switch 0.057482329.
+    Independent-pair saving at small miss rate: 4.160563%.
+    Separate Gaussian certificate, s=0.225, r=0.23: ordinary miss >= 0.642780157; switched miss 0.634071529.
+    Blind 64-bin thermal test: 262 blocks, false alarm 0.3128253, miss 0.3279600; all output measurements need at least 84 blocks.
+
+PASS  03-models/check_dichroic_attenuation.py
+    SHA-256 762a285e2c6281306fd15d6fb9a4deaaf6d454ac8683a6d41322f6d45551bbf5
+    At 25% power, switched success 0.875000000, optimal ordinary success 0.816227766.
+    Power threshold 0.403031717, visibility threshold 0.843274043 at 25% power.
+    200 reference-entangled channel identities, 1,000 routes and 99 power/phase/Chernoff/scattering calculations passed.
+
+PASS  03-models/check_dynamical_mechanical_susceptibility.py
+    SHA-256 54d71c274121aea0529517a6cddb734496ddbd9479c51bc3c7af69b91fbbd5ea
+    causal simulator bit bias 0.02908, rounded shifted determinant 0.000342181
+    95% sign decision: 25 switched (43 with .85 throughput and .90 visibility); 3199 <= optimal fixed-clock ordinary packets <= 3205 at .05 local reference visibility
+    ordinary simulator error at 3197/3198 shots: 0.050013956
+
+PASS  03-models/check_elliptical_filter_axes.py
+    SHA-256 02e7331b134194ac42355b66acf0ee0aaca06090b81c78e38f1577c65f9bd643
+    a=1/2 b=9/20 t=1/8 V=49/50: Fsw=0.3451419346, Forder<=0.2334683521, ratio>=1.4783243, visible ratio>=1.2328942, one-sided dose yield ratio>=1.4717919
+    a=1/2 b=1/2 t=1/4 V=19/20: Fsw=0.2857142857, Forder<=0.2278645833, ratio>=1.2538776, visible ratio>=1.0444576, one-sided dose yield ratio>=1.4814815
+    a=1/4 b=1/5 t=1/8 V=49/50: Fsw=0.01328244994, Forder<=0.01006153143, ratio>=1.3201221, visible ratio>=1.0534841, one-sided dose yield ratio>=1.4172336
+    a=7/10 b=1/5 t=1/12 V=1: Fsw=0.01921059749, Forder<=0.01255361781, ratio>=1.5302838, visible ratio>=1.5302838, one-sided dose yield ratio>=1.2084241
+    a=1/2 b=9/20 t=1/8 V=49/50: Fsw=0.3451419346, Forder<=0.2581066411, ratio>=1.3372067, visible ratio>=1.1152049, one-sided dose yield ratio>=1.3037326
+      w=19/16 sharpened ordinary FI upper=0.2119746098, ideal pair ratio>=1.6282230, visible pair ratio>=1.3579069, ordinary FI/damage<=0.321969428, ideal FI/damage ratio>=1.3479781, visible FI/damage ratio>=1.1241880
+    a=1/2 b=1/2 t=1/4 V=19/20: Fsw=0.2857142857, Forder<=0.2780647383, ratio>=1.0275100, visible ratio>=0.8558974, one-sided dose yield ratio>=1.1172669
+      w=16/11 sharpened ordinary FI upper=0.1928374656, ideal pair ratio>=1.4816327, visible pair ratio>=1.2341735, ordinary FI/damage<=0.3085399449, ideal FI/damage ratio>=1.2346939, visible FI/damage ratio>=1.0284779
+    147-shot decision: power=0.9012346530, switch damage=43.25926334, minimum ordered damage>=64.08779754
+
+PASS  03-models/check_flexing_delays.py
+    SHA-256 7df43f9ea866bad3b04267b795486bca97f34e163ae5425ed5ad0d0e41acce8b
+    Affine example: delay -1e-15 s; fixed-order correction 6e-24 s; 10,000-photon local timing RMS 5.6486e-18 s.
+    Nominal latencies 70 ns and 140 ns.
+    Synthetic phase-record identity verified on a nonlinear noisy carrier and two additive signals.
+    Two equal 8.33 s delays, 1 mHz timing perturbation: amplitude factor 0.0523330.
+
+PASS  03-models/check_four_transition_phase.py
+    SHA-256 0774c648b4b8c0ef0b36622c8399c2339e71af354e9f002b987a3d84881dadf5
+    Loop phase, fixed-order process, equal-area echo, concurrent and material-reference checks passed. Success 95.23052401%.
+
+PASS  03-models/check_hawking_correlation_sign.py
+    SHA-256 8656ee75877e3f5769ddda9678457435e8f0737a0192d377c4ea8fa0863d05c4
+    r=.5, n=.2, transmission=.7. Kicks at g=h=0.57085448: 0.62632253; homodyne: 0.71921327; heterodyne: 0.70476662.
+    Pure-state Helstrom tests, quadrature averages, randomized full switches, ordinary Choi local information and sign decisions passed.
+
+PASS  03-models/check_horizon_partner_loss.py
+    SHA-256 5afd8d398dc708271b060085c9b0179b247336cbd78eaf839996ba1396569488
+    m=1.043080635, odd loss=0.0200260608, D=0.000191823236, ordinary specimens >= 9939
+    v=1.00:  100 specimens, threshold  1, false alarm 0.00000000, power 0.80112066
+    v=0.98:  500 specimens, threshold  9, false alarm 0.02088745, power 0.83808012
+    v=0.95: 1000 specimens, threshold 29, false alarm 0.03288158, power 0.87770466
+    v=0.90: 1500 specimens, threshold 74, false alarm 0.04095302, power 0.82200215
+    Endpoint F=0.89825048, switched F=14.84284532, visibility crossover=0.45286250
+
+PASS  03-models/check_locating_partner_loss.py
+    SHA-256 ef18f5b0f8ea854b69c6141b4076ac01f5c669f2aea54d3873af83702e2d5a4b
+    All-endpoint bound: D=0.001467918069, at least 2330 specimens
+    Attainable ordinary geometric-count union bound: 21790
+    1720-specimen location: worst-site success >= 0.902491701
+    1900-specimen location: worst-site success >= 0.944790184
+    235+1900: healthy 0.971903316, correct site >= 0.911701612
+
+PASS  03-models/check_multiphoton_router_correlations.py
+    SHA-256 3a02da92b6cb45f943f9633247dea0365c06c42b900a094912682a4a0eb3de04
+    8 side modes: fixed-order lower bound 2 blocks
+    16 side modes: fixed-order lower bound 4 blocks
+    32 side modes: fixed-order lower bound 11 blocks
+    Switch success under each four-time class: 0.828050
+    Local signs, photon parity, complementary herald and overlap checks passed.
+
+PASS  03-models/check_parity_receiver.py
+    SHA-256 7efcc2b605418691d54203a0375e3add52e8ea8a95165f4c60232d2892a510e2
+    four-bin test: q <= 0.0805476529; ordinary >= 15,838 blocks
+    7 switched blocks: null 0.77343750, signal 0.89665272
+    ordered balanced-sector probability: 2.2798863938e-05
+
+PASS  03-models/check_powder_axes.py
+    SHA-256 d25e0a6ddebf1809afb12d4a63dd2d10d2c506849e931102e2a280f86cec4791
+    36 quadrupole and hybrid pairs, 24-element covariant Bell POVM: passed.
+    Hybrid areas pi/4 and .1: spurious parallel dark 0.0486495, true orthogonal dark 0.1875472, ordinary two-program alarm 0.4695211.
+    45-degree magnetic contacts: switched 0.1250000, independent ordinary 0.0703125,
+    ordinary at 20% correlation <= 0.1105393, correlation threshold 0.2718957, simultaneous 0.4631545.
+
+PASS  03-models/check_pump_phase_chirality.py
+    SHA-256 a114f00170cf28300ff8c54a02f7b306dbfcbe3ee1ed93ff78910103b4a9b3ec
+    N | tagged/plain decision contrast | tagged/plain/noisy trials | chronological lower/upper | exact mean switch/lower/upper | bypass contrast
+    10: 0.640507421 0.402664767 | 5/15/11 | 3/4 | 2.78234038/3.32490110/4.28031821 | 0.473572560
+    32: 0.620099902 0.402023823 | 7/15/13 | 8/11 | 2.89396338/8.77522355/9.76010150 | 0.492019132
+    100: 0.613227442 0.400752830 | 7/15/13 | 22/30 | 2.92877241/25.75824985/26.75330035 | 0.497481744
+    1000: 0.610277431 0.400079535 | 7/15/13 | 209/289 | 2.94361302/250.75083250/251.75033300 | 0.499749813
+    Direct Fock exponentials, program overlaps, finite tails, and budget brackets passed.
+
+PASS  03-models/check_relative_axis_motion.py
+    SHA-256 7bb672422346dc3f6fd1cb9ea812ad0a4b7d1901d42b667082516a497d226e06
+    rms rotation 0.5 degrees/slot: informed scanner >= 5 packets
+    rms rotation 1 degrees/slot: informed scanner >= 17 packets
+    rms rotation 2 degrees/slot: informed scanner >= 67 packets
+    rms rotation 5 degrees/slot: informed scanner >= 413 packets
+    rms rotation 10 degrees/slot: informed scanner >= 1649 packets
+    V=1 eta=1 scheduled packets=56, length=56, groups=1, success=0.95005022
+    V=0.995 eta=1 scheduled packets=225, length=45, groups=5, success=0.95128193
+    V=0.995 eta=0.999 scheduled packets=250, length=50, groups=5, success=0.95052159
+    V=0.995 eta=0.99 scheduled packets=588, length=28, groups=21, success=0.95238530
+    Jones columns, branch phases, ordinary simulation budget and noisy decisions passed.
+
+PASS  03-models/check_rotational_superradiance.py
+    SHA-256 032e67332c421b43db1fec20c97941892cdd7f6a423d38fc4ea74fcb4ef2aeae
+    N=0: common gain/loss success 0.615266236, location 0.561403509, gain FI 13.408521303
+    N=1: common gain/loss success 0.703959861, location 0.662514242, gain FI 26.817042607
+    N=5: common gain/loss success 0.896220449, location 0.881691312, gain FI 80.451127820
+
+PASS  03-models/check_scrambling_echoes.py
+    SHA-256 b8707f2d2e46f1bf1d28c2a30757e6714139f7c1eb16c579844807bc104f3ddb
+    Ising: identical one-use Choi averages; OTOCs +1 and -1.
+    Horizon: cutoff=14, phase=-0.2500000, 150-shot RMS=0.05000000
+
+PASS  03-models/check_spin_one_powder_pulses.py
+    SHA-256 3d9e3c87558498c287d2abe310397ac76f7e733e4587f264252be95f53aeff75
+    checked frame count 576 certificate residual 1.7906534832073323e-08
+    state discrepancy allowance 2.6405116154919964e-06
+    certified stationary trace distance <= 0.8208294013932862
+    stationary success <= 0.9104147006966431
+
+PASS  03-models/check_thermal_superradiance.py
+    SHA-256 9738ad96a6d047161db3fbce394e27d436bce39d4ecdc7528b98af3c4ae55341
+    N=0 optimum same=0.5936718359, mixed=0.5580190775
+    N=1 optimum same=0.6478478405, mixed=0.6293417165
+    N=5 optimum same=0.7612470046, mixed=0.7540914896
+    First bath 18.0: success by initial load [0.73345407 0.72654513 0.72042633]
+    First bath 0.01: success by initial load [0.57221494 0.6245303  0.67033562]
+    Shift-Kraus identities, coherent-order vectors, generator intertwining and finite comparisons passed.
+
+PASS  03-models/check_three_component_cat_jumps.py
+    SHA-256 d5ba869a9c9f02e46734adc7059750600065e37e363936358b957581f619b077
+    mu= 4  slot norm=0.002051897124  ideal-route floor=0.610400139  exact route=0.616556135  ordered ceiling=0.598085373  lossy-route floor=0.588254531  bare homodyne error=0.00036722
+    mu= 6  slot norm=0.0001015254157  ideal-route floor=0.616251254  exact route=0.616555831  ordered ceiling=0.592234258  lossy-route floor=0.594105646  bare homodyne error=1.5141e-05
+    mu= 8  slot norm=5.345287017e-06  ideal-route floor=0.616539794  exact route=0.616555830  ordered ceiling=0.591945717  lossy-route floor=0.594394187  bare homodyne error=6.5789e-07
+    mu=12  slot norm=1.268412709e-08  ideal-route floor=0.616555792  exact route=0.616555830  ordered ceiling=0.591929719  lossy-route floor=0.594410184  bare homodyne error=1.3424e-09
+
+PASS  03-models/check_two_plane_lensing.py
+    SHA-256 8b2b9c9eb0d2b37b14a55b6aa8b40e86b5fa6bc9d9a8443f4c86fd29a60641b6
+    Ray rotation component 0.010606602; ordinary bound attained, lambda=330.868105; 1000-photon local RMS 0.0000955752.
+    Ten randomized reciprocal two-screen instances: full Bell-state and dark-port equality.
+    Aligned Gaussian, orientation FI: forward 8.5, reverse 4, balanced switch 6.25 /rad^2 per photon.
+    Independent Fresnel-field and signed-detector check: forward FI 8.49999999.
+
+PASS  04-comparators/check_binary_unitary_sensing.py
+    SHA-256 a314b86c3b21f602237fd6ad6ad5a4554546afa4c3e39854ef38d5a17e46670b
+    Tensor-product hulls: 200 trials, 118 perfectly discriminable
+    OCB process: 50 hybrid tests and 100 induced one-slot normalizers verified
+    Total angle 0.6, prior 0.5, optimal success 0.782321237
+    Total angle 0.6, prior 0.8, optimal success 0.875514819
+
+PASS  04-comparators/check_chirality.py
+    SHA-256 66c2198e61db59987ed93b5793807c77b56d8de1c07ea8b9d19bcdee4020f323
+    hand +1, switch Im(V)=-0.402368927, ordinary P(level 1)=1.000000000
+    hand -1, switch Im(V)=+0.402368927, ordinary P(level 1)=0.000000000
+    Mixed molecule with one clean qubit: joint gauge-averaged switch success 0.701184464, ordinary success 0.833333333.
+    Simultaneous drives give hand-independent real visibility in 108 checks.
+    Trimer ordinary and switch binary observables coincide up to an output sign.
+
+PASS  04-comparators/check_finite_interactions.py
+    SHA-256 7fdfe494266a4139403f9df69a9da8d7560be05c53cbcd7c807fbd23a80f22d2
+    Open plaquettes and signed chain comparisons pass. A4=6.18903100033e-05; A6=9.34913691021e-07
+    Ordinary: at least 5871 configurations. Switch on 17: null=0.696204319363, alternative=0.674858578595.
+
+PASS  04-comparators/check_fractional_thermal.py
+    SHA-256 f60538e00d86b455d45e63540cd13542cc086ccf82e4e5907600ccab9892ca5e
+    Six rotation-invariant outputs checked at full, half and one-third turns.
+    10 short low-gap pairs at 0.5t plus one high-gap pair at 20t: exposure 25.00000000 units, information 0.01090374198 per unit.
+    14 short low-gap pairs at 0.333333t plus one high-gap pair at 20t: exposure 24.66666667 units, information 0.01105657509 per unit.
+
+PASS  04-comparators/check_frame_leakage.py
+    SHA-256 7c4ceaed81725886adf36465716ecda0bb8aef98e1040bda4775e8fe38ff8fa8
+    Flagged posteriors, erased records, hidden normalizer readout, ordinary scores, and Haar support gaps passed.
+    d=64 r=3 p=0.00000000  attained FI=2.2354471e-08  upper FI=7.633764e-07
+    d=64 r=3 p=0.00024414  attained FI=6.7083412e-08  upper FI=1.5017312e-06
+    d=64 r=3 p=0.01000000  attained FI=2.8890361e-06  upper FI=3.1710607e-05
+    d=64 r=3 p=0.01562500  attained FI=6.7846931e-06  upper FI=5.1104687e-05
+    d=64 r=3 p=0.10000000  attained FI=0.0010214414  upper FI=0.001273004
+
+PASS  04-comparators/check_joint_thermal_control.py
+    SHA-256 622cc01bd0788b78571b7363705eac2ec2e11e8246ce7c4bd77e56ada37bcb9d
+    Short joint Bell-pair readouts and long singlet input: 0.009247398112 per 2t.
+    Short joint Bell-pair readouts and long mixed input: 0.009221244839 per 2t.
+
+PASS  04-comparators/check_parity_information.py
+    SHA-256 67ccc7b3ea2d08d77a1d1947247dae169a0ed030177cf09749ae6fb61459a172
+    d= 8, r=3: information >= 31 blocks; sign norm >= 72 blocks
+    d=16, r=3: information >= 760 blocks; sign norm >= 1,276 blocks
+    d=16, r=4: information >= 757 blocks; sign norm >= 15,838 blocks
+    d=64, r=3: information >= 245,258 blocks; sign norm >= 144,819 blocks
+    d=64, r=4: information >= 245,196 blocks; sign norm >= 8,705,524 blocks
+    Kraus reconstruction, both output traces, metric and weight-readout checks passed.
+
+PASS  04-comparators/check_switch_dwell.py
+    SHA-256 2557e4de597f242721701926017f5a5c779d73b49fff7944fc343c7fb2ecca80
+    Three-outcome switch: V=0.95, shared law=True, achieved 0.006652636, directional ceiling 0.006655100
+    Three-outcome switch: V=1, shared law=True, achieved 0.007793321, directional ceiling 0.007794277
+    Three-outcome switch: V=0.95, shared law=False, achieved 0.006287233, directional ceiling 0.006288116
+    Three-outcome switch: V=1, shared law=False, achieved 0.007504403, directional ceiling 0.007504462
+    Mixed-singlet/Bell reference readouts, shared power law: ceiling 0.008685185
+    Mixed-singlet/Bell reference readouts, separate dephasing: achieved 0.007469719, ceiling 0.007476377
+    Hybrid at V=0.95, long dwell 23, both dephasing models: 0.010237833
+    Hybrid at V=1, long dwell 22, both dephasing models: 0.010414950
+    Hybrid at V=1, long dwell 23, both dephasing models: 0.010408367
+
+PASS  04-comparators/check_thermal_dwell.py
+    SHA-256 79585da6eab2b07c3d8b5851edfd18656264b3025422bf71c51d5c025b43eb81
+    Ordinary 20:1 menu (41 base time units): 0.006295786
+    Ordinary 28:2:1 menu (35 base time units): 0.008684718
+    Rate ratios to the published 95% and ideal switched schedules: 1.041469, 1.160006
+    Minimum relative throughput for fixed-dwell certificate: 0.9233918
+
+PASS  04-comparators/check_unlabelled_qutrit_levels.py
+    SHA-256 e79188bcab2d59176e414cb67fe1c2f18bb9c23e47c39a01545a62694d102a8c
+    whole, 2 contacts, success 0.6025373581
+    edges, 2 contacts, success 0.6011408956
+    whole, 2 contacts, success 0.6212642932
+    edges, 2 contacts, success 0.6210131196
+    whole, 3 contacts, success 0.6812921828
+    edges, 3 contacts, success 0.6811166508
+
+PASS  04-comparators/check_weak_program.py
+    SHA-256 110f024bb8de8b24b24b23259c8d260be86e1e7cef63624f94f0b80989be9ae3
+    Scalar positivity and marginal weights verified for d=4,8,...,1024.
+    d=4 full simulator minimum eigenvalue -1.61e-16
+    Five-spin nonuniform signed Walsh score QFI 0.033034921710
+    d= 4  q=0.200000000  d^2*q=3.20000  I4=0.256351568
+    d= 8  q=0.021592887  d^2*q=1.38194  I4=0.00283640646
+    d=16  q=0.004490149  d^2*q=1.14948  I4=0.000121328251
+    d=32  q=0.001042899  d^2*q=1.06793  I4=6.53036003e-06
+    d=64  q=0.000252084  d^2*q=1.03254  I4=3.81341423e-07
+
+PASS  04-comparators/integer-dwell-certificate/check_all_integer.py
+    SHA-256 1384858ae514422b94c425fb1790d5331cdd33308db5ebc60cdaeac39f936535
+    Verified finite settings, gap 1/3
+    Verified finite settings, gap 31/33
+    All integer dwell settings have coherent-memory rate at most 0.00975 per 2t.
+    Hybrid, visibility 0.95: [0.01023783308, 0.01023783380].
+    Hybrid, visibility 1: [0.01041494926, 0.01041495014].
+
+PASS  04-comparators/optical-sign-data/verify_optical_dual.py
+    SHA-256 49e17b54c5649e50c2e927ccbef9b9432ca260e4871e7a039e86ab05147cb533
+    uniform: bias <= 40389/50000, success <= 90389/100000; both rational PSD checks passed
+    balanced: bias <= 40979/50000, success <= 90979/100000; both rational PSD checks passed
+
+PASS  05-oracles/check_addressed_bond_linewidth.py
+    SHA-256 6e9967a6d8dffaa92b162ee8b8afb556406de909312ee23d75fc4632805339f4
+    independent dimers; expected null calls >= 1216.9838 ideal, 1977.9912 impaired
+    collective shutter: 42 attempts, local flip 0.0000, location probability 0.96263676
+    collective shutter: 42 attempts, local flip 0.0001, location probability 0.95671156
+    collective shutter: 50 attempts, local flip 0.0005, location probability 0.95542888
+    observed fault bit, 40 ideal attempts: 0.95345945
+
+PASS  05-oracles/check_addressed_oracle.py
+    SHA-256 3d7aa3c1e36e329a40423a2e25f591bb507ba2d66e7fa234571136b575cb49c6
+    Verified 65,536 two-slice basis identities for all 256 three-bit truth tables.
+    Verified the exact Walsh output for every three-bit label and fresh mask pair.
+    Verified chronological hit/miss maps, common-baseline phases and two genie spectra.
+    d=64, required success=19/20: switch 2, ordinary at least 19, ordinary label protocol uses 148, ordinary full-oracle protocol uses 302 packets at the same confidence.
+    d=256, required success=2/3: switch 2, ordinary at least 8, ordinary label protocol uses 105, ordinary full-oracle protocol uses 586 packets at the same confidence.
+
+PASS  05-oracles/check_analogue_bond_oracle.py
+    SHA-256 773f1ebe01390f87f2ac3cf0d2f49f3e5055241cdba51aa548f907f70801f89b
+    phase filter, false/miss <= 3.37597281e-07, 5.06253688e-07
+    conditional search >= 0.993843452, sufficient-pulse probability 0.995371148
+    12500 launches, seven noisy references: success lower limit 0.985018167; Chernoff-only lower limit 0.955350841
+    one-classical-location lower limit: 15561 launches
+    Poisson train: 16400 windows, conservative success 0.967559310, classical minimum 17587
+    one-degree area variation, 44 perfectly heralded attempts: 0.952674902
+
+PASS  05-oracles/check_blind_seed.py
+    SHA-256 c06451159884b773b7e6800427aeed1cf19ca11e1ba1ca31be7dfd4f7c94aaf3
+    n= 3, GF( 4), eta=1/8, guarantees eta >= 1/16, 7 low-weight parities exactly balanced
+    n= 5, GF( 8), eta=1/32, guarantees eta >= 1/64, 30 low-weight parities exactly balanced
+    n= 7, GF( 8), eta=1/64, guarantees eta >= 1/64, 98 low-weight parities exactly balanced
+    n= 8, GF(16), eta=1/128, guarantees eta >= 1/256, 162 low-weight parities exactly balanced
+    n=12, GF(16), eta=1/256, guarantees eta >= 1/256, 793 low-weight parities exactly balanced
+    n=15, GF(16), eta=1/256, guarantees eta >= 1/256, 1940 low-weight parities exactly balanced
+    n=31, GF(32), eta=1/1024, guarantees eta >= 1/1024, 36456 low-weight parities exactly balanced
+
+PASS  05-oracles/check_defect_search_bound.py
+    SHA-256 91208d4ab26bdfcf577c3c1f04492a1ff46d5c702f5794530642e5aa6b1ef95b
+    Distillation: ideal p=0.999461245, certified power=0.924461245, raw calls >= 437, calls per simulated gate >= 18
+    Delta=3.141593 c=0.99  weighted=3  hybrid=16  combined=16
+    Delta=3.141593 c=0.90  weighted=29  hybrid=18  combined=29
+    Delta=3.141593 c=0.50  weighted=370  hybrid=32  combined=370
+    Delta=3.141593 c=0.10  weighted=12210  hybrid=157  combined=12210
+    Delta=0.200000 c=0.99  weighted=252  hybrid=159  combined=252
+    Delta=0.200000 c=0.90  weighted=2903  hybrid=175  combined=2903
+    Delta=0.200000 c=0.50  weighted=37121  hybrid=314  combined=37121
+    Delta=0.200000 c=0.10  weighted=1224979  hybrid=1570  combined=1224979
+    Environment reconstructions, complex optimum, terminal weight and query counts verified.
+
+PASS  05-oracles/check_filter_oracle.py
+    SHA-256 11bbdf606edfcd884804bcc60d60d0b481a2bda4b9bb5e85d3306c68ec153b53
+    Frozen arbitrary axes: squared dark, chronological amplitudes and total dose verified.
+    Between-mark overlaps: independent signs 0, common signs 1, fair common-sign versus bypass 0.
+    Exact reflection: ideal 30-degree example has success 1/16641; parity label has amplitude -kappa/2.
+    Independent 16-dimensional spin-filter check passed; direct chronological reflection succeeds with 1/9216.
+
+PASS  05-oracles/check_force_frequency_oracle.py
+    SHA-256 d880acd416988ed6def3d69ed9b596e14214e87cd78d2e2f987644ef64c79386
+    offset=-7, one-window self phase=-0.03571429, closed-square address phase=-0.14285714
+    offset=-1, one-window self phase=-0.25000000, closed-square address phase=-1.00000000
+    offset=+0, one-window self phase=0.00000000, closed-square address phase=3.14159265
+    offset=+1, one-window self phase=0.25000000, closed-square address phase=1.00000000
+    offset=+6, one-window self phase=0.04166667, closed-square address phase=0.16666667
+    two-window oscillator overlap, initial occupation=0: 0.207879576
+    two-window oscillator overlap, initial occupation=1: 0.00898329102
+    two-window oscillator overlap, initial occupation=5: 3.13278113e-08
+    Unknown strength on 64 grid points: 324 shaped pulses, success >= 0.95338280
+    Direct drive integration, full conjugated histories and square phases passed.
+
+PASS  05-oracles/check_identical_kick_phase_gate.py
+    SHA-256 121f751328a8376c6fdc97fd4d4536e9e0de40d58ab3867e9970442bdb139632
+    q=0.5, target error=0.05, scalar packets=7, fallback error=0.03500216
+    q=0.5, target error=0.01, scalar packets=11, fallback error=0.00765889
+    scalar acceptance=0.316060279, expected 3.163953; unary expected 5.082988
+    expected complete addressed gate, online 5.705447; one-time scalar calibration 3.163953 then 5.082988 per gate
+
+PASS  05-oracles/check_mask_leakage.py
+    SHA-256 fc61be35f581951f9641ed07883607055850cc1b2b630ca96ca3d76882efb617
+    Verified the two-site XOR symmetry and the exact three-vote failure (3n-2)/n^2.
+    Verified two genuinely nonlinear four-sparse phase masks have disjoint heavy spectra.
+    Verified the pi/3 phase-image pair, with squared Walsh magnitudes 13/16 and 1/16.
+    Verified all overlap matrix entries for both chronological choices under four tag models.
+    Verified ordinary tagged-readout error (1-eta)^N/2 for independent classical erasures.
+    d=64, binary task at 95%, eta=0: ordinary lower bound 19, explicit ordinary budget 147.
+    d=64, binary task at 95%, eta=1/64: ordinary lower bound 13, explicit ordinary budget 147.
+    d=64, binary task at 95%, eta=1/8: ordinary lower bound 4, explicit ordinary budget 18.
+    d=64, binary task at 95%, eta=1: ordinary lower bound 1, explicit ordinary budget 1.
+
+PASS  05-oracles/check_phase_memory.py
+    SHA-256 be6aecf68e4be4820e5c39cc2c62dbef7c65928fc0704d0f70821d368d59c5ba
+    1% averaged-channel tolerance: white 4.09388 deg or held 2.89481 deg.
+    64 regions, 256 routes: 2 held-mask switched calls, >=61 refreshed, >=73 ordinary.
+    Passed subset, phase-history, adaptive, physical-port and temporal checks.
+
+PASS  05-oracles/check_program_walk.py
+    SHA-256 6cccba71704b45202612fbaad5dae7b577c0ab9893f8821ace08ed63516cf59a
+    q=8: E[T]=7.000000000, raw at 70%=10.000000000, visibility=0.884806466
+    Finite-grid recurrences and continuum deadline counts passed.
+
+PASS  05-oracles/check_quadratic_response.py
+    SHA-256 e4a0a1874e991f839e42d8a24082363594976f0f7da01f2f4abdd933ead4c680
+    d=16, M=65536, restricted gradient trials=63, routed packets=163, failure<=0.0491677916, single-address lower=235, all-chronological lower=1163
+    d=16, M=65536, restricted gradient trials=69, routed packets=175, failure<=0.0298530631, single-address lower=240, all-chronological lower=1351
+    one known-background coupling: 5 switched, error=0.0069093350, at least 1709 ordinary
+
+PASS  05-oracles/check_relative_pump_oracle.py
+    SHA-256 ec2b0390521ec008be6642ecb17b16383174fa6bbbe13a03aafee265cfa61e47
+    Known anchor: p >= 0.1000960130; mean <= 9.990408 packets; 95% by 29
+    Closed geometric-moment bound: p >= 0.0267333604; mean packets <= 74.812892; 95% deadline 222 packets
+    Numerically integrated p: 0.0376043458 to 0.0376045978 (tail allowance 2.5e-07; floating-point evaluation)
+    Mean packets 53.184986 to 53.185342; 95% deadline 158 packets
+    Shared 64-address dark-outcome test: p=0.0153962242, 194 presence packets, 217 location packets at 95%.
+    Physical POVMs, all formal labels, both anchors, and adapted entangled-data branches passed.
+
+PASS  05-oracles/check_restart_phase_search.py
+    SHA-256 d4b2bdd99c4439185ee961dd9ba2365ed236ffb34c02e8ab1f64b37b2e20ef0b
+    256 locations, cap 64, loss 0.050, flag flip 0.005, success >= 0.950623733, ordinary >= 77 serial, 52 interleaved
+    1024 locations, cap 194, loss 0.050, flag flip 0.005, success >= 0.950443929, ordinary >= 309 serial, 206 interleaved
+    4096 locations, cap 780, loss 0.050, flag flip 0.010, success >= 0.950105172, ordinary >= 1235 serial, 823 interleaved
+    4096 locations, cap 1153, loss 0.100, flag flip 0.000, success >= 0.950112514, ordinary >= 1235 serial, 823 interleaved
+    95% asymptotic coefficient <= 0.15780987 for t=19, loss=.05, flag flip=.005
+
+PASS  05-oracles/check_shaped_force_frequency_oracle.py
+    SHA-256 2e2706997b3b50156597671a31e1479c42e54d89d6274de4a0a315ef89a8ce5f
+    real correction: protected offsets +/-64, length 28T, 128 mixer tones, integral power/T 1.601872972, certified amplitude < 0.9683
+    standalone I/Q: protected offsets +/-64, length 17T, 129 mixer tones, integral power/T 1.284583373, certified amplitude < 0.9379
+    All exact rational identities and independent time-domain checks passed.
+
+PASS  05-oracles/check_spatial_angle_noise.py
+    SHA-256 4fe2d35bc4cb78c542f507da7907075c1428922f9f88e9dd21a7dfb7a2d54c38
+    eight-site ring (centered, controlled, active-only errors): (0.11780884713549844, 0.3810720489364452, 0.3810720489364452)
+    parallel variance 0.00421045644089346 local contrast 0.9259975838122738 two-address controlled-active error 0.01656133678626054
+    transverse variance 0.001477774048234945 local contrast 0.9259975838122738 two-address controlled-active error 0.00587629242204285
+    eight-bit camera union bound 5.436276999568099e-05
+
+PASS  05-oracles/check_spatial_phase_filtration.py
+    SHA-256 786ebea9c6e71ee96131097474ff411be3e062c83ae6e92a6eb2813f220b7fe8
+    M=64, c=0.81450625, raw half-diamond=0.331320513
+    L=50, success=0.670152023, conditional error=0.009890336, pairs per attempt=200
+    table learning: 7 blocks/site, error/site=0.002056699, gate error=0.008081597, total raw blocks=448, pairs=1792
+
+PASS  05-oracles/check_spin_memory_oracle.py
+    SHA-256 72af469bde1b58cf240d15d86d2e6b39836e027956a849f86c098bba743c301c
+    128 sites, 21 attempts: worst success >= 0.951752999
+    K=12, mask rank 3: ['1/4096', '513/4096', '1537/4096', '3585/4096', '1']
+    5% polarization: optimal ordinary success at 21 attempts 0.023023029
+    95% crossing at N=1922: previous 0.949907026, current 0.950013103
+
+PASS  05-oracles/check_stationary_masked_search.py
+    SHA-256 b7f65921ae9bcb97e09120c8010339f213d5a0efd1afbf6771bbddda5756dc6b
+    M=1024: routed 34 packets, success >= 0.953677401, ordinary floors by internal dimension {64: 36, 128: 57, 256: 86, 2048: 202}
+    M=4096: routed 67 packets, success >= 0.956774402, ordinary floors by internal dimension {128: 84, 256: 141, 512: 226, 8192: 808}
+
+PASS  05-oracles/check_unknown_mask.py
+    SHA-256 96394d6078529d44d11a9238ada57c29fd363ab04269463579133861450409af
+    Verified 2,788 linear hit probabilities and every corresponding decoding.
+    Verified 17,856 candidate probability bounds over all 256 three-bit objects,
+    all fresh one-bit masks, exact Fourier shifts, granularity, and complete reconstruction.
+    Nonlinear four-line hard pair verified: disjoint supports; identical masked phase profiles.
+    K=4 at 95%: conservative 22 pilots + 44 role samples + 396 fixed-address responses = 462 packets.
+    At d=2,048 uniform routes the ordinary nonlinear binary test needs at least 578.
+
+PASS  05-oracles/check_walsh_spin_oracle.py
+    SHA-256 38ff9261c9fceb88d3a704ea33aba5655a590bb43df97ae598f273d01f5e1015
+    64 addresses: active one block 0.668679487; controlled optimum 0.673816592; active weight 0.976988018.
+    3 blocks: active optimal 0.815658446, controlled attainable 0.820775298.
+    5 blocks: active optimal 0.959179972, controlled attainable 0.961359846.
+    7 blocks: active optimal 0.991116827, controlled attainable 0.991793921.
+    Classical-address Fano lower bound: 9.9381245, rounded up to 10 blocks.
+    Sparse example: 4 frequencies, 64 reconstructed bits, generic 95% bound 490+8163 blocks.
+
+PASS  05-oracles/check_wilson_clock_oracle.py
+    SHA-256 539168b2351e9e90f2aa8f3791d9e572d4a8cff52c0f4767a54e106e9177875e
+    sign herald 0.2165297633, unheralded timing error 0.0000551193; timeout 0.01603357, noisy search success >= 0.96126273
+    unequal gains, p_min 0.20576660, accepted gate error <= 0.00097198, timeout 0.00247136, success >= 0.95780292
+    fixed-route Fourier: false alarm <= 0.00855559, wrong or missed active label <= 0.03675180
+
+PASS  supporting/aa-noise/memory/check_fourth.py
+    SHA-256 6cb0b522990ff3d319a531ad9659caa9c30345e8f1d7a85088e150ba1da7e350
+    Charged-lag switch rate times r 0.08805117158013409 ordered upper 0.06427516666666667 ratio 1.3699096579052161
+    Effective t for two lag settings [0.07885751499051442, 0.17569072564112131]
+    Jacobian [[0.2341891565090974, 0.5878091516761521], [0.8187307530779817, 0.9819518820510906]] determinant -0.25129494642788
+    Switch information per pair [[0.6133520061008715, 0.8542460445756204], [0.8542460445756205, 1.3222731674189507]] determinant 0.08128259517667402
+    Fourth-moment, Maxwell integral, and finite-difference checks passed.
+
+PASS  supporting/aa-noise/sdp/verify_weak_noise.py
+    SHA-256 22fdd1a5891b706d80d623d5317a079c8d3f1072e56c894fe23c879c3ff0185d
+    q<=1/20, t<=1/4: corner F_ord<=937219/125000000, F_switch,eff=324/33325, uniform gain>=1620000000/1249312927 (1.29671275x)
+      At the corner with V=997/1000, exact gain >=25764713280000000/24447271314937261 (1.05388912x)
+    q<=1/10, t<=1/4: corner F_ord<=1877597/62500000, F_switch,eff=256/6825, uniform gain>=640000000/512583981 (1.24857589x)
+      At the corner with V=199/200, exact gain >=405514240000000/384337479860187 (1.05509939x)
+    q<=1/5, t<=1/4: corner F_ord<=60325501/500000000, F_switch,eff=144/1075, uniform gain>=2880000000/2593996543 (1.11025591x)
+    q<=1/4, t<=1/4: corner F_ord<=94488001/500000000, F_switch,eff=4/21, uniform gain>=2000000000/1984248021 (1.00793851x)
+
+PASS  supporting/analogue/audit_hidden_phase.py
+    SHA-256 c17639be63b054e17da18e466251801a2a67e730fce9206fafdfbe74fcfda5a2
+    Opposite-sign switch fringe 0.333333333333. For d=13, ordinary FI 0.006410256410 = 1/(12d).
+    First herald 0.25000000/d, first contrast 1.00000000; second herald 0.37500000, contrast 0.94280904.
+    Adaptive two-exposure purification overlaps 0.85422523, lower bound 0.84889399.
+
+PASS  supporting/analogue/check_amplifier_covariance_data.py
+    SHA-256 6ae667d0bdcd0185f8a1e2ba3479cad5da8f3311eb00e8533bae1a2c68c1d3ca
+    off cross Pearson (I1:I2,I1:Q2,Q1:I2,Q1:Q2) = -0.0003959 -0.0011329 -0.0001422 +0.0021654
+        normalized complex pair correlation 0.0014293, lag-one range [-0.003410, +0.001748]
+        pair magnitudes in three contiguous blocks: 0.0028984 0.0007811 0.0017166
+    on  cross Pearson (I1:I2,I1:Q2,Q1:I2,Q1:Q2) = +0.0088304 -0.0111253 -0.0059705 -0.0105220
+        normalized complex pair correlation 0.0129067, lag-one range [-0.004422, +0.001679]
+        pair magnitudes in three contiguous blocks: 0.0125105 0.0142832 0.0119821
+
+PASS  supporting/analogue/check_broadband_pump_search.py
+    SHA-256 49733c9536f0f032b4e7b76fda21c5727b295e31485a9ba0ba262d05d7397eb3
+    Marked mean 1000.002002000, |omega| 0.001999998
+    xi 1.00, v 1.00, eta 1.00: C0h <= 0.717063331, Chj <= 0.811763486
+       1 lines, ML 10 raw packets, max error <= 0.0359398
+      64 lines, ML 35 raw packets, max error <= 0.0426053
+    xi 0.95, v 0.95, eta 0.90: C0h <= 0.824675313, Chj <= 0.863833203
+       1 lines, ML 16 raw packets, max error <= 0.0457644
+      64 lines, ML 49 raw packets, max error <= 0.0484300
+    xi 0.80, v 0.95, eta 0.90: C0h <= 0.824762117, Chj <= 0.864015928
+       1 lines, ML 16 raw packets, max error <= 0.0458415
+      64 lines, ML 49 raw packets, max error <= 0.0489341
+    xi 0.01, v 0.90, eta 0.80: C0h <= 0.887908606, Chj <= 0.931979587
+       1 lines, ML 26 raw packets, max error <= 0.0454543
+      64 lines, ML 102 raw packets, max error <= 0.0477356
+    Ideal single-line any-negative X readout: 6 packets, miss probability 0.0465255, null false-alarm probability 0
+    Known-line chronological lower bound: 831 packets; genie errors at T-1, T = 0.050048961, 0.049943401
+    Chronological all-line nulling signal counts: 1498 packets, worst-case miss 0.0499867, false alarms 0
+    Fixed global switch: five packets have location error at least 0.490054841 before any readout loss.
+
+PASS  supporting/analogue/check_continuous_force_transduction.py
+    SHA-256 a5d3ca4ab945fe6a1ee8c9c3955c71f302307b7beb841bd3b3dae97d37a7aab1
+    One-quantum Fisher information, closed / optimized / squeezed homodyne: 5.751411 / 7.357589 / 11.860346
+    Microscopic loss ports, Fock input, frequency filter and Fisher optima passed.
+
+PASS  supporting/analogue/check_force_frequency_search.py
+    SHA-256 b544b40b2b157ee5d8a8f80c1b1cfabe6ecbf91310b8671689077e08b386eff6
+      16 bins,  3 iterations, worst success 0.896257760
+      64 bins,  6 iterations, worst success 0.967602824
+     256 bins, 12 iterations, worst success 0.989109654
+    1024 bins, 25 iterations, worst success 0.995351298
+
+PASS  supporting/analogue/check_force_number_and_lens.py
+    SHA-256 a3479f0b85f2f6ca9e3c44d25d0957732b57235e6a2224243c947d9eb339487c
+    Lossy ordinary number increase 0.025657752, null 0.000000000
+    Lossy switched parity dark under null 0.333333333, signal 0.353801170
+    Lossless parity 0.147887324, any change 0.160848189, 95% counts (19, 18)
+    Thermal lens dark 0.023671869
+    Spectral channel, direct Fock law, lens quadrature, Gram equality and energy checks passed
+
+PASS  supporting/analogue/check_frequency_loss_code.py
+    SHA-256 4ace1c79d88b8db5ecb64620738c4296771817c5565b52fedf0af99548e96136
+    64 bands, 768 attempted captures: worst error <= 0.199111053
+    64 bands, 992 attempted captures: worst error <= 0.099727154
+    64 bands, 1202 attempted captures: worst error <= 0.049911894
+    256 bands, 1008 attempted captures: worst error <= 0.199121136
+    256 bands, 1260 attempted captures: worst error <= 0.099525661
+    256 bands, 1490 attempted captures: worst error <= 0.049778627
+    64 bands or healthy, 1000 captures, threshold 49: false alarm <= 0.088062119, signal error <= 0.099661561
+    256 bands or healthy, 1260 captures, threshold 60: false alarm <= 0.097738214, signal error <= 0.099916766
+    Verified six schedules and two health screens in 2.1s.
+
+PASS  supporting/analogue/check_frequency_loss_dark.py
+    SHA-256 01f89c0537eb9b4ed07b6feace2af693dbf948b0a4e13238c114eaa1299a26c2
+    K=64, N=1089, maximum error <= 0.099847902
+    K=256, N=1378, maximum error <= 0.099902695
+
+PASS  supporting/analogue/check_frequency_parity_address.py
+    SHA-256 45a7fc86c0b42c86659368e6a933f8ae2ab537c2d2dad0e8a380c501ad179648
+    Unmarked bypass: I0=0.001084091250 nats, lower=2249.507104 (ceil 2250), ML upper 10547; ideal switch 72; direct emitted-photon monitoring 6.
+    Switch, visibility 0.9, survival 0.8: 194 packets at 95%.
+    Switch, visibility 0.8, survival 0.7: 346 packets at 95%.
+    Switch, visibility 0.5, survival 0.7: 1197 packets at 95%.
+    Matched, K=64: q=3/8, odd=3/10, first dark-Z budget with 95% is 78, success=0.950337025, previous=0.946949478.
+    Cold mixed input, q=0.00194742, K=128, 1 darks, E[raw]=8, success=0.445982835.
+    Cold mixed input, q=0.00194742, K=128, 3 darks, E[raw]=24, success=0.764737748.
+    Cold mixed input, q=0.00194742, K=128, 5 darks, E[raw]=40, success=0.901270065.
+    Cold mixed input, q=0.00194742, K=128, 8 darks, E[raw]=64, success=0.977625746.
+
+PASS  supporting/analogue/check_hawking.py
+    SHA-256 25ce969a6a36a1168bd8716a5c670f6504666f6911d7fb6b492239ce7bc08055
+    Both outputs, d=64, F switch and ordinary upper: 0.14285714285714285 0.0625
+    Distinct 90% loss ports, d=64, switch FI: 0.07805912903535149
+    Exterior only, d=48 and 64, X endpoints/FI/ordinary upper: 0.8348254011765982 0.6319611131276535 0.022262963743252165 0.015625 0.01171875
+    Gaussian exterior fringe increases across test correlations: [0.7266412281392965, 0.7475703373269026, 0.7756321498194177, 0.8170885569577433]
+    TMSV vs correlated coherent radiation, r=.5, vacuum loss, one-shot EPR test: 0.6766121784019743
+
+PASS  supporting/analogue/check_hawking_jaynes_cummings.py
+    SHA-256 84475aa57d71e57c529d85a6a0c9335cb9b423250d3947b0076400c7f4d4498f
+    All four single-rail inputs attain the Helstrom success probability.
+    lambda  cutoff   JC success    Helstrom      gap       state tail bound
+     0.05      10   0.549874968   0.549875312   3.432e-07  4.88e-15
+     0.10      12   0.598998999   0.599009901   1.090e-05  1.00e-13
+     0.20      18   0.691968866   0.692307692   3.388e-04  5.24e-14
+     0.40      31   0.835083960   0.844827586   9.744e-03  1.84e-13
+     0.70      78   0.837572310   0.969798658   1.322e-01  5.79e-13
+     0.90     263   0.591537584   0.997237569   4.057e-01  8.32e-13
+
+PASS  supporting/analogue/check_horizon_partner_readout.py
+    SHA-256 fa5524c82544bf278525c15594c3c9052a0e31025b0b327b0adf69676a243bd0
+    r=0.35 n=0.2 eta=0.7  QFI(r|n)=2.656689570  homodyne=2.030422257  QFI(r|n,eta)=0
+    r=0.65 n=0.15 eta=0.6  QFI(r|n)=1.241223743  homodyne=0.833056227  QFI(r|n,eta)=0
+    r=0.5 n=0.5 eta=0.8  QFI(r|n)=4.359246683  homodyne=2.769019856  QFI(r|n,eta)=8.9e-16
+    asymmetric stimulation: double ratio=0.0555049113, inferred r=0.5300000000
+
+PASS  supporting/analogue/check_log_horizon.py
+    SHA-256 24571892ce4af1b94a497c2f26ca52208886c021cea6e7ff61c1743a9dd8aeb5
+    log aperture 2.772588722, momentum sign mean 0.207227627, ideal infinite mean 0.655794203
+    FI full log Fourier 2.562416074, momentum sign 0.682885863, dilation timing bit 0.480453014, flagged dilation bit 1.138851589
+    Ideal collective ordinary decision at 10 and 11 packets: 0.948238862, 0.956390146
+
+PASS  supporting/analogue/check_matched_thermal_idler.py
+    SHA-256 409ac2e2d6030e5084276854020c221481d26c78940bcdaf1794143155b89e55
+    Matched vacuum mu=.5, bath=1: quadrature-sign success 0.7284409891
+    Matched vacuum mu=.5, bath=20000: quadrature-sign success 0.7499999999; bath times loss-angle gap 0.7070891044 (limit 0.7071067812)
+    Matched one-photon probe, signal-only count success 0.6666666667
+    Matched vacuum, outgoing PNR passive-only flag 0.2113248654; pre/post PNR success 0.7166666667
+    Reciprocal one-photon, unambiguous number flags: passive 0.2345052782, active 0.2500000000
+    Reciprocal eta=.5, G=2, bath=1, one-photon probe (error probabilities):
+      outgoing number: 0.1105124795
+      outgoing coherent: 0.0298461714
+      tagged number: 0.0740740741
+      tagged coherent: 0.0173682819
+      coherent purifier: 0.0110970821
+
+PASS  supporting/analogue/check_mechanical_phase_memory.py
+    SHA-256 f312181b17984f6b5d035d297e81f78d1b2c42f4fa84051163b89ea5cec81b0a
+    differential visibility 1.00: 22 packets, error=0.04212417
+    differential visibility 0.98: 22 packets, error=0.04577469
+    differential visibility 0.90: 26 packets, error=0.04833750
+    differential visibility 0.80: 34 packets, error=0.04826269
+    differential visibility 0.50: 94 packets, error=0.04749715
+    22-packet contrast threshold 0.958193683
+    kept=1.0, signed contrast=0.4774611: 22 packets, error=0.0421242
+    kept=0.5, signed contrast=0.4774611: 44 packets, error=0.0495841
+    kept=1.0, signed contrast=0.2387305: 94 packets, error=0.0474971
+
+PASS  supporting/analogue/check_off_grid_force.py
+    SHA-256 24d32a0fa8ce9129f54809f7096e1f468c18516b7b779d851a592d6b6d902a4d
+    square: energy-time integral=5.235987756, pulse power integral=6.283185307, phase slope per bin offset=-32.898681221
+     M=64 N= 0 offset=0.000: worst=0.96760282
+     M=64 N= 0 offset=0.005: worst=0.75652419
+     M=64 N= 0 offset=0.010: worst=0.44158735
+     M=64 N= 0 offset=0.025: worst=0.15556854
+     M=64 N= 0 offset=0.050: worst=0.17446651
+     M=64 N=10 offset=0.000: worst=0.96760282
+     M=64 N=10 offset=0.005: worst=0.68400819
+     M=64 N=10 offset=0.010: worst=0.46289535
+     M=64 N=10 offset=0.025: worst=0.27731835
+     M=64 N=10 offset=0.050: worst=0.26767598
+    opposite squares: energy-time integral=5.235987756, pulse power integral=6.283185307, phase slope per bin offset=-32.898681845
+     M=64 N= 0 offset=0.000: worst=0.96760282
+     M=64 N= 0 offset=0.005: worst=0.75909523
+     M=64 N= 0 offset=0.010: worst=0.41473356
+     M=64 N= 0 offset=0.025: worst=0.03304198
+     M=64 N= 0 offset=0.050: worst=0.10815145
+     M=64 N=10 offset=0.000: worst=0.96760282
+     M=64 N=10 offset=0.005: worst=0.75847206
+     M=64 N=10 offset=0.010: worst=0.42509279
+     M=64 N=10 offset=0.025: worst=0.27677474
+     M=64 N=10 offset=0.050: worst=0.26904708
+    Continuous-force histories, detuning slopes, motional closure and finite search checked.
+
+PASS  supporting/analogue/check_off_grid_force_search.py
+    SHA-256 99f5bbafa7366d455c26208a98166951b13c9ab5bc5b67bbbf1b600cca01eefa
+    Uniform native-scan lower success bound 0.775541586
+    Offset 0.000 bins: lowest six-step success 0.996585681
+    Offset 0.010 bins: lowest six-step success 0.958286840
+    Offset 0.020 bins: lowest six-step success 0.850676931
+    Offset 0.030 bins: lowest six-step success 0.705567783
+
+PASS  supporting/analogue/check_optimal_rotation_packets.py
+    SHA-256 3a6d854c07c00d34e7e066d81a832693cf6eff0f8019092938bea8208d9ac031
+    22 adaptive uses, latent-coin error floor: 0.05170421486
+    23 balanced       joint error 0.05182217320, certified interval [0.05182216942, 0.05182217336]
+    24 balanced       joint error 0.04864839009, certified interval [0.04864838616, 0.04864839027]
+    23 Gaussian       joint error 0.04990213639, certified interval [0.04990213243, 0.04990213696]
+    23 three products joint error 0.04990697801, certified interval [0.04990697446, 0.04990697819]
+    25 single Y readouts, majority error: 0.04714378458
+
+PASS  supporting/analogue/check_outgoing_idler_receivers.py
+    SHA-256 08ffae2b28babf350ce0d056a7bd08524fccf470145f8b6ce037684433e74878
+    Signal count, two-mode count, quadrature signs, joint optimum, number tag, purifier:
+    0.5546875000 0.5725282964 0.6762528577 0.7355626282 0.7534547007 0.7757712905
+    Opposite-setting clicks on gain/loss 0.2314010889, 0.2743510246
+    Symmetric exact flag 0.1255261701, expected packets 7.9664663
+    Thermal input tail at number 39: 9.094947017729282e-13
+
+PASS  supporting/analogue/check_parity_band_detuning.py
+    SHA-256 85a96eb111bedd60b1047330d6ebdbdf7c1f592ecbb0c6502cea656041ff425b
+    360 closed rational tiles cover 8.1 <= b <= 9.9.
+    Uniform information upper bound 0.0020796288 nats/specimen; Fano lower numerator 2.4386709688.
+    95% localization: at least 1173 ordinary specimens; 209 switched specimens suffice (error <= 0.04942014).
+
+PASS  supporting/analogue/check_passive_mixer_phase.py
+    SHA-256 adc349ff434939b2de450aa2245db1588c5ff92bea0273fa5dba4ff088a9adcd
+    Mixing probability, thermal mean, tagged/plain contrast, majority packets, chronology bracket
+    0.5 100 0.543182775 0.497506229 9 9 168 232
+    0.5 1000 0.544967292 0.499750062 9 9 1662 2304
+    1.0 100 0.607150708 0.396809545 7 17 None None
+    1.0 1000 0.609667714 0.399680096 7 17 None None
+    Single-photon subset, mean 1, nine incident packets: success 0.962457657
+
+PASS  supporting/analogue/check_passive_retarder_loss.py
+    SHA-256 f6c4516c8b32049ae2890d6f26bdcdea42be4922b71503434bf201ea52daf55d
+    loss=0.00, collected=0.000, d_tag=0.544967292, d_plain=0.499750062, tag/one-parity-field budgets 9/9
+    loss=0.10, collected=1.000, d_tag=0.537114049, d_plain=0.499093681, tag/one-parity-field budgets 9/9
+    loss=0.50, collected=1.000, d_tag=0.494586642, d_plain=0.479769623, tag/one-parity-field budgets 11/11
+    loss=0.90, collected=1.000, d_tag=0.424901357, d_plain=0.422086570, tag/one-parity-field budgets 15/15
+    loss=0.50, collected=0.999, d_tag=0.267452472, d_plain=0.266453343, tag/one-parity-field budgets 37/37
+    loss=0.50, collected=0.995, d_tag=0.058346633, d_plain=0.058346579, tag/one-parity-field budgets 793/793
+    loss=0.50, collected=0.990, d_tag=0.020377745, d_plain=0.020377736, tag/one-parity-field budgets None/None
+    loss=0.50, collected=0.900, d_tag=0.000269156, d_plain=0.000269073, tag/one-parity-field budgets None/None
+    loss=0.50, collected=0.000, d_tag=0.000001495, d_plain=0.000000996, tag/one-parity-field budgets None/None
+    Phase plates around loss, escape-mode overlap=1: control contrast=0.479769623, packets=11
+    Phase plates around loss, escape-mode overlap=0.999: control contrast=0.266506672, packets=37
+    Phase plates around loss, escape-mode overlap=0.995: control contrast=0.058435598, packets=791
+    Phase plates around loss, escape-mode overlap=0.99: control contrast=0.020444023, packets=None
+    Phase plates around loss, escape-mode overlap=0: control contrast=0.000001992, packets=None
+    Thermal Fock sum and conditional missing-photon coherences verified.
+
+PASS  supporting/analogue/check_penrose_partner_data.py
+    SHA-256 b7f602f053c69388bc1b6eb392e3def25dd61417ea9ad91bf694d4d4b4554214
+    probe2_linear        R=0.97754787 I/S=0.06182115 S_core/S=0.02778378 I_core/I=0.10869533
+    probe2_8mW           R=1.05458556 I/S=0.24614852 S_core/S=0.01645955 I_core/I=0.23404145
+    probe3_8mW           R=1.00341829 I/S=0.09018841 S_core/S=0.00244796 I_core/I=0.06162616
+    probem1_8mW          R=0.88432315 I/S=0.00349896 S_core/S=0.11530901 I_core/I=0.01054676
+
+PASS  supporting/analogue/check_phase_calibration.py
+    SHA-256 948a60147044054fb113215219612c87996c425dd1257189ba511aa7afe87779
+    sum error 0.0000 pi, magnitude 1.00000000, dark 0.05000000/0.12500000, M=1682
+    sum error 0.0050 pi, magnitude 0.98143268, dark 0.05835529/0.13190396, M=1903
+    sum error 0.0075 pi, magnitude 0.95873555, dark 0.06856900/0.14034509, M=2189
+    sum error 0.0100 pi, magnitude 0.92788907, dark 0.08244992/0.15181981, M=2611
+    sum error 0.0300 pi, magnitude 0.51584046, dark 0.26787179/0.30547723, M=17911
+    Opposite errors: magnitude 1.00000000, dark 0.05000000/0.12488435, M=1686
+
+PASS  supporting/analogue/check_pump_phase_persistence.py
+    SHA-256 ea0a793d979763621e5e2b9566ebe0b8a4822cc6f3065cce9a56f1e5df303631
+    N=10  sigma/eps=0: d=0.614894845, 7 doublets = 14 ordinary packets
+    N=10  sigma/eps=0.25: d=0.497044334, 11 doublets = 22 ordinary packets
+    N=10  sigma/eps=1: d=0.207273023, 63 doublets = 126 ordinary packets
+    N=100  sigma/eps=0: d=0.610560577, 7 doublets = 14 ordinary packets
+    N=100  sigma/eps=0.25: d=0.507667514, 9 doublets = 18 ordinary packets
+    N=100  sigma/eps=1: d=0.220409021, 55 doublets = 110 ordinary packets
+    N=1000  sigma/eps=0: d=0.610010244, 7 doublets = 14 ordinary packets
+    N=1000  sigma/eps=0.25: d=0.508626750, 9 doublets = 18 ordinary packets
+    N=1000  sigma/eps=1: d=0.221755590, 55 doublets = 110 ordinary packets
+    Serial hot/vacuum, sigma=0: contrast 0.609554648, 14 packets
+    Serial hot/vacuum, sigma=0.00025: contrast 0.508247040, 18 packets
+    Serial hot/vacuum, sigma=0.001: contrast 0.221590603, 110 packets
+    Signal phase bias, second mean=2002: five-doublet miss=0.041560867
+    Signal phase bias, second mean=1: five-doublet miss=0.041699349
+    Conditional qubit phases, geometric count probabilities and budgets checked.
+
+PASS  supporting/analogue/check_pump_phase_purification.py
+    SHA-256 35bbc1d3f4d1ad684384703fa9f29d5f24085e6461760bd49030b3aafe1aab4d
+    Vacuum signal probability 0.998002000162, conditional root fidelity 0.447750561215
+    Vacuum conditional success 0.947079253302, fair abort success 0.946185989026
+    All signal counts, joint conditional measurement: one 0.947164739407, two 0.989881324560
+    A classical initial-number tag gives identical outputs for these two signs in the unmodified chronological circuit after common-phase averaging.
+    One-specimen success upper bound for this circuit with known phase: 0.947800569209
+    Mean initial occupation 1032, all-count one-specimen success 0.949918547612
+    Mean initial occupation 1033, all-count one-specimen success 0.950001288153
+
+PASS  supporting/analogue/check_quantized_squeezer_pumps.py
+    SHA-256 b983db03d990dfd4476c1a8c63a6c0aa106c9680d69b2c48b7eec48ffcae6a94
+    Jensen necessary total 1660731.760399; exact Helstrom threshold 1660731.85779..1660731.85779
+    Ordinary one-port nulling total 2302585.860523
+    Upper rectangle sums J=1415.40521611, C=5789291.324296
+    error 0.10: full state P>=200,337,193, traced pumps P>=57,892,914 per pump
+    error 0.05: full state P>=801,348,771, traced pumps P>=115,785,827 per pump
+    error 0.01: full state P>=20,033,719,259, traced pumps P>=578,929,133 per pump
+    First-contact J=707.698075, C=1280845.596426; at P=1e9, 7-switch success>=0.966281567, chronological packets>=82 (preceding upper 0.948918624)
+
+PASS  supporting/analogue/check_quantum_force_source.py
+    SHA-256 a81861f73912cea1bf1ddf34ac341d71d19399c29043728db318db338498412c
+    a=0.5000, b=0.5000, N=0, herald=0.11492442, Bell fidelity=0.68393972
+    a=0.2500, b=0.4500, N=0.35, herald=0.02488822, Bell fidelity=0.70308165
+    Number-resolved ordinary Bell herald 0.52160696; three-contact Bell fidelity 0.60393979
+    a=0.8862, b=0.8862, N=0, herald=0.50000000, Bell fidelity=0.52160696
+    Thermal exchange, one pulse 0.35126381/0.70252761; two pulses 0.30881525/0.61763050
+    Oscillator trace, partial transpose, fixed-order controls and thermometry checks passed.
+
+PASS  supporting/analogue/check_retarder_drift.py
+    SHA-256 ed8da33231fc61143bb8ca2b713979db9f3a126684ba1c90005045416aed33af
+    RMS physical angle 15 deg, iid / Brownian minimum: (1656, 1656)
+    RMS physical angle 5 deg, iid / Brownian minimum: (1609, 1609)
+    RMS physical angle 2 deg, iid / Brownian minimum: (1379, 1379)
+    RMS physical angle 1 deg, iid / Brownian minimum: (913, 913)
+    RMS physical angle 0.5 deg, iid / Brownian minimum: (388, 389)
+    RMS physical angle 0.25 deg, iid / Brownian minimum: (118, 119)
+    RMS physical angle 0.1 deg, iid / Brownian minimum: (20, 21)
+    RMS physical angle 0.075 deg, iid / Brownian minimum: (12, 13)
+    RMS physical angle 0.05 deg, iid / Brownian minimum: (6, 7)
+    Thermal pure-program and wrapped Gaussian phase-program bounds checked.
+
+PASS  supporting/analogue/check_rotating_conductor_data.py
+    SHA-256 d975d17b5f05580def8460b3e333cbfcf3645879557799faf631bcac10cb1d21
+    P2 no-cylinder max 0.091857393 V at 1160.361520 Hz
+    P2 +700 Hz max 1.631226696 V at 1223.519751 Hz
+    Ratio of sampled maxima 17.758251581
+    Common carrier 1181.043445601 Hz, |F| = 666.666666667 Hz
+      no cylinder: 0.0884630715 V rms, -53.48757575 degrees
+      + rotation: 0.2076900716 V rms, 51.27060505 degrees
+      - rotation: 0.0199672873 V rms, 1.01637148 degrees
+    Fixed-carrier amplitude ratio 10.401516684, phase difference 50.25423357 degrees
+
+PASS  supporting/analogue/check_sakharov_phase_readout.py
+    SHA-256 363e05f3f801bf9d62dfce167a38aae8df990683004b5d36a4daeac7d87f5088
+    n=0.5, thermal=0, eta=1: density FI 3.00000000, output QFI 3.00000000
+    n=0.5, thermal=0, eta=0.8: density FI 1.45454545, output QFI 1.65517241
+    n=0.5, thermal=0.25, eta=0.8: density FI 1.77049180, output QFI 2.51162791
+    60-degree phase separation: variance ratio 3.483417391, 8-image threshold 13.432049390 times the smaller variance, each conditional error 0.043018599
+    routed vacuum spare restored: all control/reference/target amplitudes and dwell exposure agree
+
+PASS  supporting/analogue/check_speedmeter_data.py
+    SHA-256 5cf6e6743b57c9ade999f1b49fcb28d5e151ca26f4c2ad1ecc5c40dff91e3a3d
+    Hamburg: 30 visible position-port bins. Fitted pole 927 kHz, RMS 0.0827 dB.
+    Independent 840 kHz pole, gain only: RMS 0.1529 dB.
+    Median upper-minus-lower band response: speed +5.351 dB, position -2.547 dB.
+    22 membrane bins: median position–speed 8.235 dB, range 6.910 to 9.572.
+    Stanford Sagnac: optical delay 5.5005 ns gives first peak 90.901 MHz.
+
+PASS  supporting/analogue/check_squeezer_path_loss.py
+    SHA-256 611188989310647f03b71b174e0f151ec856715edaecfc13a38a5dd5f10dfe8c
+    theta 1.0, overlap 1.0: inverse visibility 0.33244637, successes [0.57675458 0.57812855 0.57809598]
+    109 packets with majority: 0.950039921
+    theta 1.5, overlap 1.0: inverse visibility 0.33244637, successes [0.58323602 0.5906893  0.59052062]
+    theta 1.0, overlap 0.0: inverse visibility 0.24968770, successes [0.55002973 0.55021664 0.55020994]
+    267 packets with majority: 0.950200114
+    theta 1.5, overlap 0.0: inverse visibility 0.24968770, successes [0.56004038 0.56188748 0.56183141]
+    Fock overlap with shared and tagged losses, inverse visibility, bulk and detection checks passed.
+
+PASS  supporting/analogue/check_squeezer_seed_bound.py
+    SHA-256 107358122962ad026f84ff875de216580de98602df8a24e040a97e4ed849276f
+    Fock, adaptive, seed and comparator checks passed. Storage 95.07799421%, redistribution 96.51545926%.
+
+PASS  supporting/analogue/check_superradiant_dispersive_phase.py
+    SHA-256 326972a079830340709cffd310887fa6d8c5308d9407defe45e700498b09bc6d
+    gain pilots: pairs=32, coverage=0.95, power>=0.98910771
+    gain pilots: pairs=40, coverage=0.95, power>=0.99778410
+    idler=0: Dswitch=0.467587333
+    idler=0.5: Dswitch=0.437266726
+    idler=1: Dswitch=0.409705435
+    one-pole example: detuning/linewidth=17.4055114, strength/linewidth=0.2144648
+    switch packets=15, error=0.045657131, passive packets>=173, one-passive-D<=0.098172306
+
+PASS  supporting/analogue/check_tidal_reciprocity.py
+    SHA-256 df4eb36b4e568c83a27f7f9c1a700c950332e26f479a2d4c8cc5f116a0933b4e
+    Exact transfer identities and conventional recoil differences verified.
+    One-packet momentum-threshold success: 0.8479432107116395
+
+PASS  supporting/analogue/check_vortex_wavefront.py
+    SHA-256 bda4e3599a0969fa215f84daa56d6b0a6e3ce336cac4dbcfba99dc13561da95a
+    c_p=0.361190, c_g=0.197340 m/s, |d phase/d circulation|=397.991605.
+    Grating return, conventional mode fringe, mirror phase and loss optimum agree.
+
+PASS  supporting/analogue/check_weak_mechanical_kicks.py
+    SHA-256 4149a28c25522fd35b1a1f37440978738ea88027044420db82c8cd47dc21726b
+    Switch v=1, eta=1: endpoint bias 0.0985135426, single-packet Y bias 0.0196026666
+    Switch v=0.96, eta=0.97: endpoint bias 0.0555193220, single-packet Y bias 0.0188185599
+    Ordinary t*=0.0041024112, endpoint-coin floor 160,759, Gaussian floor 10,122
+    Certified finite ordinary floor at t=.00411: 160,165
+    Ideal switch 39 x 25 = 975 packets, majority error 0.0471488747
+    Ideal switch 23 x 33 = 759 packets, certified error <= 0.0489049776
+    Lossy switch 6 x 798 = 4,788 launches, exact majority error 0.0159339405, affinity upper 0.0499822376, adaptive channel-extension floor 515
+    Lossy switch 6 x 469 = 2,814 launches, certified error <= 0.0499645458
+    chi=0.02, lambda=0.01: ordinary t*=0.00019900, Gaussian floor 28,904
+    chi=0.02, lambda=0.95: ordinary t*=0.11691912, Gaussian floor 353
+    chi=0.02, lambda=1: ordinary t*=0.99999175, Gaussian floor 32
+    chi=0.005, lambda=0.01: ordinary t*=0.00004994, Gaussian floor 462,074
+    chi=0.005, lambda=0.95: ordinary t*=0.03127361, Gaussian floor 5,271
+    chi=0.005, lambda=1: ordinary t*=0.99999948, Gaussian floor 126
+
+PASS  supporting/analogue/maastricht-speedmeter/verify_maastricht.py
+    SHA-256 3a4928cbca99af7dd787a96e5ba7bc60f126d09cbcce5e2c7c29b2760104a539
+    CSV rows: 512, 512. Strict 100 kHz splice: 1010.
+    Real least-squares gain alpha = -0.360837176217
+    Band (kHz)     rows    raw slope    smooth slope   smooth R^2   median smooth phase
+       15–100       511     1.144230      1.157655      0.822901     95.757 deg
+       15–300       760     0.963315      0.983974      0.905756     93.366 deg
+      100–300       249     0.944386      0.963075      0.932634     85.548 deg
+       15–500      1010     0.919475      0.943425      0.906209     89.210 deg
+    Nearest Fourier samples: Hz, raw magnitude, smooth magnitude, smooth phase
+       19990.215    0.038010    0.037984    132.283
+       24980.430    0.053337    0.043358    106.254
+       49931.507    0.097297    0.091229     79.969
+       99833.659    0.175513    0.176274     93.459
+      199921.721    0.328660    0.320518     84.782
+      300215.264    0.511025    0.446760     71.807
+      500000.000    0.736094    0.749712     62.813
+
+PASS  supporting/analogue/rotating-conductor-data/check_time_trace.py
+    SHA-256 3725945a9632e38e50365d45f45af147085f6245dffa383e5783ee8e0e369020
+    125000 scope samples, 12500 Hz, 1000 samples per block
+    growth_7_00_to_7_80: 11 blocks, log peak voltage slope 2.002468 /s, R^2 0.997610
+    growth_8_16_to_8_56: 5 blocks, log peak voltage slope 4.992234 /s, R^2 0.991998
+    CH3 maximum 4.112293 V at 8.760 s elapsed
+    CH3 median before 5 s: 0.020738 V; after 9.2 s: 0.022100 V
+
+PASS  supporting/band-tracking/check_tracking.py
+    SHA-256 86178ccb2d842c3a1f221fd5c068ac4e2a9045c9b48176ef5dda6069a9262a53
+    Six switch specimens, conditional successes: 0.7122997641563416 0.6789341568946838
+    Minimum ordinary specimens: 256 0.01 0.01 => 13
+    Minimum ordinary specimens: 128 0.01 0.005 => 10
+    Minimum ordinary specimens: 64 0.01 0 => 7
+    Ordinary FI cap: 0.128078125
+    Ordinary FI cap: 0.071875
+    Same-pulse addressed FI: 652864/4322241 0.15104756999898894
+
+PASS  supporting/broadband/check_broadband.py
+    SHA-256 15d70d2a2ed5c854ece3db67b1ea66124a28c4d49bf210a6bea8272f556cf8d1
+    Three chips (Fraction(3, 4), Fraction(1759, 2500)) ordered equal-prior upper 0.634194780974791
+    Off-grid: lower product mean=0.035989607695; switch success>=0.725966232217; ordinary success<=0.552664170019
+    Check with random memory channels: path sum / recursion residual=1.95e-16, distance=0.00336491, bound=0.02877093
+    Second-order recurrence and linewidth reconstruction checked.
+
+PASS  supporting/broadband/check_higher.py
+    SHA-256 f456417f6eeef63c61d21953de82fb5dcbae6cb12c1b14601acb68f1477f51a5
+    five-step noncommuting channel double expansion error 1.3311106448512297e-16
+    three-sign, two-block marked success 2989441/4000000 0.74736025
+    ordinary six-cell success <= 0.5586531583021345
+
+PASS  supporting/correlated-rotations/check_covariance.py
+    SHA-256 e24c6fea7cd361fade562efdd4bafa90424eee34a99ffe3c59bb80a37c1db128
+    negative covariance single: upper bound 0.10501 verified
+    negative covariance multi: upper bound 0.13833 verified
+    positive covariance single: upper bound 0.10501 verified
+    positive covariance multi: upper bound 0.13833 verified
+    control visibility 1.00: switched Fisher 0.1496012759
+    control visibility 0.98: switched Fisher 0.1448630729
+    control visibility 0.95: switched Fisher 0.1384458089
+    control visibility 0.90: switched Fisher 0.1292830296
+
+PASS  supporting/correlated-rotations/check_echo_band_and_axes.py
+    SHA-256 c7a04baadae329c3c72aea98e6e288fe5183caccf37ecb74a36016ee5397fa33
+    Acute 60-degree angle: p_router=0.569495866, p_ordinary_best_gain=0.548112522
+    Bandlimited, N=1: p_router=0.543945312, p_ordinary<=0.503739387
+    Bandlimited, N=347: p_router=0.950050195, p_ordinary<=0.569432605
+
+PASS  supporting/correlated-rotations/check_feedback_clock.py
+    SHA-256 0a560fccd59edf9111ef259feddbd7d0ac5a206d68c79fdedf3b8c725542e56c
+    R=9pi V=1.00 eta=1.00: J>0.04133891, J/u>0.37205016, ratio>1.09326
+    R=9pi V=0.99 eta=0.99: J>0.03984646, J/u>0.35861813, ratio>1.05379
+    R=9pi V=0.98 eta=0.98: J>0.03840935, J/u>0.34568412, ratio>1.01578
+    Every real R >= 160: uniform gain factor 1.0096606
+    Every real R >= 200: uniform gain factor 1.0262697
+    Every real R >= 256: uniform gain factor 1.0404943
+
+PASS  supporting/correlated-rotations/check_feedback_delay.py
+    SHA-256 5001454214c91ab361707796593fae250d18ce82af1bbd352650589d1498a88d
+    Current-packet feedback, pair cap and expected dwell cap: 0.0375766122, 0.3403113107
+    Live gain factor per attempt, sufficient Gamma*t_c: 1.7395687, 0.1651
+    Live gain factor per attempt, sufficient Gamma*t_c: 1.3376086, 0.4931
+    Ordinary first-triplet-only dwell rate at q=8/3: 0.115906386
+
+PASS  supporting/correlated-rotations/check_finite_capture.py
+    SHA-256 3d257a15fd910673b95e00429e31b5a22929e821bdea991d5bd41963960ff6d0
+    local r=0.6927367509, k=-0.1786126595, area slope=0.6935665335, gain=28.6023512
+    Fisher for linewidth 0.07196338 0.066541507 0.050513437
+    nine half-periods r=0.6931422473, weight=-0.1747817412, Q=20.39577, gain=256.276887, slope=0.69315213
+    rectangular r=0.71717768, calibrated v'=-0.04535961
+    sin-squared lobes: r=0.692906980, k=-0.108740533, gain=52.7718422, slope=0.693391494
+    finite k=-0.1794892406, r_lo=0.2874785217, r_hi=1.3852799572, gain=28.6327384
+    finite remaining success gap: 11-bit wrapped >=0.000414104, 12-bit clipped >=0.000928505
+    N=100, guard 4/Gamma: TV_area<=0.07850315, TV_path<=0.12887275, score variance factor<=1.00067097
+    N=100, guard 6/Gamma: TV_area<=0.00843160, TV_path<=0.01743959, score variance factor<=1.00001229
+    N=100, phase-matched T/tau=5.49938100, Gamma*G=3.04761290, TV_area<=0.00485579, score variance factor<=1.00000221
+
+PASS  supporting/correlated-rotations/check_finite_gain.py
+    SHA-256 931447571abe11f631454cba625da1f59dcdafb5dfd185df5093b071d48c6e40
+    1176 cells certify the single-pair ordinary bound 0.116484
+
+PASS  supporting/correlated-rotations/check_gain.py
+    SHA-256 4277606d19c06e1e7c0ea11e98d0f0d2c8f22722283f31d9a1ab88e9c07a0beb
+    gain-cover.json 1758 rectangles. Ordinary bound for both signs: 0.145998
+    dose-cover.json 397 rectangles. Ordinary bound for both signs: 0.08089614651595364
+    Switched information per unit quadratic exposure exceeds 0.08185035486135347
+
+PASS  supporting/correlated-rotations/check_lag.py
+    SHA-256 6f51ebc8478a0cbd123d8c005913e7a0ae9469e61766290ea4277ab511c1eca0
+    switch at q 12/5 achieves at least 0.03967 in matching units
+    switch at q 16/5 achieves at least 0.13451 in matching units
+    129 intervals, two signs, three vertices per sign
+    all-delay upper bounds, per pair and per unit dimensionless dwell: 0.036788376193828395 0.11899490321127539
+
+PASS  supporting/correlated-rotations/check_live_clock.py
+    SHA-256 5b0137806f945a6e50773fded0618ecda64b7d4d06c3dcb3e729cac900ffcda7
+    V=1 survival=1: I/pair 0.065367200, I/dwell 0.208070261, all-clock factor > 1.74856306
+    V=0.9 survival=0.9: I/pair 0.050262943, I/dwell 0.159991917, all-clock factor > 1.34452638
+    V=0.8 survival=0.9: I/pair 0.042747916, I/dwell 0.136070841, all-clock factor > 1.14350049
+    V=0.75 survival=0.9: I/pair 0.039368045, I/dwell 0.125312379, all-clock factor > 1.05308945
+    omega/Gamma >= 16: one-bit ideal information/dwell > 0.20366260
+    omega/Gamma >= 32: one-bit ideal information/dwell > 0.32538610
+    omega/Gamma >= 64: one-bit ideal information/dwell > 0.41128499
+    omega/Gamma >= 128: one-bit ideal information/dwell > 0.46239677
+
+PASS  supporting/correlated-rotations/check_live_oscillator.py
+    SHA-256 7faa348feb902fedf5139116d86117866fe39863650fafc3f840cdbd6794dc24
+    Covariance FI: three flags 0.2318534179; one flag 3/13.
+    Ratio to certified adaptive cap: 1.67608919.
+    Finite linewidth success: 0.56629126; ordinary <= 0.55728492.
+    Finite linewidth success: 0.64062500; ordinary <= 0.62151967.
+    Orthogonal axes, two carrier aliases: one-pair success 35/64.
+    Native routed Pauli channel and noncollinear sign advantage verified.
+
+PASS  supporting/correlated-rotations/check_local_time_bins.py
+    SHA-256 6614f0cc6422f2a1d714f1d54724dedeb932766b33745ed6d0457b9a7d65976e
+    One constant site inversion, independent clocks: SLD 0.067154253, certified measurement >0.067152989
+    All native timing bins: candidate 0.065031820, certified arbitrary-input upper .06504
+    Opposite native time bins: candidate 0.047607840, certified arbitrary-input upper .04762
+    One permanent inversion: candidate 0.067376522, certified arbitrary-input upper .06739
+    Separate local Bell probes and independent clocks: 0.060967708
+    Balanced independent clocks, singlet weight 1/23: 0.065030975
+    Independent positive-polarity clocks and local readout, double lag: J>0.07336878
+    Any mobile lag, relaxed capture phase and either fixed polarity: J<0.0664194
+    Pointwise singlet-and-clock simulation passed.
+
+PASS  supporting/correlated-rotations/check_real_carrier.py
+    SHA-256 fc937b712805e44c782a9a873c6dabe7fc06e39595af9412b286b93b31c7ab3e
+    original fixed real carrier, any ordinary delay: 0.03389428795841471
+
+PASS  supporting/correlated-rotations/check_real_carriers.py
+    SHA-256 553cef40741a080321843a9df1cb9a6ac7df6a4d9b9e212aa69749a986cc6bcf
+    pair R >=  22: information > 0.03688699; gain > 0.26636%
+    pair R >=  32: information > 0.03818269; gain > 3.78834%
+    pair R >=  64: information > 0.03923067; gain > 6.63695%
+    pair R >= 128: information > 0.03950368; gain > 7.37905%
+    lag  R >=  32: information > 0.11940468; gain > 0.34428%
+    lag  R >=  40: information > 0.12380414; gain > 4.04146%
+    lag  R >=  64: information > 0.13000141; gain > 9.24948%
+    lag  R >= 128: information > 0.13311279; gain > 11.86418%
+
+PASS  supporting/correlated-rotations/check_spatial_echo_sign.py
+    SHA-256 45d35281b546cbace9f2ea414e8fbf0dd428d8353956ac604cdaab9101469587
+    moving spin Pr(X+) = [507, 597] /1024, first 95% = 347 success = 0.95005019
+    local clocks Pr(X+) = [552, 642] /1024, first 95% = 339 success = 0.95000366
+    same-site paths Pr(X+) = [642, 552] /1024, first 95% = 339 success = 0.95000366
+    best equal-power variance 5.369816185814103 TV 0.08795576912439682
+    repeated parity success at n=100 0.8111999901862936
+
+PASS  supporting/correlated-rotations/check_uncertain_carrier.py
+    SHA-256 0b5c0b7c88a3a5c9628532692dbca03c996a255f6667a06d7b784a0ea127f057
+    worst-case switch 0.557454435, chronological ceiling 0.557284924
+    linewidth and carrier information per respective shot: 0.071876384, 0.004125512
+
+PASS  supporting/correlated-rotations/check_wall_clock.py
+    SHA-256 d3f40e53a895bb6689aada31ccea0f9b69cc5ea80eb12a6a1f1fc51fd43c725f
+    Fixed half-period in linewidth units 0.34599115
+    Switch per pair 0.03778404, per dwell 0.10920523
+    Ordinary per pair 0.03558941, per dwell 0.10064900
+    Worst guaranteed ratio for any common overhead: 1.0616654
+    Programmable quadrature, uniform ratio: 1.0209417
+
+PASS  supporting/curvature/check_curvature.py
+    SHA-256 cbb37582e285b7929d4fb2bca17b2b187bd14e05bb6ee65a2595a5b6ff423335
+    Wilson fringe: max error 2.78e-16
+    all planar outcomes: max error 8.33e-17
+    all Sagnac outcomes: max error 8.33e-17
+
+PASS  supporting/dark-matter/check_global_gain.py
+    SHA-256 7d5c0b2b305f7442b926c8d7833ea4c9ae221723a596810a5163706431d1731d
+    Exact polynomial and stationary-point certificates passed.
+    Global relative power gain is between 3.02320436839% and 3.02320436840%.
+
+PASS  supporting/dark-matter/check_hot_parity.py
+    SHA-256 8a60220789793b5fc8e8530fd2fd1d2950e69184e539a324ee12851cf2ed7b86
+    Passed number-characteristic, parity-joint, conditional Gaussian and 480 uniform-rotation checks.
+    click probabilities: switch alone | ordinary parity | switch+parity | ordinary number | switch+number | ordered echo
+    s=0.01, c/s=0, nbar=10: 0.0000499950 | 0.2282608696 | 0.2282932509 | 0.2628703377 | 0.2628987728 | 0.1479864827
+    s=0.36, c/s=0.3, nbar=1: 0.0527472056 | 0.4244256348 | 0.4514610302 | 0.6346590673 | 0.6448563129 | 0.3623250978
+
+PASS  supporting/dark-matter/check_strong_correlation.py
+    SHA-256 3a26e410999645988b086e209611445110094c3348ed1611e08905b32bf930e9
+    s=9/40, r=23/100  ordinary miss [0.6437077324, 0.6437077325]; switch 0.6340715287; switch.
+    s=1/5, r=1/2  ordinary miss [0.6221791915, 0.6221791916]; switch 0.6192484663; switch.
+    s=1/5, r=2827/5000  ordinary miss [0.6098851885, 0.6098851886]; switch 0.6098849346; switch.
+    s=1/5, r=56541/100000  ordinary miss [0.6098833019, 0.6098833020]; switch 0.6098835294; ordinary.
+    s=1/5, r=7/10  ordinary miss [0.5842928600, 0.5842928601]; switch 0.5916675068; ordinary.
+    s=1/10, r=22387/50000  ordinary miss [0.7730765846, 0.7730765847]; switch 0.7730763543; switch.
+    s=1/10, r=44777/100000  ordinary miss [0.7730725241, 0.7730725242]; switch 0.7730728482; ordinary.
+    s=1/100, r=1/3  ordinary miss [0.9739867475, 0.9739867476]; switch 0.9739838120; switch.
+    s=9/25, r=3/10  ordinary miss [0.5163056823, 0.5163056824]; switch 0.5016995066; switch.
+    Weak-s cubic coefficient at r=1/3 and finite crossover sides verified.
+
+PASS  supporting/dark-matter/check_timing_visibility.py
+    SHA-256 e6a7c599a46efcaffbcada5e60563c093e51666ebd93e847b6d2f51775d9b42a
+    g=0, switch hit=0.44875020, ordinary hit=0.45934256, direct Gaussian sample difference=-0.39 standard errors
+    g=0.5, switch hit=0.47699895, ordinary hit=0.46515538, direct Gaussian sample difference=-0.98 standard errors
+    g=0.9, switch hit=0.49450387, ordinary hit=0.47883672, direct Gaussian sample difference=-1.15 standard errors
+    g=1, switch hit=0.49830049, ordinary hit=0.48369432, direct Gaussian sample difference=-0.99 standard errors
+    1% false alarms: switch=0.49130566, optimal ordinary=0.48885737
+    5% false alarms: switch=0.52264400, optimal ordinary=0.50950960
+    Visibility threshold=0.42699219, coherent fractions with surviving target=0.01505408 and total loss=0.97068802
+    b=0, efficiency=1: switch=0.52264400, ordinary at most 0.50950960
+    b=0.001, efficiency=1: switch=0.52115509, ordinary at most 0.50956126
+    b=0.005, efficiency=1: switch=0.51519408, ordinary at most 0.50976840
+    b=0.005, efficiency=0.99: switch=0.51296340, ordinary at most 0.50976840
+    b=0.005, efficiency=0.98: switch=0.51071164, ordinary at most 0.50976840
+
+PASS  supporting/dark-matter/check_wavefront_direction.py
+    SHA-256 b97c3c1915a9029a1c3e78cdd74835a636455895c87e2a37ef7be5599a7c6e95
+    Gaussian cover: grid=0.208657946, tail=0.001092048, interpolation=0.006598067, upper=0.216448061
+    No added photons, s=0.6, r=0.50: finite ordinary D=0.311759598, standard switched D=0.304152749
+    No added photons, s=0.7, r=0.20: finite ordinary D=0.126006701, standard switched D=0.124973434
+    Analytic regimes, Gaussian cover and finite passive witnesses passed.
+
+PASS  supporting/dark-matter/wavefront-witness/check_finite_wavefront.py
+    SHA-256 3538a4cb3e3ff819f3fb11155433149a2d6d6d4d1187a5d8deaec4de105e39d9
+    Fixed ordinary measurement value on rounded kernel: 0.229007221817
+    Kernel error per entry <= 1.043e-11; total coefficient norm 1889.47988095
+    Certified ordinary trace distance >= 0.229007202108
+    Switched trace distance in [0.228992236071, 0.228992236071]
+    Certified ordinary excess >= 0.000014966036
+    Mean second input photons 0.36794442, mean positive Fock increment 0.13513045
+
+PASS  supporting/exceptional-point/check_coupler.py
+    SHA-256 09cb4c67d20d9fbcb5a17b49cb36e1f2df62adeb007c401c68ccb15a0b409867
+    Matrix propagation, fixed-order arm, loss, and count checks: 2.53e-15
+    Independent reciprocal couplers, antisymmetric Bell outcome: 1.11e-16
+    x=0.546 q=0.90 bright=0.84607244 dark=0.03366550 loss=0.12026205 FI=0.75583125
+    x=0.546 q=1.00 bright=0.81364385 dark=0.04002501 loss=0.14633115 FI=0.73973430
+    x=0.546 q=1.10 bright=0.77929950 dark=0.04644650 loss=0.17425400 FI=0.72222223
+    x=1.000 q=0.90 bright=0.53271123 dark=0.06730285 loss=0.39998592 FI=2.35066388
+    x=1.000 q=1.00 bright=0.45789097 dark=0.07326256 loss=0.46884647 FI=2.20201887
+    x=1.000 q=1.10 bright=0.38678238 dark=0.07699009 loss=0.53622753 FI=2.04423293
+
+PASS  supporting/finite-dephasing/check_spin_signal.py
+    SHA-256 67519794d46c5bbb5453e52bbc1de30d02f80aa69848011b40a03445837e0b01
+    Cartesian rotations at 216 parameter triples and six Choi matrices agree to 8.88e-16.
+
+PASS  supporting/finite-dephasing/finite_verify.py
+    SHA-256 a12995e1d036ff4ce69b2621f46e4fcd8469eee1bb7bbf26c194933f95603eea
+    finite-angle-0.5-0.95-r0.25-fp0.05.json all coefficients certified; uniform gain >= 1.06506624
+    finite-angle-0.7-0.9-r0.25-fp0.05.json all coefficients certified; uniform gain >= 1.11718965
+    finite-r0.25-x0.8-fp0.05.json ordinary <= 792373600513/6000000000000 switch 498021133/3276800000 gain >= 1.15085097
+    finite-r0.5-x0.8-fp0.05.json ordinary <= 19309392091/200000000000 switch 1260973/12800000 gain >= 1.02036890
+    finite-rectangle-0-0.4-x0.8-fp0.05.json all coefficients certified; uniform gain >= 1.08401947
+    finite-rectangle-0-0.5-x0.8-fp0.05.json all coefficients certified; uniform gain >= 1.02005035
+    finite-rectangle-0-0.75-x0.8-fp0.json all coefficients certified; uniform gain >= 1.06764126
+
+PASS  supporting/learning/check_learning.py
+    SHA-256 057bc19ff8cfbb233045d817bd11174002d16e1383179760c102b386f7d2b025
+    K=4, N=1024; switch RMS per coordinate 0.038083 empirical, 0.038273 exact; ordinary lower bound N=40214 for target RMS 0.04
+    Earliest informative clock bin verified for two sparse parity profiles at M=32,256.
+    Illustrative compressed three-mode recovery: 293/300, 640 actual samples in one 1024-slot period, v=0.9; not a uniform guarantee.
+
+PASS  supporting/learning/coherent/check_grid.py
+    SHA-256 85b62fcdf7f47744346a1903a6279c60c4b92babb217459a09ed64c997702f69
+    full M=8 Q=3 L=3 good=0.241579 true-vector probability=0.587533 overlap bound=0.000000
+    full M=8 Q=3 L=4 good=0.617132 true-vector probability=0.860267 overlap bound=0.054879
+    full M=8 Q=3 L=5 good=0.890261 true-vector probability=0.966120 overlap bound=0.609213
+    full M=8 Q=3 L=6 good=0.978052 true-vector probability=0.994444 overlap bound=0.914135
+    full M=8 Q=3 L=8 good=1.000000 true-vector probability=1.000000 overlap bound=1.000000
+    all 6,561 spectra: 64 packets, rigorous success >= 0.713240845; amplitude lower numerator=554099987800
+    all 6,561 spectra: 80 packets, rigorous success >= 0.923485544; amplitude lower numerator=630499996608
+    all 6,561 spectra: 96 packets, rigorous success >= 0.986632383; amplitude lower numerator=651699999352
+    hash M=64 Q=5 active=4 R=17 J=32: all signed residues recovered; 300 chronological phase identities exact modulo d
+    parked-bin M=64 Q=9 R=150: mean coefficient success=0.964911; entire vector in one run=0.163333
+    noisy local readouts M=8 Q=3 visibility=0.6 visits/bin=240: full success=0.890 over 100 runs
+
+PASS  supporting/learning/verify_ordinary_power.py
+    SHA-256 0647503a265eb79e8e4661331f0dd4fa10eafce1ad76f181dbacad27b8db77c9
+    Max error in 18 full density-matrix checks: 3.33e-16
+      d=16, M=32, load=0.50000, retention=0.05882, support=[ 1 16]
+      d=4, M=1024, load=0.00781, retention=0.30338, support=[  1 512]
+
+PASS  supporting/lossy-band/check_background_pooling.py
+    SHA-256 643d230d48a4e7148b02b7589033c5988940e6160d263432764e53d5b4ea6cd6
+    Post-squeezing brightness 1.043080634815, r=0.989676872199, s=0.950431181968.
+    K= 128: adaptive lower 20,491 (peak width 27), upper 139,899 (tournament width 32), nonadaptive lower 36,182.
+    K=1024: adaptive lower 167,804 (peak width 27), upper 1,064,989 (tournament width 32), nonadaptive lower 423,405.
+    K=4096: adaptive lower 673,289 (peak width 27), upper 4,272,699 (tournament width 27), nonadaptive lower 2,050,938.
+    Coherent-address terminal parity biases 0.250285901, 0.251436075.
+
+PASS  supporting/optical-dose/check_film_axes.py
+    SHA-256 1e177381ad5edc3bacc579ee3e15178b36f95dbec500ce680008b2064aaf6330
+    Pauli teleportation error, signed frame then reflection-symmetric frame: 0.04886303 5.551116e-17
+    SO(2) real-film readout probabilities: 0.0300162 0.1030928 0.124548 0.0233508
+    film angle 0 deg: survival 0.53125000, joint dark-and-survived 0.00000000, persistent loss visibility 0.80000000
+    film angle 45 deg: survival 0.39062500, joint dark-and-survived 0.00390625, persistent loss visibility 0.92307692
+    film angle 90 deg: survival 0.25000000, joint dark-and-survived 0.00000000, persistent loss visibility 1.00000000
+
+PASS  supporting/optical-dose/check_filter_false_alarms.py
+    SHA-256 7897c4c3a854ff48ac97e29d70aef43a93eb1159dfc45b4e5e748719099c681f
+    One pair, tilt 1/4 flip 1/100 false alarm 0.002500000000 switch >= 0.017812500000 ordinary <= 0.012500000000
+    One pair, tilt 1 flip 1/20 false alarm 0.012500000000 switch >= 0.068750000000 ordinary <= 0.058919068645
+    2 pairs at tilt 1/4, flip 1/50: false alarm 0.009975000000, switch >= 0.039600000000, ordinary <= 0.033095797115
+    4 pairs at tilt 1/4, flip 1/100: false alarm 0.009962562461, switch >= 0.069368794960, ordinary <= 0.058394805751
+    8 pairs at tilt 1/4, flip 1/200: false alarm 0.009956359205, switch >= 0.126179836047, ordinary <= 0.115603305499
+    Flip 1/100, single-pair excess detection/dose: switch >= 0.020416666666 , ordinary <= 0.015826216326 , ratio >= 1.290053557129
+    Flip 1/20, single-pair excess detection/dose: switch >= 0.018750000000 , ordinary <= 0.018150244390 , ratio >= 1.033043941302
+
+PASS  supporting/optical-dose/check_independent_port_occupancy.py
+    SHA-256 f1e87f3c9c3d887f54d4558896f6ebaeaabbbcdac79f4c5e878cab325f483865
+    per-opening rate=0.0100000000, censor=False, false alarm=0.009956359204, switched power=0.126179836048, ordinary upper=0.123860478183
+    per-opening rate=0.0125000000, censor=False, false alarm=0.009956359204, switched power=0.126179836048, ordinary upper=0.126124967839
+    per-opening rate=0.0125595000, censor=False, false alarm=0.009956359204, switched power=0.126179836048, ordinary upper=0.126179826187
+    per-opening rate=0.0100000000, censor=True, false alarm=0.009759076741, switched power=0.123811706085, ordinary upper=0.123456182629
+    scalar-bound crossing, censor=False: 0.0125595000 < rate < 0.0125596000
+    scalar-bound crossing, censor=True: 0.0103267000 < rate < 0.0103269000
+    correlated flags: double cap=0.00000, single-pair count mean cap=0.16000, ordinary upper=0.123701403094
+    correlated flags: double cap=0.00000, single-pair count mean cap=0.20800, ordinary upper=0.126130459516
+    correlated flags: double cap=0.00200, single-pair count mean cap=0.16000, ordinary upper=0.125511107883
+
+PASS  supporting/optical-dose/check_intact_decisions.py
+    SHA-256 88814673426d7f96748ddc485654ec1ff9999c3b191e4c08b50093d5e1541793
+    Zero-error boundary (3/25, 3/11); indicated priors give 45/221.
+    Conditional f=0, p=324/949: boundary (13/25, 73/121); half-rate (13/50, 73/242).
+    Recovered 35 unequal-rate boundary receivers and verified two thinnings each.
+    Biased priors checked in the interior, at both transition points, and at clipped endpoints.
+    Complex nonnormal pair: delta=0.7132732969, L=1.4267655235, balanced zero-error success=0.2991139865.
+
+PASS  supporting/optical-dose/check_lossy_search.py
+    SHA-256 ff77e7dca6d8988b8201146fd87429c8c35081e655584083fb6c8c6f8426b578
+    K=1024, intensity transmissions 0.90 and 0.80: x=6957.171251
+    Null lower at 90%: 3248.141830; marked lower with cap 1194: 289.551120
+    Uniform-address optimized marked dose: 6964.971861; feedback w=0.894507396
+    Passed 100 complex-amplitude tests, Fock loss bins, spatial and local receivers, six alternative couplers per test, and a finite pulse.
+
+PASS  supporting/optical-dose/check_multipass.py
+    SHA-256 f8a616c3a5e45183d0604f6ff25665eb63868221093ee0ac1579bd1c0ad64c4b
+    Ideal polarizer, N=1000: p=0.00036090, q=0.49938391, mean crossings=427.2038
+    Finite-loss large-N slope: 0.648415207, limit 0.648203222
+    bright loss    cycles     lower p/q     achieved p/q     crossings
+         1e-02         9    0.163764348      0.174005075         3.296
+         1e-04       126    0.014344277      0.014543994        31.545
+         1e-06      1721    0.001416216      0.001420036       338.600
+         1e-08     21950    0.000141441      0.000141481      3482.668
+    Polarization-dependent routing at pi/8, r=.9, d=.1; maximum q=0.3915571383
+    seed=0.01, cycles=73, p=0.608672049, q=0.391327951, crossings=2.463611
+    seed=0.0001, cycles=134, p=0.608445154, q=0.391554846, crossings=2.465112
+    seed=1e-06, cycles=194, p=0.608442885, q=0.391557115, crossings=2.465127
+
+PASS  supporting/optical-dose/check_multiphoton_filter_axes.py
+    SHA-256 34ea9bf91b35c1691164bf109f1997b1b2ce0bb31cdb9b928cff3ef2c7eafd87
+    Ideal spin-1: angle 30 degrees, flag=1/6, dose=2; spin-3 full count flag=2333/3584.
+    Partial films: FI=1.227105181, dose=2.190000000, matched FI=0.445592569, switch FI=0.345141935.
+    90% independent detection: ideal-film XOR null=0.169200, alternative at t=1/4=0.278550.
+
+PASS  supporting/optical-dose/check_multiphoton_retarders.py
+    SHA-256 a03d8d4150942aad690f7b2c5f94387382dbbfb575e2a002752543307c445382
+    tau=.95. n | ordinary, switched local FI/dose | ordinary, switched two-angle I/dose
+     1    12.341880   13.884615      12.260552   13.792968
+     2     7.425698    8.353910       7.378338    8.271060
+     3    16.754231   17.178598      13.732786   14.123342
+     4    18.144832   18.579528      16.366436   16.720616
+     5    16.921568   17.401451      11.987664   12.427356
+     6    10.204602   10.520656       8.005576    8.253993
+     7    20.007179   20.264645      12.344097   12.540527
+     8    19.059616   19.370580      11.033435   11.270651
+     9    19.917299   20.167500       9.529901    9.707342
+    10    19.609486   19.784832       9.081450    9.182409
+    11    18.636068   18.834077       6.785783    6.938837
+    12    18.634057   18.823271       6.188338    6.288126
+    Ten photons, fixed energy with a protected spin singlet, FI/dose: 16.34123863
+    Independently verified direct Casimir projections, derivatives and finite decisions.
+
+PASS  supporting/optical-dose/check_occupation_tails.py
+    SHA-256 0f90a51247f7d768d0bba937d1d15210eefa48f6266f2e3a291adaa625da3278
+    Reference alpha, switch power lower, ordinary upper: 0.009956359205 0.126179836047 0.115603305499
+    Independent flagged q=.01, ordinary upper 0.124652591656
+    Measured coherent E0=E1=.00005, ordinary upper 0.123492657282
+    Sufficient thresholds (rounded down):
+    ordinary independent flagged batch 0.011687747522
+    both: switch aborts entire flagged batch 0.01046583829
+    correlated flags coupled to default settings 0.003533342302
+    coherent expected exceedance sum per hypothesis 8.8602638e-05
+    both sources, calibrated cutoff branch on switch 2.2150659e-05
+    independent pair flags on both, switch skips flagged pair 0.001448590242
+    Zero-coincidence randomized audits per hypothesis (97.5% each): 2305548
+
+PASS  supporting/optical-dose/check_quarter_wave_dose.py
+    SHA-256 81cd504eebedb382e12115095d1dd075cf3288d7dafb69b4aecfc19299aa9d36
+    Ordered FI <= 4/3 per pair and <= 11/16 per expected active traversal.
+    Switched FI = 3/2 per lossless pair, or 3/4 per active traversal.
+    Local information per absorbed photon, switch and ordinary upper: 13.884615384615385 13.0625
+    One-pair finite risk reductions at x=+/-0.1, switch and ordinary upper: 0.00013448143564356437 0.00012864583333333334
+
+PASS  supporting/optical-dose/check_retarder_implementation.py
+    SHA-256 da789babc71cef244fba94b673db481e8a490fbd85a64d56fee9ff9b1b35be90
+    switch local             13.8846153846
+    two simultaneous         14.8513960114
+    three simultaneous       16.7542311254
+    two circulations         23.4187584937
+    switch finite            13.7929677583
+    two simultaneous finite  14.7587327122
+    Finite equal-dose MSE reduction ratio: 1.0700186480
+
+PASS  supporting/optical-dose/check_safe_ray_overlap.py
+    SHA-256 22c3705d48f5067a8f9517159b027351ed597d71a527470980e18d5be5153d99
+    t=0.50  gamma=0.00  q(10)=0.292893213
+    t=0.50  gamma=0.25  q(10)=0.352636429
+    t=0.50  gamma=0.70  q(10)=0.446559713
+    t=0.50  gamma=1.00  q(10)=0.499999642
+    t=0.90  gamma=0.00  q(10)=0.683301541
+    t=0.90  gamma=0.25  q(10)=0.776145430
+    t=0.90  gamma=0.70  q(10)=0.868278830
+    t=0.90  gamma=1.00  q(10)=0.899831424
+    t=1.00  gamma=0.00  q(10)=0.909090909
+    t=1.00  gamma=0.25  q(10)=0.976507142
+    t=1.00  gamma=0.70  q(10)=0.997951533
+    t=1.00  gamma=1.00  q(10)=0.999511480
+    48 finite-pass bounds, passive controllers and two-branch loss records verified.
+
+PASS  supporting/optical-dose/check_safe_ray_receiver.py
+    SHA-256 19be67068a90d5afd3dce294ae406a0a95c0678dcc1a7617ad6e60e42f4152be
+    t=0.10  q(2)=0.099762470  q(10)=0.100000000
+    t=0.50  q(2)=0.476190476  q(10)=0.499999642
+    t=0.90  q(2)=0.789712557  q(10)=0.899831424
+    t=0.99  q(2)=0.850591227  q(10)=0.989558258
+    t=1.00  q(2)=0.857142857  q(10)=0.999511480
+    Exact bounds, passive matrices, sample losses, readouts and target overlaps verified.
+
+PASS  supporting/oracles/check_marked_interface_address_loss.py
+    SHA-256 ce292b63238d8564b7418fb3338b180172ecae62704aa09765fb5e79b837dd14
+    M=1048576, g=0.214406715, absorption=1.00%, 95% success: 1852, 34571
+    Verified filtered overlaps, tag dephasing, rational bound, optimized endpoint.
+
+PASS  supporting/oracles/check_online_distillation.py
+    SHA-256 a8a634ad5fde348ea0df2df102be6a285890527861fc3cfbc8e0a3edda03ea37
+    M=4096, c=0.999, error=1e-05: T >= 1649, T/M >= 0.402579
+    Three shots per address: 12288 queries, error <= 2.999e-06
+    c=0.1, error=0.01, K=136: T/M >= 24.447838
+    Mask symmetry, first-record telescope, fidelity and decoupling checks passed.
+
+PASS  supporting/oracles/check_polynomial_rail_filter.py
+    SHA-256 8df1efc38f32fca4ee834449e913ae6b221b394eda96f3541d6537cdcbb8f553
+    degree 1, K=50: success=0.670152023, half-diamond=0.009890336, active=1.000000, captures per accepted re-preparation=298.440
+    degree 3, K=12: success=0.131785108, half-diamond=0.008708192, active=1.668838, captures per accepted re-preparation=364.229
+    degree 3, K=50: success=0.130681537, half-diamond=0.000466909, active=1.668838, captures per accepted re-preparation=1530.438
+    cubic K=50, calibration +/-0.02: success >= 0.130381476, matched half-diamond <= 0.000650311, nominal reference conditional distance <= 0.001117228
+    PASS: signed histories, complex phases, full instrument and calibration bounds
+
+PASS  supporting/ordered-spectrum/check_finite_counts.py
+    SHA-256 45ed77c95a6886f6fdf61a55fb83709b8d6633b536e903407dfb78b083523708
+    dark-mode union bound            0.00020599050913
+    bright miss Bonferroni interval  [0.0005265644692897, 0.0005265644692897]
+    bright interval width            1.067e-21
+    sign-readout error upper bound   0.00033809111698
+    signed support success at least  99.892935390460%
+
+PASS  supporting/ordered-spectrum/check_ordered_spectrum.py
+    SHA-256 ee0306352f5dedb1bc5a33c3cd5c4ac1e80be5e0dc6f14fdecb89cd93df44ca2
+    One-sweep d=16, M=N=65536, a=0.5, S=16, r=4
+    wrong=0.000000302, Poisson miss=0.002291791, TV=0.035801373, sign=0.000338091
+    certified worst-case success >= 0.961568443
+    Exact oscillator moments, probability tails and Holevo bounds passed.
+
+PASS  supporting/parity-kinetics/check_coherent_bypass.py
+    SHA-256 1bcf2631ae459d55e1f62335578862859865539640c9d75817102163913f7d68
+    Zero-net flag upper rates (known, unknown kappa) [0.01733876396, 0.00474608432] lower switch ratios [22.2796, 81.3939]
+    Complete return trajectory upper rates (known, unknown kappa) [0.01733896238, 0.00771488021] lower switch ratios [22.2794, 50.0723]
+    Checked 15,093 time intervals and both tails in 65.6s.
+
+PASS  supporting/parity-kinetics/check_fixed_exposure.py
+    SHA-256 cf68ed16aae2b3374bb2494ea896ac5ce769409dc2af33863257d0834adbb586
+    K=12: four switched pairs 0.915475216; ordinary pairs >= 6,647 by run bound and >= 7,734 by direct affinity.
+      F_ord/t^2 <= 0.0003818114, F_sw/t^2 = 0.3467226009, ratio >= 908.099129.
+      Nonparity squared Fourier mass: 0.00023501632 0.00015323385
+    K=16: four switched pairs 0.938316910; ordinary pairs >= 40,270 by run bound and >= 48,988 by direct affinity.
+      F_ord/t^2 <= 0.0000341184, F_sw/t^2 = 0.1422311198, ratio >= 4168.745923.
+      Nonparity squared Fourier mass: 0.00031387116 0.00020435137
+
+PASS  supporting/parity-kinetics/check_optimized_lag.py
+    SHA-256 b6729a2a97887938deb32f2d087a373f4068e067c9151c94a3cad91d58786087
+    Known kappa rate lower and all-time upper: 0.0007267448781759056 0.0007340097869396864
+    Unknown kappa rate lower and all-time upper: 0.00021748093623948672 0.00021966429308984222
+    Switch rate lower and ratios (known, unknown kappa): 0.3863023525438181 526.2904656277568 1758.603308302917
+
+PASS  supporting/parity-kinetics/check_variable_dwell.py
+    SHA-256 79031411842fa45ac286f26ff3637432d74ad12f963e7c5d8c4f1f0fd538cbf4
+    K=5, beta=0.2, gamma=1, kappa=0.4, t=0.13: ordinary moment/full/profile-direction/parity 1.199217e-05, 1.206116e-05, 1.222907e-05, 4.115414e-09
+    K=6, beta=0.4, gamma=0.7, kappa=2, t=0.23: ordinary moment/full/profile-direction/parity 1.733814e-05, 2.795266e-05, 2.952342e-05, 1.864463e-06
+    K=7, beta=0.65, gamma=2, kappa=0.6, t=0.31: ordinary moment/full/profile-direction/parity 0.001257314, 0.001980818, 0.001981994, 7.737621e-05
+    K=8, beta=0.5, gamma=1, kappa=10, t=0.01418: ordinary moment/full/profile-direction/parity 2.358448e-06, 3.08388e-06, 3.093999e-06, 1.159593e-08
+    K=8, beta=0.2, gamma=1, kappa=1, t=0.4: ordinary moment/full/profile-direction/parity 3.466339e-06, 3.773414e-06, 3.816027e-06, 8.468154e-13
+    K=6, beta=0.05, gamma=1, kappa=0.8, t=0.26: ordinary moment/full/profile-direction/parity 3.774371e-08, 3.784537e-08, 3.78467e-08, 2.333353e-17
+    All ordinary lags at the final comparison point (K=8, beta=.5, gamma=1, kappa=10):
+    per unit time, all-design bound 0.0029577324, switched 0.38641315
+    per specimen, all-design bound 0.000110667445, switched 0.100383585
+
+PASS  supporting/pauli-bath/check_finite_width.py
+    SHA-256 fc17dba7911bbde3a7259c140d7822f574bf67102d44277e4f04a2dc8deff125
+    rates=(0.25, 0.25, 0.25), w=0.000: pC=0.04758129, pQ=0.95241871, P=0.95241871
+    rates=(0.25, 0.25, 0.25), w=0.025: pC=0.05036222, pQ=0.94959933, P=0.94961855
+    rates=(0.25, 0.25, 0.25), w=0.100: pC=0.05814936, pQ=0.94123349, P=0.94154207
+    rates=(0.5, 0, 0.5), w=0.000: pC=0.09063462, pQ=0.90936538, P=0.90936538
+    rates=(0.5, 0, 0.5), w=0.025: pC=0.09052618, pQ=0.90936063, P=0.90941723
+    rates=(0.5, 0, 0.5), w=0.100: pC=0.08893057, pQ=0.90932190, P=0.91019567
+    Detuning |omega|=.1 lambda: eps=0.01995017, Pord <= 0.50997508, Psw >= 0.93156698
+    Direct detuning: pC=0.05816719, pQ=0.94123376, P=0.94153329, arbitrary classical pC <= 0.14519174, minimax P >= 0.89802101
+
+PASS  supporting/phase-precision/check_twirl.py
+    SHA-256 f9b60e4176cf950b095a28f15d9cd2538d0fb50cb1352e7fdb833cb3fe9639a4
+    Opposite phases k=d/4 or 3d/4; each table entry is one-pair TV.
+        d    ordinary attained   ordinary at most   switch
+        4        0.25000000         0.78870963     1
+        8        0.12500000         0.21057784     1
+       16        0.06250000         0.08054765     1
+       32        0.03125000         0.03543595     1
+       64        0.01562500         0.01663522     1
+      128        0.00781250         0.00806077     1
+      256        0.00390625         0.00396780     1
+    Exact inverse Gram, two-cycle support, cap coefficients and Bell identity passed.
+
+PASS  supporting/polarimetry/check_frame_persistence.py
+    SHA-256 b4f950318aa60d78ff6b71d37328fe9925459269f0ebaffd87895b7fc2b464ff
+    N=2 repeat=5.0%: switch 2.70408939, ordinary <= 2.64872513, crossing 9.326785%
+    N=4 repeat=2.0%: switch 5.39908419, ordinary <= 5.32574824, crossing 3.905160%
+    N=6 repeat=2.0%: switch 8.08505993, ordinary <= 8.08305681, crossing 2.030660%
+    Known signed direction: 38.000000 per absorption; cone crossover 47.098062 degrees.
+    Aligned half-arm token: 19.487179 per absorption; switch 13.884615, threshold 0.844097.
+
+PASS  supporting/polarimetry/check_phase_sign_bias.py
+    SHA-256 5bcad835eed638a9c181114580b15c8435a22923c22e1a7ecd99d9d699764c0c
+    Verified independent and shared phase-bias bounds, switch readout, and matched dose.
+
+PASS  supporting/rare-events/check_rare_rate.py
+    SHA-256 15b381dc9263d83922923f239f5c8b3f9d70b5fefe641446be83b1a62f74eb57
+    Efficiency ratio >= 1.59960015. Duty threshold <= 0.62515623.
+    Mean cycles to a first unambiguous alarm: switch 227.33805; 75% duty 303.11739; ordinary >= 363.64997.
+    A calibrated common default axis gives ordinary single-contact efficiency 0.295073437.
+    Excess alarm ratio at 5% false positives >= 1.24276348.
+    At example intensity the decisions give switch 0.05395886, ordinary <= 0.05318553.
+    Reset contamination, two-lag rates, and 60 calibrated qubit pulse comparisons passed.
+
+PASS  supporting/response/check_calibrated_response_thermometer.py
+    SHA-256 fc46f8d9cbf57cb554bee09f1baf6442970d5c2a99a4f7f90db9ba02f26f1c4c
+    decay product 0.0, external visibility 1.0, specimens 17: switch 0.66674355, ordinary upper 0.51453913, ordinary floor 2322
+    decay product 0.0002, external visibility 0.99, specimens 24: switch 0.67452174, ordinary upper 0.51727233, ordinary floor 2322
+    Ordinary pump-Ramsey, 12001 specimens: mean 0.004278102, majority success 0.68034867
+    Temperature ratio: 2.0000123761355484
+
+PASS  supporting/response/check_coherent_angle_decision.py
+    SHA-256 86cbd7d66fefe30a520f8813c128288fa174a76d73908d6f45812871064c6ede
+    Blocks to 1% gate error: coherent (5, np.float64(0.006909334962546446)), stored (53, np.float64(0.00993589585914129)).
+    Site jitter 3.244090 deg. Coherent 0.90725312; stored 0.55090664; noisy 0.74645564.
+    Camera 0 deg: 0.98579891.
+    Camera 5 deg: 0.81807986.
+    Camera 7 deg: 0.69947486.
+    Crossover angles: [3.445018, 6.176133]
+
+PASS  supporting/response/check_complex_fourfold.py
+    SHA-256 4eb38c39e2ff27e9450bc6fd7879ab554d3f0a0e1b29332ec4c633272f403539
+    18 Choi comparisons passed for random co-rotating contacts, bypasses and switched routes.
+    Single-program obstruction: forced purity 0.680000 vs required 1 at q=0.8.
+    r=0.1, s=0.005051: F_rr=2.02015151, F_phase=0.02000051, two equatorial states=0.02000000
+    r=0.3, s=0.049451: F_rr=2.19331530, F_phase=0.18040055, two equatorial states=0.18000000
+    r=0.4, s=0.095238: F_rr=2.36531394, F_phase=0.32243810, two equatorial states=0.32000000
+    r=0.5, s=0.166667: F_rr=2.62222222, F_phase=0.51041667, two equatorial states=0.50000000
+
+PASS  supporting/response/check_complex_orientation.py
+    SHA-256 8cd763f9e17ea0b2730a40307b0a16b6722cfbfca58efcdb12bf03af59336120
+    Center, independent programs: trace F = 2.666666667, MSE = 1.500000000
+    Center, entangled controls:   trace F = 2.745166004, MSE = 1.457106781
+    Mixed chiral pair: coherent TV = 3/8, two-program TV = 5/16.
+    Full Fourier coefficients, phase-gate probabilities and local score estimators verified.
+
+PASS  supporting/response/check_dissipative_swap_dimer.py
+    SHA-256 ebb462d56c9685da691739671edbd64118b48cc4bcf3ca2dfb6a72aa5044b4f1
+    Transfer probability 0.537077026; logical-sector probability 0.768538513.
+    Ideal stationary dimer: dark p0=0, p1=0.216166179; 13 packets, miss 0.042161105.
+    With visibility 0.9 and efficiency 0.8: dark p0=0.030741541, p1=0.186381190; 4 or more in 40 gives false alarm 0.033898711, miss 0.044354458.
+    Separate opposite-bin clocks: 13 ideal; with visibility/erasures, 3 in 34 gives errors 0.030187531, 0.047397031. Independent ideal clocks: 27 with a joint Bell readout; 230 with local readouts, errors 0.048490984, 0.047837718.
+    Both gap maps, ordinary late marginals, mobile and fixed-position arms, all four local clock histories, stationary and polarized preparations passed.
+
+PASS  supporting/response/check_double_well_force.py
+    SHA-256 d7a108fe9593066da3b31c8379d1d71dcd4e2aadf28c6751420829cf9ec640a9
+    weak p_switch=0.625785017, p_ordinary=0.563404687
+    weak tracial visibility threshold=0.504071857
+    retuned p_switch=1.000000000, p_ordinary=0.853553391
+
+PASS  supporting/response/check_dynamic_twist_material.py
+    SHA-256 541d45f9c0a10c205d40faf560d90c89f289d1768b36e94abebd80b5d1f0d740
+    m=2, four independent one-degree RMS errors: visibility=0.99756603
+    m=4, four independent one-degree RMS errors: visibility=0.99029960
+    12-degree Gaussian relative twist, correlation 1/2: |F+|=0.76859627, |F-|=0.91600833
+    Both signs checked on 250 sample four-angle histories for all three receiver geometries.
+
+PASS  supporting/response/check_exchange_sign_dimer.py
+    SHA-256 ae2cfad93800dedc36e89425648002cdf6b59c857dee3b570dfb0324349e2349
+    Pauli history kernels agree in every visit-set block for both chronological orders.
+    sqrt-SWAP sign: one switched packet succeeds with probability .75.
+    Nine independent switched packets: success 0.9510726929.
+    At visit/no-visit coherences .01 per site, 95% chronological success requires >=115 packets.
+    A phase-referenced two-window bypass recovers the full switched fringe.
+    Hopping-phase model: complete chronological Pauli kernels agree even without visit records.
+    At 99% uniform and 1% fixed collective phase, >=230 chronological packets are necessary.
+    A stationary A-twice versus B-twice interferometer recovers the hopping-phase fringe.
+    Two stationary local time-bin probes, each visiting its site once, recover both fringes.
+
+PASS  supporting/response/check_fixed_order_holonomy.py
+    SHA-256 39dfca31284f8383697e33384cf4c51f83e1409d4f0bc66f107b21672d57a3e8
+    d=2: fixed-order success=0.75000000, packets for 95% >= 2
+    d=3: fixed-order success=0.66666667, packets for 95% >= 3
+    d=5: fixed-order success=0.60000000, packets for 95% >= 5
+    d=16, real ±sqrt(3)/2: fixed-order >=113, three ideal mobile = 0.987139290
+    21 fixed-order histories, 2 phase-sensitive pairs; all twirls verified
+
+PASS  supporting/response/check_four_link_holonomy.py
+    SHA-256 8c102db8bf27829098ba459f272cf0b338626bb8c7b59ba7447914e87f31880f
+    25 stationary histories, 4 informative pairs.
+    Conditional means, Kraus residuals, endpoint SWAP, Bell herald and transpose checked.
+    Qutrit one-packet success 5/9; at 19: 0.94665766, at 20: 0.95258459.
+    Continuous phase: limiting FI per qutrit 1/8; 23 mobile packets versus 4,013 required and 16,581 sufficient stationary.
+
+PASS  supporting/response/check_four_sector_kms.py
+    SHA-256 53b6071e7a4cf34ab864ded06b1d7082b9e5365e3dd3e4a9495e9cfff05d18aa
+    m=-0.2  lambda=0.6  Gibbs ratio=2/3  first ML budget=43  false positive=0.048197668  false negative=0.043796366
+      full-state affinity=0.94413062688  bias=0.05  ordered packets required >= 297
+    m=-0.5  lambda=0.4  Gibbs ratio=1/3  first ML budget=102  false positive=0.049493355  false negative=0.045837799
+      full-state affinity=0.96678618762  bias=0.05  ordered packets required >= 500
+    109 raw trials with 98% pulse transfer: 0.049195476, 0.049244112
+    Chronological histories, switched phase, KMS weights, raw errors and biased signs verified.
+
+PASS  supporting/response/check_fourfold_orientation.py
+    SHA-256 bd58f76aa2469e9ca1c3db7dfade9c5705b0bef14851611892ac2358b337ce63
+    Camera cutoff 10.81499 degrees, switch 0.59000, ideal camera 0.65915.
+    Verified harmonic readout, charge threshold, controlled inverse and joint process moments.
+
+PASS  supporting/response/check_held_spin_axis.py
+    SHA-256 045076130f53647b47e2ba76ac2c644cfa98587a5dc5905cce8f28894dfcf8bb
+    Integrated drive ratio 0.999
+    Single-block success, ordinary Helstrom 0.616540454, switched Y and spin 0.603549478
+    90%: ordinary 20 blocks (0.904646084), switched 22 (0.902003307)
+    95%: ordinary 32 blocks (0.950956951), switched 36 (0.950834263)
+    99%: ordinary 64 blocks (0.990314751), switched 72 (0.990266682)
+    Integrated drive ratio 1.000
+    Single-block success, ordinary Helstrom 0.616633029, switched Y and spin 0.603638136
+    90%: ordinary 20 blocks (0.904826069), switched 22 (0.902198509)
+    95%: ordinary 32 blocks (0.951093243), switched 36 (0.950981048)
+    99%: ordinary 64 blocks (0.990363865), switched 72 (0.990319693)
+
+PASS  supporting/response/check_interleaved_holonomy.py
+    SHA-256 f05b27bf322cce46a4624bfdc568677ad59d468f60aa1eb24d5e145d77d14ec8
+    95% required packets: interleaved >= 74, completed sequentially >= 113
+    Two interleaved packet Fourier normalization, output states, cross-Fisher terms, and Bell-return probabilities passed.
+
+PASS  supporting/response/check_kms_dwell_scan.py
+    SHA-256 bb03ef2e64c6edbdcedc890a86e1f48cfd756aa52531e7eb54a26a02c6ed115b
+    Dwell scans, direct response, circular KMS rates, ordinary readout and dephasing verified.
+
+PASS  supporting/response/check_noncentral_wilson.py
+    SHA-256 aceb7f4170e6b2139e3e8e33acf83a46f97f4fb05153d9cd6f7550c8484b80fc
+    d=3 routed 11 launches: false 0.03996553, miss 0.03903367, closure contrast >= 1.00000000
+    d=16 routed 7 launches: false 0.01831790, miss 0.02418617, closure contrast >= 1.00000000
+    d=16 routed 7 launches: false 0.04535242, miss 0.04011218, closure contrast >= 0.88527485
+    d=16 consecutive-packet lower bound: 113 ideal launches
+    retain 1%: consecutive packets >= 74
+    retain 5%: consecutive packets >= 31
+    retain 10%: consecutive packets >= 18
+    retain 20%: consecutive packets >= 10
+    retain 25%: consecutive packets >= 8
+    retain 50%: consecutive packets >= 4
+    retain 25%: 114 ideal packets suffice via delayed route
+    retain 50%: 26 ideal packets suffice via delayed route
+    retain 75%: 10 ideal packets suffice via delayed route
+    retain 100%: 6 ideal packets suffice via delayed route
+    d=3 stationary, n=51 success <= 0.949014538; n=52 success >= 0.950688634
+    d=16 stationary, n=807 success <= 0.949889022; n=808 success >= 0.950013307
+    qutrit mixer representatives 216, second frame potential 2.000000000
+
+PASS  supporting/response/check_nv_quench_work.py
+    SHA-256 d2da202b58c847e1c630cc64b142474e66cbf770e4ac7b6c15f618288cdcd57e
+    tau=1.5 us: axial D=0.000022238, aligned D=0.017215363
+    tau=2.5 us: axial D=0.000009853, aligned D=0.127847532
+    Two-time schedule, instrument normalization, energy characteristic and seven-setting reconstruction passed.
+
+PASS  supporting/response/check_orientation_leakage.py
+    SHA-256 94896294514aaa793cc95be3a8560feac01cf4856b6b4ac227721e4af19f6b1e
+    Five-degree angular tolerance: switched FI >= 0.6284604091, ordinary FI <= 0.0102056883.
+    m=-0.5, lambda=0.4
+      four-sector ordered affinity 0.9999333073863, necessary N >= 12451
+      chord ordered affinity 0.9999666184475, necessary N >= 24875
+      switched minimax N=100, predecessor risk=0.050180386, risk=0.049332292
+    m=-0.2, lambda=0.6
+      four-sector ordered affinity 0.9998827724198, necessary N >= 7083
+      chord ordered affinity 0.9999413228742, necessary N >= 14152
+      switched minimax N=42, predecessor risk=0.050073649, risk=0.048032172
+      shared polarity Y: N=160, alpha=0.0477669960, beta=0.0487016767
+      shared polarity Y: N=67, alpha=0.0498001143, beta=0.0496475992
+      persisted-sign pilots: 9 X + 139 Y, alpha=0.0447261575, beta=0.0499116154
+    Verified moments, chronological histories, longitudinal and transverse endpoints, polarity pilots, Ramsey contrast, affinity floors and randomized minimax risks.
+
+PASS  supporting/response/check_patch_phase_search.py
+    SHA-256 bfdb9176f075e1aa111ecf1c27380e8a40ee4737d0673a6ecc96e20de2742db0
+    Patch-channel, progress and Grover checks passed. Finite query bounds 231 and 512.
+
+PASS  supporting/response/check_persistent_role_repair.py
+    SHA-256 4b9cb02f07134c54efa1dba09486e95d52a44d70c8126d54afbf9e503c510b21
+    all four flag combinations preserve the same output trash across addresses
+    q=0.216572440, mean waiting time for a clean mark=6.617392688
+    M=1024, 25 clean marks: 215 raw packets, success 0.951509821
+    M=4096, 50 clean marks: 400 raw packets, success 0.952001062
+    per-pixel drift 1e-05: completed-gate coherence 0.999867668890
+    M=1024, 25 repaired marks with drift: 216 packets, success at least 0.951250126
+    M=4096, 50 repaired marks with drift: 403 packets, success at least 0.951900097
+
+PASS  supporting/response/check_positive_dwell_schedule.py
+    SHA-256 3c3e617d9f84343312dbfab563d8bf6a6fb2db9e1bf504b916402300b381239c
+    Mean jumps per chronological contact: 0.4746 0.12 0.01
+    Chronological TV lower bound: 0.23559158806602887
+    Chronological success lower bound: 0.6177957940330144
+    Global cyclic TV upper bound: 0.23312062075541243
+    Global cyclic success upper bound: 0.6165603103777062
+
+PASS  supporting/response/check_push_pull_search_converse.py
+    SHA-256 07f6e7c884415ebae7ba781947f099f3e01276fd56097065941d13dd8ae6df4a
+    AB three-address charge sectors 105
+    BA three-address charge sectors 105
+    M=1024, query gate p=0.2165724398, 25 marks in 157 packets; Pcorrect>=0.97029452, completed/interleaved floors 309/206
+    M=4096, query gate p=0.2165724398, 50 marks in 289 packets; Pcorrect>=0.97171261, completed/interleaved floors 1235/823
+
+PASS  supporting/response/check_qutrit_pulse_areas.py
+    SHA-256 f88f13f9139bbd8210f4936a10a3f6f4d544df46155eea13a9f4027310deee9a
+    both pulses +/-20 deg, visibility*survival=1.00, worst switch success >= 0.830670236, definite-order minimax <= 0.788675135
+    both pulses +/-10 deg, visibility*survival=0.72, worst switch success >= 0.792590433, definite-order minimax <= 0.788675135
+    both pulses +/-24 deg, visibility*survival=1.00, worst switch success >= 0.790121236, definite-order minimax <= 0.788675135
+
+PASS  supporting/response/check_random_phase_bias.py
+    SHA-256 ce5ec2ee29101efb41756782788703a5755560024f52e8f4d698135bdab71388
+    Absolute ideal sign correlation 0.043997568251394614 0.043997568251394614
+    3326 moving doublets, error in 0.05002285859451772 0.050022858595470475
+    3327 moving doublets, error in 0.04999735619792266 0.049997356198875166
+    d = 2 ideal stationary doublets required at least 6863
+    d = 4 ideal stationary doublets required at least 109813
+    d = 8 ideal stationary doublets required at least 1757001
+    d = 16 ideal stationary doublets required at least 28112012
+
+PASS  supporting/response/check_random_phase_loop.py
+    SHA-256 bfd31b9e33d691fc7a3b1bf92ae2c3f3f94d54a4c0d3652d0e6cbc1443e12db6
+    Fringe magnitude 0.043997568251; switched 1397 doublets, error 0.0499267094
+    Ordinary minimum doublets: interleaved >= 165715, consecutive >= 175201; matched ordinary mean 357632 doublets for 1397 heralds
+    Delay comb, coherent gate teleportation, parity gauges and phase averaging passed.
+
+PASS  supporting/response/check_rotor_visibility.py
+    SHA-256 2cbcf6eefe1b2623ebcb8736f0b86462c49d899b70ebef59aaac9057a71a912a
+    Order and energy marginals unchanged; lower fringe 0.338400, upper 0.086400.
+    Upper energy conditional on outer bright 0.168695652, dark 0.256629213.
+    Sequential 5%/5% bounds: mean alternative <= 840.5363, worst allowed Gibbs drift <= 1328.3048 specimens.
+    546 retained, cutoff 293: false alarm 0.0475091, power 0.9004907, mean specimens 1911.
+    Two-specimen temperature-free test: pair retained 0.0792459, positive conditional on retention 0.6297949.
+
+PASS  supporting/response/check_scalar_push_pull.py
+    SHA-256 5a00acca58b91702eb37910c60586f8be5d19876bc3115387a3519771fdc5c7d
+    2 local phase levels, order AB: 54 charge sectors, full coherent memory and mask average agree
+    2 local phase levels, order BA: 54 charge sectors, full coherent memory and mask average agree
+    3 local phase levels, order AB: 105 charge sectors, full coherent memory and mask average agree
+    3 local phase levels, order BA: 105 charge sectors, full coherent memory and mask average agree
+    a fixed or binary piston permits the heralded gate in definite order
+    four-wise independent binary mask example verified on eight settings
+    ordinary pair scans: q=0.216572440, 16 repetitions per comparison, success at least 0.960132702
+      1024 locations: at most 8208 packets
+      4096 locations: at most 32784 packets
+      fair-sign drive with q=2/3: 45 attempts at M=1024, success 0.956063564
+      fair-sign drive with q=2/3: 86 attempts at M=4096, success 0.961499670
+
+PASS  supporting/response/check_singlet_clock_receiver.py
+    SHA-256 9e94e77b9587fd25e17362491d8a7d2591643d0cae824f0f494b2c065c5c0f0e
+    informative/control Gram: two orthogonal sign blocks, each with off-diagonal 1/4
+    no-shift binary probabilities: [Fraction(1, 2), Fraction(1, 2)]
+    no-shift projections: 9/20 for each sign subspace; 1/10 identifies no shift
+    squared overlaps between no-shift and informative kets: [Fraction(3, 16)]
+    mean 0.604599788, contrast 0.233119093, binary success 0.616559547
+    bias lower bound at positive reference dwell 0.01: 0.208561828
+
+PASS  supporting/response/check_spin_current_axis.py
+    SHA-256 095a1ca0b2de79434c5b160c34bc20d35c9af30cb0e2d6f93a87fd6f66b35c7d
+    Ordinary success <= 0.5744000000; using the sum constraint alone <= 0.5851804771
+    Window half-width 30, phase error +/-20 degrees, survival 1, visibility 1: success >= 0.5875905849
+    Window half-width 30, phase error +/-20 degrees, survival 0.95, visibility 0.95: success >= 0.5790505029
+    Window half-width 10, phase error +/-10 degrees, survival 0.95, visibility 0.95: success >= 0.5862196825
+    Window half-width 10, phase error +/-10 degrees, survival 0.9, visibility 0.9: success >= 0.5773827621
+    One complete period, known phase: ordinary < .561776; switch > .562589
+
+PASS  supporting/response/check_spin_current_confidence.py
+    SHA-256 bc2a58b40423b03a1baba8c5d0c8e6bb54ec2bf35dbd9896b0d42311dd1c2c8b
+    Worst-phase ordinary lower at 34 and 55 packets: 0.9015064471184255 0.9508870030606081
+
+PASS  supporting/response/check_spin_current_fixed_confidence.py
+    SHA-256 f241e4382cf17979df758ae538e3f535f08569cf28f6d1454b6fbc35c15ddc19
+    Fixed drive 1.000, switched Chernoff coefficient <= 0.981210731, program coefficient >= 0.982732045.
+    Fixed drive 0.999, switched Chernoff coefficient <= 0.981243211, program coefficient >= 0.982732045.
+    Drive 1.000, 44 pairs: switched >= 0.90219848, ordinary <= 0.89689885. At 45 pairs ordinary <= 0.89941924.
+    Drive 1.000, 72 pairs: switched >= 0.95098100, ordinary <= 0.94670553. At 74 pairs ordinary <= 0.94905659.
+    Drive 1.000, 143 pairs: switched >= 0.99010708, ordinary <= 0.98828914. At 150 pairs ordinary <= 0.98984843.
+    Drive 0.999, 44 pairs: switched >= 0.90200329, ordinary <= 0.89689885. At 45 pairs ordinary <= 0.89941924.
+    Drive 0.999, 72 pairs: switched >= 0.95083423, ordinary <= 0.94670553. At 74 pairs ordinary <= 0.94905659.
+    Drive 0.999, 143 pairs: switched >= 0.99005328, ordinary <= 0.98828914. At 150 pairs ordinary <= 0.98984843.
+    At 99% survival and visibility, 45 attempts give switched success >= 0.90107705.
+    At 99% survival and visibility, 74 attempts give switched success >= 0.95055450.
+    At 99% survival and visibility, 148 attempts give switched success >= 0.99016626.
+
+PASS  supporting/response/check_spin_current_program.py
+    SHA-256 9724971e7f7e4708cda87dc7f8872c23c34205ab1e9b5df83bb94ada863ff541
+    phase centered: P(34) <= 0.896055504, P(55) <= 0.945260171
+    ten-degree error: P(34) <= 0.892582059, P(55) <= 0.942529875
+    any error through ten degrees: P(34) <= 0.896632557, P(55) <= 0.945709834
+
+PASS  supporting/response/check_spin_current_retiming.py
+    SHA-256 a4e6b1abb645cd96e224383e71c40af09b06e3b603ae69e5821721d7fa4e020b
+    Threshold 0.90: 21 pairs suffice, success >= 0.902907144
+    Threshold 0.95: 33 pairs suffice, success >= 0.950493505
+    Threshold 0.99: 65 pairs suffice, success >= 0.990376892
+
+PASS  supporting/response/check_spin_dimer_linewidth.py
+    SHA-256 4e5244aa10685c376a50709a72b7bfa0957711aa27a459aefb639994dbcd3d8f
+    max history / line-shape discrepancy 5.551e-16
+    ideal and impaired equal-prior success 0.625000 0.590000
+    dark probabilities 0.130000 0.310000
+    launches, threshold, false alarm, miss (55, 12, 0.04760028684726921, 0.04882970573843337)
+    positive-gap sufficient pulse-width threshold 0.00599866 gap units
+    D0+D1 in reciprocal gap units 7.5016794
+
+PASS  supporting/response/check_stationary_pauli_progress.py
+    SHA-256 767f101476410fc70dc9fcb2261373cf6ef67fb6780265656bd7e0ae62f44ddc
+    Partial row, M=1024, d=16, t=0.417: at least 65.
+    Partial row, M=1024, d=128, t=0.139: at least 228.
+    Partial row, M=4096, d=8, t=0.799: at least 68.
+    Partial row, M=4096, d=32, t=0.416: at least 262.
+    Partial row, M=4096, d=256, t=0.139: at least 913.
+    1024 locations, direct: (15, 43, 96, 164, 223, 262, 284); tuned: (33, 65, 115, 176, 228, 264, 285).
+    4096 locations, direct: (18, 60, 171, 384, 655, 891, 1047); tuned: (68, 136, 262, 463, 706, 913, 1055).
+    Mark probability 0.6600940848.
+    Asymptotic 95% lower coefficient at d/sqrt(M) >= 2: 0.15993577.
+
+PASS  supporting/response/check_stationary_qubit_route_flags.py
+    SHA-256 20e0e8c5350f053b0db9b231f882d5db9e0f8ab8c00af67d793b8e43e03498ac
+    48 rotation frames, six basis vectors and 80 complex tests; Gram error 3.6e-15
+    Controlled-Pauli receiver: idle (1-q)/2, mark q/2, private-address record 1/2
+
+PASS  supporting/response/check_stationary_qutrit_weyl.py
+    SHA-256 bd1ac301f6470d6fe8dfa801def0a42d45bd66b81434a9ecbc418960175529e7
+    qutrit Haar Gram rank 23, contrast rank 16, denominator 40
+    D(s)^2 = (20 - 28s + 9s^2)/80, exact optimum D(0) = 1/2
+    stationary cyclic readout: common 1/2, right sign 1/2, wrong sign 0
+    chronological primal and dual agree at D = 1/sqrt(3)
+    one-packet balanced success: stationary 0.750000000, chronological 0.788675135, switch 0.933012702
+
+PASS  supporting/response/check_stationary_role_herald.py
+    SHA-256 323535a52c23f7d649666e81eaa64d92e0b0fc5f34b526aa7e1fb7d940db5f6b
+    Ordinary universal clean-flag weight q = 9/8 (primal and dual exact).
+    Forward, same-address success = 9/16 times E[sin(u)^2].
+
+PASS  supporting/response/check_three_kick_current.py
+    SHA-256 fd8ece03de23eb708c959914ca58c3209bcac67ad78627ef1e9f2004d4555d02
+    Conditional one-minority cyclic outcomes, h=+1: (Fraction(2298688, 9492561), Fraction(421121, 18985122), Fraction(13966625, 18985122))
+    Conditional TV: 752528/1054729 0.7134799555146393
+    Ordinary sequential success: 0.6029819610944448
+    Grouped ordinary two-gate tester: 0.5833333333333334
+    Cyclic switch: 0.625
+    All cyclic shifts, exact optimum: 0.6443375672974064
+    15 optimal fresh triples needed for 95% equal-prior success.
+
+PASS  supporting/response/check_three_kick_parallel.py
+    SHA-256 b985ec0cdb57a3b6a6bb2dec3c5f0a4e9066bbe0f64340daef84826655a53f92
+    Haar projection
+    Filtered irrep identities
+    All integer identities verified.
+    Conditional parallel distance 0.346162981037
+    Identical-device parallel success 0.549964322571
+
+PASS  supporting/response/check_trapped_ion_gyro.py
+    SHA-256 b7e153a861122e3305f2c76c402a006d0ba9eafa8a5d7c5ecf43f3b6ede6a41e
+    x_zpf=6.0781 nm, eta_1=0.215153, eta_3=0.644676, projection=0.97205
+    tau=1.56250 us, Omega=1005309.649 rad/s, magnetic equivalent=3.563401 T
+    nbar=0.00: switch packets=25, y quadrature=2, displaced vacuum test=2 (success 0.97839304)
+    nbar=0.10: switch packets=35, y quadrature=3, displaced vacuum test=4 (success 0.96077902)
+    nbar=0.15: switch packets=41, y quadrature=3, displaced vacuum test=5 (success 0.95291493)
+    small-rate slope=5.595202628e-07 s/rad; 300 rad/s contrast=0.000167856
+    ideal two-copy homodyne success 0.9618403752714726
+
+PASS  supporting/response/check_twist_time_bins.py
+    SHA-256 f05d1c5e002f93b2a69cc954ae78c363eb24c4175ab44d9b703625e12d741e75
+    Fisher information per squared slope per launch [0.648  0.5184], per incidence [0.34105263 0.2592    ]
+    Four-packet success: Bell 0.92370605, joint 0.78209686, local 0.66335297
+    Five routes, local and joint time-bin receivers, site phases, fixed-order parity and shared-bath checks passed.
+
+PASS  supporting/response/check_two_call_jump_activity.py
+    SHA-256 30e50fcf0849f8345aa87de37c5eaf34648bc8bd4fcd7a1808c3ce73213ce88e
+    480 (G_diff - G_same/4): exact eigenvalues 0 x 26, 40 x 27, 72 x 20, 90 x 8
+    Exact positive flag decomposition and normalized marginals verified.
+    Conditional optimal distance 3/4, equal-prior success 7/8.
+
+PASS  supporting/response/singleton-clock-middle/check.py
+    SHA-256 73e6e0c886e2c5f4d3cdc1a441f0dd8cdde5f467ac8e14378175554af7b78821
+    Positive chronological tester: rank 123/243, denominator 6912.
+    Overlap polynomial: all 351 collected monomial coefficients vanish.
+    Perfect discrimination for a known middle singleton, all common qutrit frames.
+
+PASS  supporting/response/singleton-clock-middle/check_circuit.py
+    SHA-256 8bc050023ea0912daac86945a14fabf316a8302234dca06362a5d65a1e90f1c3
+    Jump -1: phase +, phase -, remainder = 1.00000000, 0.00000000, -0.00000000
+    Jump +0: phase +, phase -, remainder = 0.45000000, 0.45000000, 0.10000000
+    Jump +1: phase +, phase -, remainder = 0.00000000, 1.00000000, -0.00000000
+    Verified the physical three-qutrit circuit in two common frames, including the zero-jump case.
+
+PASS  supporting/response/spin-orientation-jumps/check.py
+    SHA-256 103c924f64f04a0d961b47b431ef3c8ebc5f2e367412478b9889a0f1b5a74615
+    magnetic single-jump conditional upper 57188153550/60000000000 = 0.953135892
+    cartesian single-jump conditional upper 51599247984/60000000000 = 0.859987466
+    lambda=0.007, routes=3: P=0.510173844, P_fixed<=0.509908670
+    lambda=0.020, routes=3: P=0.527405599, P_fixed<=0.525161968
+    lambda=0.001, routes=2: P=0.501293204, P_fixed<=0.501288363
+
+PASS  supporting/response/spin-orientation-jumps/ordinary.py
+    SHA-256 bb16d954a0345c3f08435cb0d4831c119eef9defa71bc73e2811ed3f2c179348
+    Cartesian chronological distance >= 0.239350974, success >= 0.619675487
+    Magnetic parallel distance >= 0.250861581, success >= 0.625430791
+
+PASS  supporting/response/three-iid-qutrit-certificate/check.py
+    SHA-256 2ba6ef514f9b439e092df2923f6ffe9d1c183a61a8f4965bfed5ae84a1f0d5c4
+    Certified conditional distance 0.7886737312155108 0.7887178984282432
+    Certified equal-prior ordinary success 0.6138352477550154 0.6138416227430555
+
+PASS  supporting/response/verify_hot_oscillator.py
+    SHA-256 793d9c7689376e7716e6f893ec74442c22533925f50a46c6de1532fe69c512fd
+    Max errors: Gaussian kernel, simulator, lossy switch [2.22044605e-16 5.63547556e-16 2.48253415e-16]
+    Max three-contact echo error under arbitrary thermal-loss timing 1.6653345369377348e-16
+    Max rotatable-reference one-pass counterexperiment error 2.220446049250313e-16
+    Max finite-Fock qutrit error in both causal orders 6.666155801526508e-16
+    Max isometry derivative identity error 1.6653345369377348e-16
+    Final position readout, imprecision SD=0.0, one-contact success=0.81830989
+    Final position readout, imprecision SD=1.0, one-contact success=0.77167371
+    Final position readout, imprecision SD=2.0, one-contact success=0.67200491
+    kappa*tau=0.000, T= 5, v=1.000000, Psw=0.69470917, Pord<=0.53152309, Tord(2/3)>=146
+    kappa*tau=0.000, T=20, v=1.000000, Psw=0.99978680, Pord<=0.56292077, Tord(2/3)>=146
+    kappa*tau=0.001, T= 5, v=0.991994, Psw=0.68695052, Pord<=0.53150736, Tord(2/3)>=146
+    kappa*tau=0.001, T=20, v=0.991994, Psw=0.92557655, Pord<=0.56288948, Tord(2/3)>=146
+    kappa*tau=0.010, T= 5, v=0.922932, Psw=0.62977193, Pord<=0.53136608, Tord(2/3)>=147
+    kappa*tau=0.010, T=20, v=0.922932, Psw=0.60052397, Pord<=0.56260860, Tord(2/3)>=147
+    Walsh M=16, N=32, gamma=401, squared strength=0.19636918, Psw=0.79119002, Tord(2/3)>=59
+
+PASS  supporting/response/verify_response.py
+    SHA-256 14228ed8424920a4521f1e4e775efcac2ea3dc6ab0229538c35dd9c2878b7a43
+    Maximum error for order 1-3 signed pulse sequences 1.1102230246251565e-16
+    Maximum error for the on/off Ramsey garbling 9.71445146547012e-17
+    Maximum error for the sign-controlled Ramsey garbling 8.326672684688674e-17
+
+PASS  supporting/rotor-current/check_current.py
+    SHA-256 efacb28b43347286cf7a0570ed974c773bdc2e1c550446f97f6d5f93d3e66f9b
+    Brownian bins: [0.02539745 0.94920509 0.02539745 0.        ]
+    D=0.949205091, Psw=0.97460255, Pord=0.83559468, Psw(eta*v=.72)=0.84171383
+    Pord(3 independent)=0.92780013, retimed ordinary lower bound=0.95952305
+    Jump ring: tau=0.084342618, Psw=0.63438250, Pord=0.59502278
+    All parity, camera, switch, ordinary, aperture and retiming checks passed.
+
+PASS  supporting/router/audit/check_router.py
+    SHA-256 ef80a2508fd32260ee8e379ffebcc2bfa3e0a7a17cf432018b5c28d127da1692
+    All branch unitaries, heralds and overlap factors verified.
+    d=64, angular gap pi/16: four switched packets with iid visibility 0.97 succeed with probability 0.66939345; at least 19 ideal ordinary packets are necessary.
+
+PASS  supporting/router/check_claims.py
+    SHA-256 f96796a67217149d9959e1286e0f901bbac606e44c1f0efaa99edae4621b4b3d
+    Differential phase: 32 ideal switches versus at least 261
+    Correlation: five-pair success 0.83692 ordinary floor 103
+    Nine optical modes: 0.8307189138830738 ordinary upper versus 0.85 switch
+    Distributed phase: FI for switch 0.8256645486206606 ordinary upper 0.09788696740969285
+
+PASS  supporting/router/check_tolerance.py
+    SHA-256 928986d94f833b0726a94e28fbbd584c8873106449c21ccff83e23ad728a034c
+    100 random partial transfers verified. Full swap: switch 0.825664549, ordinary <= 0.097886967, ratio >= 8.434877.
+
+PASS  supporting/shared-spin/check_axis_mismatch.py
+    SHA-256 27b3e85cccc973e43f22bcb4da750d4fe7c489ab1e96c63d628fba9242fd72fd
+    Concurrent B sign -1, two-run P=0.95082426
+    Concurrent B sign +1, two-run P=0.91161292
+    K=4, m=1: one-shot ordinary P=0.50175781, chi2=0.00015625, N90 >= 26,147 (chi bound 8,128), affinity=0.999980462784
+    K=8, m=1: one-shot ordinary P=0.50093460, chi2=3.90625e-05, N90 >= 104,608 (chi bound 32,507), affinity=0.999995116737
+      polarization 1e-05: N90 >= 99,075
+      polarization 0.0001: N90 >= 67,805
+      polarization 0.001: N90 >= 13,154
+    K=8, m=4: one-shot ordinary P=0.50377407, chi2=0.0006252870695, N90 >= 6,535 (chi bound 2,032), affinity=0.999921833566
+    K=8, m=8: one-shot ordinary P=0.50764522, chi2=0.002506265664, N90 >= 1,632 (chi bound 508), affinity=0.999686922345
+    Resolved unequal weights, one known shared bit: N90 >= 1634
+    Freely aligned collective axes, K=4: N90 >= 47
+    Freely aligned collective axes, K=8: N90 >= 250
+    Freely aligned collective axes, K=16: N90 >= 1035
+    single-shared switch P=0.99875000, three-run composite P >= 0.93703008
+    Direct spin traces, orthogonal expansions and weighted-sign checks passed.
+
+PASS  supporting/spatial/check_fluctuations.py
+    SHA-256 78b68b0f3e63a2c54008c49de3614fceef8fc2f19f707d30685b98032e8d1685
+    d=   2  Haar var=0.02222222  point gap lower=-0.02430556  window gap lower=-0.02632929
+    d=   4  Haar var=0.00428571  point gap lower=0.00375000  window gap lower=-0.00317553
+    d=   8  Haar var=0.00049102  point gap lower=0.02739198  window gap lower=0.01566018
+    d=  16  Haar var=0.00004268  point gap lower=0.04314446  window gap lower=0.02801056
+    d=  64  Haar var=0.00000022  point gap lower=0.05727071  window gap lower=0.03898658
+    d=1024  Haar var=0.00000000  point gap lower=0.06216487  window gap lower=0.04277088
+    qubit exact point gap=0.00572553
+    d=8 four distinct cells, width=0: gap lower=0.01836139
+    d=8 four distinct cells, width=0.05: gap lower=0.01835848
+    d=8 four distinct cells, width=0.09: gap lower=0.01835195
+
+PASS  supporting/spatial/check_fresh.py
+    SHA-256 8f87b9db3e4673522f1263073be65d60aad62bf234f93f663fc93fd763b20cf3
+    All 24 permutations pass the exact moment and tester-bound checks.
+    Checked the rational formulas in dimensions [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 64, 256, 1024]
+    Independently checked both Gram matrices for every PT permutation at d=2.
+
+PASS  supporting/spatial/check_spatial.py
+    SHA-256 c343ea3a8ec4d806de3031617745335cfe32436e42f780b88fc4a5c712bdd029
+    d=2  Brownian generator error=1.78e-15
+    d=3  Brownian generator error=6.94e-16
+    d=4  Brownian generator error=9.86e-16
+    d=8  Brownian generator error=2.67e-16
+    d=4  r=0.75  dark=0.075000  switch FI=1.297297  ordered FI upper=0.853333  visibility threshold=0.934794
+
+PASS  supporting/spatial/heat_moment.py
+    SHA-256 dba77b420babdfc7b8e23cca80acd4649e69cff13d9438edc6f410ae852956a9
+    Exact d=4 smooth E[Y^2] weights for r^(k/10): {0: Fraction(23, 140), 10: Fraction(563, 1080), 16: Fraction(1, 36), 18: Fraction(3, 40), 20: Fraction(3, 40), 22: Fraction(1, 18), 28: Fraction(613, 7560)}
+    d= 2   reset=0.016666667   smooth=0.010941132   point gap=0.005725535   four-time gap=0.003837941
+    d= 3   reset=0.032407407   smooth=0.018504346   point gap=0.013903061   four-time gap=0.009319500
+    d= 4   reset=0.045535714   smooth=0.024529728   point gap=0.021005986   four-time gap=0.014080734
+    d= 8   reset=0.075678662   smooth=0.038516927   point gap=0.037161735   four-time gap=0.024910256
+    d=16   reset=0.097323675   smooth=0.048868831   point gap=0.048454844   four-time gap=0.032480253
+    d=32   reset=0.110308019   smooth=0.055210936   point gap=0.055097083   four-time gap=0.036932679
+    d=64   reset=0.117426063   smooth=0.058727935   point gap=0.058698128   four-time gap=0.039346532
+
+PASS  supporting/spectral-diffusion/check_raman.py
+    SHA-256 9f0caa9b5528c696c7d2f0b5293150c0c07d6508a976d59f73169aa078b4b8e8
+    coherent mean 4: conversion=0.9037768, X0=0.0097125, slope=0.5997033, switch F=0.3596780, d=64 ordered upper=0.125, known-j fixed F>=0.7764941
+    Gaussian x,y at angle=1 radian: cross=0.1072084, F=0.0559374; lossy binary F=0.2039338, matched bound=0.1062500
+    coherent mean 2: conversion=0.8479503, X0=0.0284853, slope=0.3993330, switch F=0.1595963, d=64 ordered upper=0.125, known-j fixed F>=0.7694583
+    separate vacuum: conversion=0.3749438, X0=0.3906952, slope=0.0000000, switch F=0.0000000, d=64 ordered upper=0.125, known-j fixed F>=1.0000000
+    separate one-phonon Fock states: conversion=0.6444785, X0=0.1263955, slope=0.0000000, switch F=0.0000000, d=64 ordered upper=0.125, known-j fixed F>=0.3906952
+
+PASS  supporting/spin-noise/check_coherent_rotational_linewidth.py
+    SHA-256 36fb6981fdf544d27f1034390045dc19a10380eade28b381d688d68a6c0af9cc
+    q=11/20, x=17/40, qubit: ordinary <= 1.5389205850, switch=1.7835302705, ratio >= 1.1589489
+    q=11/20, x=17/40, memory: ordinary <= 1.7284727850, switch=1.7835302705, ratio >= 1.0318533
+    q=11/20, x=17/40, bypass: ordinary <= 1.5428165850, switch=1.7835302705, ratio >= 1.1560222
+    q=5/8, x=1/4, qubit: ordinary <= 1.3274306050, switch=1.5023588383, ratio >= 1.1317796
+    q=5/8, x=1/4, memory: ordinary <= 1.3520217500, switch=1.5023588383, ratio >= 1.1111943
+    q=5/8, x=1/4, bypass: ordinary <= 1.4431031150, switch=1.5023588383, ratio >= 1.0410613
+    lag_single, 13 intervals + tail: upper=0.2137733050, ideal ratio >= 1.1033506, 98%-visibility ratio >= 1.0944632
+    lag_memory, 36 intervals + tail: upper=0.2326313100, ideal ratio >= 1.0139087, 98%-visibility ratio >= 1.0057417
+    lag_bypass, 25 intervals + tail: upper=0.2145746400, ideal ratio >= 1.0992301, 98%-visibility ratio >= 1.0903759
+    Unknown pulse area: 99.5%-visibility F_logD=0.2152137179, 90%-visibility fixed-lag F_x=1.4641500614
+
+PASS  supporting/spin-noise/check_correlated_director_polarities.py
+    SHA-256 1f28fa89f4e4f76cd3e7f1113882c867f98d9b89166bf8d8e6e63265e05f7b2e
+    r=0.000, size=0.001687500, switch>=0.061700867, ordinary<=0.044544828
+    r=0.050, size=0.001771875, switch>=0.061616492, ordinary<=0.051310688
+    finite width 0.10: lower 0.057999400, upper 0.057412279
+    r=0.120, size=0.001890000, switch>=0.061498367, ordinary<=0.058701518
+    r=0.140, size=0.001923750, switch>=0.061464617, ordinary<=0.060676180
+
+PASS  supporting/spin-noise/check_high_spin_bursts.py
+    SHA-256 a22f263ec8f083cd25259babf6ef72f53a646fe08606357343db8ce424dc75d8
+    s=1/16, K= 2: mean spin=1.375000, Pr(spin >= K/2)=0.875000, alarm >= 0.069469750
+    s=1/16, K= 4: mean spin=2.589107, Pr(spin >= K/2)=0.828750, alarm >= 0.155573134
+    s=1/16, K= 8: mean spin=4.968696, Pr(spin >= K/2)=0.789463, alarm >= 0.281841523
+    s=1/16, K=12: mean spin=7.333843, Pr(spin >= K/2)=0.775306, alarm >= 0.332403203
+    s=1/16, K=20: mean spin=12.053904, Pr(spin >= K/2)=0.764004, alarm >= 0.384466871
+    s=1/1024, K=61, 10 trials: per-trial alarm >= 0.259697779, power >= 0.950558627, paid contacts=1220, Bell comparison needs >= 4089
+    s=1/1024, K=64, 10 trials: per-trial alarm >= 0.269262244, power >= 0.956587432, paid contacts=1280, Bell comparison needs >= 4089
+    s=1/4096, K=123, 10 trials: per-trial alarm >= 0.260290332, power >= 0.950952943, paid contacts=2460, Bell comparison needs >= 16360
+    s=1/4096, K=128, 10 trials: per-trial alarm >= 0.268284505, power >= 0.956003055, paid contacts=2560, Bell comparison needs >= 16360
+
+PASS  supporting/spin-noise/check_persistent_director.py
+    SHA-256 1b972de7d23aa70b4e1f9608bf322ec0b9c7baf3249ca9eb3dcbef99f8bcf794
+    Continual-band largest eigenvalue <= 0.944087479
+    Ordinary miss, 72 pooled contacts <= 0.048644326; 80 blocked contacts <= 0.049805063
+    40 binary switched pairs have worst-case miss >= 0.051588938
+
+PASS  supporting/spin-noise/check_retained_director.py
+    SHA-256 75784a140ab73e7a45a8929b5db42188c142f68c13768a433ead060c49d0b933
+    One slow period, all frequencies: 34-pair misses <= 0.0499264974 routed, 0.0481104199 ordinary
+    5 pairs, harmonic-bank misses: ordinary iid 0.662132600, switch iid 0.661723325, switch distinct phases 0.654169336
+    6 pairs, harmonic-bank misses: ordinary iid 0.601512744, switch iid 0.603346602, switch distinct phases 0.595079175
+    32 pairs, harmonic-bank misses: ordinary iid 0.049549311, switch iid 0.051503214, switch distinct phases 0.047840754
+    33 pairs, harmonic-bank misses: ordinary iid 0.045012936, switch iid 0.046844538, switch distinct phases 0.043413171
+
+PASS  supporting/spin-noise/check_rotor_local_probes.py
+    SHA-256 4fdcecdfb329d0ec5f413048f53cdcbfb78c0d31de524f5f51a27496948a6e59
+    Stationary active-probe dark coefficient: 0.5358983848622455
+    Dark probabilities (two local Bells, optimal parallel, causal adaptive, switch): 0.0020833333333333333 0.002232909936926023 0.00234375 0.004166666666666667
+    Local Bell-pair dimensionless information rate: 0.018726683662245305
+    Stored vs live sign-tag and singly routed fringe identities verified.
+    Inverse-wing simulation verified for the full Pauli-orbit switched channel.
+
+PASS  supporting/spin-noise/check_rotor_reentry.py
+    SHA-256 4d7581dd8d2ce8041de74a483bb83e313969c1f3ec7dd80bcf8dd2b1cda60066
+    Single conclusive 0.020049025, double conclusive 0.183897404, triple Bell 0.609585841
+    1/4 triples, 1/2 idles, 1/4 pulse calibration: efficient rate 0.152396460, mean traversals 2
+    V=1, switch 0.032823853, fraction doubled 0.088838, fraction tripled 0.023251, half-double persistence threshold 0.203144
+    V=0.995, switch 0.026774735, fraction doubled 0.046771, fraction tripled 0.012241, half-double persistence threshold 0.087404
+
+PASS  supporting/spin-noise/check_rotor_routed_singlet.py
+    SHA-256 33080c2596035b1e09e1d66341ba947343c9c5a9b413e28078918498ff039b8f
+    q=1/4, t=1/15: routed F_t=0.0873447205, switch F_t=0.9437919463
+    q=1/4, t=1/2: routed F_t=0.1428571429, switch F_t=0.1315789474
+    q=1/4, t=1/15, optimal parallel F_t in [0.5329146138, 0.5329146207]
+    crossing t=0.4772255751
+
+PASS  supporting/spin-noise/check_stationary_spin.py
+    SHA-256 5a02427eb567473375790c3769890ef0724570f61c88b750d570fadb31003e2e
+    Clock, switch, echo, tracial routing, polarized mandatory routes errors [np.float64(3.3321862550737287e-16), np.float64(1.1050730643058504e-16), np.float64(9.333794858974037e-17), np.float64(6.661338147750939e-16), np.float64(1.1188630228279524e-16)]
+    T=296, binomial trace-distance bound=0.33321429
+    T=297, binomial trace-distance bound=0.33365518
+    g=h=0.785398: pC=0.04859941 pQ=0.25226209 Psw=0.60183134 Pecho=0.61282215 Psw(v=.9,eta=.8)=0.57331857
+    g=h=1.570796: pC=0.09471465 pQ=0.90936538 Psw=0.90732536 Pecho=0.95128860 Psw(v=.9,eta=.8)=0.79327426
+    Classical arbitrary amplitudes <= 0.22644265, matched binary amplitudes <= 0.09968300, worst-case equal-prior successes >= 0.84146136 and 0.90484119
+
+PASS  supporting/spin-noise/check_two_tone_affinity.py
+    SHA-256 a426e385438b1a6694c6c8ba52ede74b92a249c253a56bbd75f1191d4c845d16
+    8 pairs, eta=0.980, V=0.995: switch 0.9520994751, ordinary <= 0.9484875283
+    10 pairs, eta=0.980, V=0.995: switch 0.9722734792, ordinary <= 0.9663840602
+    10 pairs, eta=0.950, V=0.995: switch 0.9695210434, ordinary <= 0.9663840602
+
+PASS  supporting/symmetry/spin_dephasing.py
+    SHA-256 b045e761aca708e491a218f8423e874f16d85cb01873775878182d86207efdee
+    1 1 0.4999999999999999
+    2 3 0.25000000000000033
+    3 2 0.4999999999999994
+    5 10 0.13636363636363663
+    10 8 0.4999999999999998
+    10 10 0.4999999999999998
+    11 10 0.5000000000000004
+    30 20 0.5
+    20 30 0.2258064516129033
+    100 60 0.5000000000000001
+    51 99 0.1339393939393945
+    d=4: ordinary=0.625, switch=1.25, ratio=0.5
+    d=8: ordinary=2.625, switch=5.25, ratio=0.5
+    d=16: ordinary=10.625, switch=21.25, ratio=0.5
+    d=32: ordinary=42.625, switch=85.25, ratio=0.5
+    d=64: ordinary=170.625, switch=341.25, ratio=0.5
+
+PASS  supporting/symmetry/symmetry_checks.py
+    SHA-256 ad73bc204cb5cec3e658f3ff2e387e12e1833e3b666caf6a919fa383bb13a6cc
+    d=4: switch + ordered visibility, covariance, multipole invariant verified
+    d=5: switch + ordered visibility, covariance, multipole invariant verified
+    d=8: switch + ordered visibility, covariance, multipole invariant verified
+    d=15: switch + ordered visibility, covariance, multipole invariant verified
+    d=24: switch + ordered visibility, covariance, multipole invariant verified
+    d=33: switch + ordered visibility, covariance, multipole invariant verified
+    d=64: switch + ordered visibility, covariance, multipole invariant verified
+
+PASS  supporting/symmetry/verify_duals.py
+    SHA-256 a4b827ac5f4f926197137a87900bd4f3a605a4b156402bf585dc6a56efa556da
+    d=2 x=24/25 FP=None exact dual=2205008061/200000000000, upper=0.01102504031, switch=49/2500, gain>=1.7777713
+    d=2 x=None FP=None exact dual=14062504031/100000000000, upper=0.1406250403, switch=1/4, gain>=1.7777773
+    d=3 x=4/5 FP=1/100 exact dual=134195809311/1000000000000, upper=0.1341958093, switch=49393/250000, gain>=1.4722665
+    d=3 x=4/5 FP=1/20 exact dual=184264456097/1000000000000, upper=0.1842644561, switch=11113/50000, gain>=1.2062012
+    d=3 x=4/5 FP=1/10 exact dual=120202360183/500000000000, upper=0.2404047204, switch=791/3125, gain>=1.0528911
+    d=3 x=4/5 FP=None exact dual=681939539/6000000000, upper=0.1136565898, switch=957/5000, gain>=1.6840203
+    d=3 x=24/25 FP=1/200 exact dual=2168041251793/60000000000000, upper=0.03613402086, switch=17019403/312500000, gain>=1.5072247
+    d=3 x=24/25 FP=1/50 exact dual=66445715117/1250000000000, upper=0.05315657209, switch=1327407/19531250, gain>=1.2785482
+    d=3 x=24/25 FP=1/20 exact dual=34027663943/400000000000, upper=0.08506915986, switch=2967673/31250000, gain>=1.1163333
+    d=3 x=24/25 FP=None exact dual=8615893541/300000000000, upper=0.02871964514, switch=468391/9375000, gain>=1.7396352
+    d=3 x=None FP=None exact dual=114265379489/300000000000, upper=0.3808845983, switch=2/3, gain>=1.7503114
+    d=4 x=4/5 FP=None exact dual=2737850631/16000000000, upper=0.1711156644, switch=1071/4000, gain>=1.5647311
+    d=4 x=24/25 FP=1/100 exact dual=165661042213/2500000000000, upper=0.06626441689, switch=1503813651/15625000000, gain>=1.4524247
+    d=4 x=24/25 FP=None exact dual=20568221599/400000000000, upper=0.051420554, switch=27501299/312500000, gain>=1.7114587
+    d=4 x=None FP=None exact dual=57516833617/80000000000, upper=0.7189604202, switch=5/4, gain>=1.7386214
+    d=5 x=None FP=None exact dual=28854203729/25000000000, upper=1.154168149, switch=2, gain>=1.7328498
+    d=6 x=None FP=None exact dual=42160163637/25000000000, upper=1.686406545, switch=35/12, gain>=1.7295157
+
+PASS  supporting/thermal-emission/check_thermal.py
+    SHA-256 6bb37fc30931713ee7a39aae85ba5e01dfa04cca378c41b4faa96df25259c9ee
+    ambient=0.0000, dose=0.40000, same=0.70257100, opp=0.61512564, Fsw=0.00337800, Ford_ub=0.00078125, ratio=4.3238
+    ambient=0.0001, dose=0.60479, same=0.70254620, opp=0.61511316, Fsw=0.00337690, Ford_ub=0.00118123, ratio=2.8588
+    independent route visibility required=0.698094
+    bath overlap crossing=0.86970120
+    trials=100, d=1024, binary switch=0.7189846, ordinary_ub=0.6692888
+    trials=400, d=8192, binary switch=0.8777962, ordinary_ub=0.7174599
+    ambient=0.0010, dose=2.44790, same=0.70232304, opp=0.61500081, Fsw=0.00336703, Ford_ub=0.00478105, ratio=0.7042
+    ambient=4.0000, dose=8192.00000, same=0.29125335, opp=0.29125335, Fsw=0.00000000, Ford_ub=1.00000000, ratio=0.0000
+    ordinary candidate hit=0.11887904/d, Fisher information 0.0010915463/d
+    equilibrium biased means=0.18092105,0.11363636, FI=0.00115690
+
+PASS  supporting/zeno-pulses/check_pulses.py
+    SHA-256 0de540a096740e073788f445de86d9ed05a978c6646e881eb1979703bb8b6051
+    Four-degree jumps: Pcorrect=0.504842288, F(0)=0.009779284
+      F(-0.6) = 0.024305596
+      F(0) = 0.009779284
+      F(0.4) = 0.016235299
+    Fixed chronological readout at 548 pairs: Pcorrect=0.900230048
+    Continuous Gaussian rectangular windows: Pcorrect=0.596225045
+    Random switched outputs regenerated at five correlations; ordinary optima verified.
+
+EXTERNAL PASS  04-comparators/optical-sign-data/audit_optical_counts.py
+    SHA-256 6cbe342048f62a96373ddfbf6af8b7506b4b59aa941c06ee53ea6052b90ccd51
+    Archive SHA256 caf46e50e017396210db7ebfc9dd9375f58364bb620da3263bf65be44a4599b5
+    datastore_H.h5 rows=156 identical trigger counts=156 range=10014934--10761727
+      nonintegral sums in 'com'=156; dark-series mean ratio=0.00003165
+      mean coincidence / trigger=0.03830175, correct channel=0.03813922, other channel=0.00016253, mean within-row correct coincidence fraction=0.99350553
+      run 0, mean total coincidence / trigger for commuting / anticommuting = 0.00741224 / 0.01771005
+      run 1, mean total coincidence / trigger for commuting / anticommuting = 0.03216302 / 0.07387821
+      run 2, mean total coincidence / trigger for commuting / anticommuting = 0.03217683 / 0.07366236
+      hypothetical '+'-on-empty score under exclusive physical counts=0.56372218
+    datastore_P.h5 rows=156 identical trigger counts=156 range=9513948--10716741
+      nonintegral sums in 'com'=155; dark-series mean ratio=0.00012099
+      mean coincidence / trigger=0.05738707, correct channel=0.05714574, other channel=0.00024133, mean within-row correct coincidence fraction=0.99392206
+      run 0, mean total coincidence / trigger for commuting / anticommuting = 0.03602555 / 0.08185597
+      run 1, mean total coincidence / trigger for commuting / anticommuting = 0.03623878 / 0.08244599
+      run 2, mean total coincidence / trigger for commuting / anticommuting = 0.03622489 / 0.08214324
+      hypothetical '+'-on-empty score under exclusive physical counts=0.57613485
+    Mean of H and P diagnostics: [4.78444116e-02 4.76424800e-02 2.01931586e-04 5.69928516e-01]
+
+Scientific input files
+
+INPUT  02-open-systems/hidden-thermal-certificate/davies_bounds.json  e21bfe74212f2c159ce14ad4b554e078b491de01d85aa3b484c0e202547ea449
+INPUT  02-open-systems/hidden-thermal-certificate/dephased_bounds.json  ed6840b0534cee6cff738320d45b46c20e1436ac4d62225452a19b1f9c230c7b
+INPUT  02-open-systems/hidden-thermal-certificate/finite_bayes.json  76379455a824cc89b50dab016e344031de467dc6f150e91ff8e3d297977d0652
+INPUT  02-open-systems/hidden-thermal-certificate/regular_bounds.json  5b969c9e3bc409fc0e062bf4931538f1e63b668c781233c791a807742b8a14ca
+INPUT  02-open-systems/hidden-thermal-certificate/squared_loss_bounds.json  f0a8003af8dffe5372f677d3501730fd2b9de4357999581800ec0f14d63ac7a2
+INPUT  02-open-systems/hidden-thermal-certificate/two_gap_witnesses.json  32ebb7e4ffd6c0768eccac510936d79bfdee4440db604586bc823918de1fb277
+INPUT  04-comparators/integer-dwell-certificate/dwell-witnesses.json  f7f9302e2a0531c71ed0557784739a1d9a9a9e18d7d340c63f2f061d72ef0c61
+INPUT  04-comparators/optical-sign-data/dual_certificates.json  ff2c0de99ec021a0f3d4fbae1e56258ed1ce0d321ceb909baf33d388a10afde8
+INPUT  supporting/analogue/amplifier-covariance-moments.csv  3a1be1cb823148a3a62828deb3a07dc0318daa37d69f187f673d422593d7826e
+INPUT  supporting/analogue/maastricht-speedmeter/2025-05-20_TFboth-50m-avg1s100cyc-new_Traces.csv  9c22e720198eb653b9c7844962bf14df31ce03799a5a57661d9415fccbdf6dee
+INPUT  supporting/analogue/maastricht-speedmeter/2025-05-20_TFp+s-50m-avg1s100cyc-hf_Traces.csv  2802009d7384a0821472f55c0bf71e39ed2704c167ab50a6f03f3efefe8e9f4a
+INPUT  supporting/analogue/penrose-partner-annuli.csv  6cc34e2d68ce0178f5b2fee01df4b0fa7289b0eeca7a6e5829a09c8899f00cee
+INPUT  supporting/analogue/rotating-conductor-data/p2-measurements.csv  c18ee521c77c96e09182992d1794fcf7fc85038dcfc6d398a7cd3986ecad4267
+INPUT  supporting/analogue/rotating-conductor-data/scope-band.csv  6a0be28b6a29a876e02b19e5b4b0288be61b2b8bbeb61372e0f20cfb51238a27
+INPUT  supporting/analogue/speedmeter-hamburg.csv  207395a2002e607b3763eed0032b8b075cc58dd6304a7d4089d637489b38f80f
+INPUT  supporting/correlated-rotations/bounds.json  53064721d960fad46ac5b5a742744ff33bae8c3a05f96f0bac87f67e66595535
+INPUT  supporting/correlated-rotations/dose-cover.json  e8c9f226c4fdc8684f2a0b9c546506eed4fa496bb2022a9bd438e46c8d278408
+INPUT  supporting/correlated-rotations/gain-cover.json  5c0c1a9a035a656423fbd9a511f52ee1b1a05a58c1598fdcaa83c6857424957b
+INPUT  supporting/correlated-rotations/lag-cover.json  166db7cfe22e79768250b6d1f41345078de7db6f7389473529b320c873b83d6e
+INPUT  supporting/correlated-rotations/single-cover.json  ef3be2809d9a429bbfda4451270baf21298b794a529760275d43ec0effcc02f0
+INPUT  supporting/dark-matter/wavefront-witness/receiver.json  25a0f2f33f344bc2961703ed71ced79ec2d36066ad8e1bd9a2a9efd55f608a5d
+INPUT  supporting/finite-dephasing/finite-angle-0.5-0.95-r0.25-fp0.05.json  42a27f47d889234d533112e06c3080943b7683cdcb1ca5d14991a5a844051619
+INPUT  supporting/finite-dephasing/finite-angle-0.7-0.9-r0.25-fp0.05.json  8c25e4d385b0626888575376d7f6f3d25a80d74cb773aa030aaa31ad5089da37
+INPUT  supporting/finite-dephasing/finite-r0.25-x0.8-fp0.05.json  770602817fac64236403a1a8250428d308e753aa2a1276c042cef6507d34fd12
+INPUT  supporting/finite-dephasing/finite-r0.5-x0.8-fp0.05.json  1231f5ca818713e7f02b6ed109e15496c651a84c4ebfb5448308db2b899fa96d
+INPUT  supporting/finite-dephasing/finite-rectangle-0-0.4-x0.8-fp0.05.json  8cd935e7e26cb662640052db034546bb0167b08abc27a16be52fa69e851e3853
+INPUT  supporting/finite-dephasing/finite-rectangle-0-0.5-x0.8-fp0.05.json  7d3d5fb20fcd2d5f4d0ae688d773707465630b4a9f31b064895093b9ef3bf326
+INPUT  supporting/finite-dephasing/finite-rectangle-0-0.75-x0.8-fp0.json  581c3e91d0a1b7d62e4f33af71d5b14b2027fe00a8afb45575a1a4808fb829fd
+INPUT  supporting/rare-events/finite-r0.25-x0.8-fp0.json  590ff00974e7ed28f0fe380ca242002213b6af88fe7f1c421e2b921db5cf49ba
+INPUT  supporting/response/positive-dwell-witness.npz  5f9ca0034be365fd89dd012b7d4a36a2274444f53d6dcbffbd273fdb8d8a681b
+INPUT  supporting/response/singleton-clock-middle/witness.json  cc5db8e2904867538efba519c5af8d2cf29ed06146ba9d6bda063a0f68556291
+INPUT  supporting/response/spin-current-axis-dual.npz  f7d76bfe3a0c79d703b470c76b90e60723de7658274b89d94d2d882eb746c8a4
+INPUT  supporting/response/spin-current-confidence-tester.npz  d8df8f650109c084625611bdc49d30ba4b14d7399bf7665ea40df73f542726f8
+INPUT  supporting/response/spin-current-fixed-confidence.npz  129f01c62c415f6c1f0bbfbf817ef55931771fe12b67e98b8071dd3d995d1534
+INPUT  supporting/response/spin-orientation-jumps/cartesian.npz  abec4784daefa1ae43d76b771c7186fa1d6e58db042a496b9120b288c61d6b58
+INPUT  supporting/response/spin-orientation-jumps/magnetic.npz  8a69a42c36fcb413e5145a3ceb01c5eb218f557ef0358aa006e53a142e5bfe32
+INPUT  supporting/response/three-iid-qutrit-certificate/witnesses.npz  2d1cdf574e4dd57ddefb1fa534d00bed7ac8eba25fd89382a81f3d55f38f0fae
+INPUT  supporting/spin-noise/rotational_linewidth_witnesses.json  cf7344c555278d86e824bebe5514ce5433189bf53828fc7b40d0c8392017ea47
+INPUT  supporting/symmetry/cert-spin-dual-d2-x0.96.json  01f9dd45d3e8fcf5c74c41e9542a530d4bbb24fec4d93a79bbf042ba3629d0f0
+INPUT  supporting/symmetry/cert-spin-dual-d2.json  937c3286c1c6de9fc682246116271178e48a6b32ded2c74fa3882f17c91db90c
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.8-p0.01.json  e6bc78713bd54ce9ebc6d72a017a169e7ea96392e0d812cadc0dbd8011b95e7d
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.8-p0.05.json  5ae3e09fd9f0dc40928bf60ab1f4d826484a3f0153a1cc2146ee0bb26e01f8df
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.8-p0.1.json  5fc26b05609d107b2ef051819619adc22f3d5728cc5ea1d239eb7ebdab576611
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.8.json  a65c9bd7455d6be3ddce5ef3bb208d8db6d46af3cafd2fbfa4bc341ce25c747b
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.96-p0.005.json  a7aef39f650768055e4876e211077cca75908bdcf91d2baee271465c195a0707
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.96-p0.02.json  cc38ac8d962647670bad92a782c064c65cb17e4967b970945298cdd7116e888c
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.96-p0.05.json  0c64b1ac10a8b7a7d48d15f962e9bad9a2417f3d77e25dc75c8ce7b1cdd87baa
+INPUT  supporting/symmetry/cert-spin-dual-d3-x0.96.json  7a0eea4bbb4d6954631a80f1548bc5b83057bf8570fa5ad6da71a006b8e7064f
+INPUT  supporting/symmetry/cert-spin-dual-d3.json  e4adc8e3974001ba50549060f3a334a1c12b8d18fdd3cd0319c2163b8b76308a
+INPUT  supporting/symmetry/cert-spin-dual-d4-x0.8.json  4dd1aa5bd5d3011091c6546d35940ce77b2efe61d057e053cde519299df4b264
+INPUT  supporting/symmetry/cert-spin-dual-d4-x0.96-p0.01.json  4585dfdcc5a6ec6c2b096f177317768656dd44a922e1ce52fecf60fe28f221bb
+INPUT  supporting/symmetry/cert-spin-dual-d4-x0.96.json  4fe780f6595aa393b1095cb85c997de5b2f6287f271c0da1673e597e7bfba053
+INPUT  supporting/symmetry/cert-spin-dual-d4.json  efa95492553aabbceedc481b2c31becaa26706bdedb5646dfde2aba182956fa8
+INPUT  supporting/symmetry/cert-spin-dual-d5.json  48e0cd4ab1ea301d27daa46741aa15eb397c2ad67edcfd1583d54374fe20d333
+INPUT  supporting/symmetry/cert-spin-dual-d6.json  fe7dce6f45900ae5e987b15e7cc9cfc4e6e4ecb3f2ae8810617ffe2023c8b45d
+HELPER  supporting/analogue/frequency_loss_masks.py  8aaeb75cd25424fcef52d7f53dd8e3aed3064c076f7dc968cc70812be86169ad
+HELPER  supporting/response/spin-current-fixed-confidence/fixed_confidence_channels.py  7cb226347923087cf088ccb548289b9a8bbb32b7e4b4f288ccca9203f0ba9337
+HELPER  supporting/response/spin-current-fixed-confidence/fixed_confidence_qubit.py  43c180999fa19fe5582d663c354de0cab5ed21807d51c2336918fb23a73f82fc
+HELPER  supporting/response/spin-current-fixed-confidence/fixed_confidence_route.py  b8999bd53bcaf3f8cec6853fd919cb3c10ee62d2439d02ce648b72b630ef857b
+HELPER  supporting/response/spin-orientation-jumps/source.py  e19cb3f204c1b86d4e9ff5a996dc0e31ba0ded8d1d24490bc6f0f2cf1882f600

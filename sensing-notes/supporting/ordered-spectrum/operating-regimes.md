@@ -1,0 +1,14 @@
+# Where the signed-waveform advantage survives
+
+Each of the M Walsh rows and its negative is a possible mean waveform of magnitude a. The switch resolves an independent binary kick at each encountered time with visibility v. Bins occur in fixed natural order and the hidden common frame refreshes each time. Every cost below counts the whole two-port packet, including unsuccessful ordinary heralds. The 2M-way task requires both the row and its sign.
+
+| Target dimension d | Walsh rows M | Magnitude a | Visibility v | Switched upper for at least 2/3 worst-case success | All-ordinary lower for the same task |
+|---:|---:|---:|---:|---:|---:|
+| 64 | 64 | 1/8 | 0.9 | 1,920 packets | 7,289 packets |
+| 128 | 16 | 1/4 | 0.9 | 352 packets | 7,292 packets |
+
+The switched guarantee uses ordinary maximum-likelihood decoding of independent binary observations. Two different Walsh rows, with either sign, differ at half the bins. The reversed sign of the true row differs at every bin. For binary observations of means +va and −va the one-bin Bhattacharyya coefficient is √(1−v²a²). The event that a wrong row has at least the true likelihood has probability at most the corresponding product coefficient, by Markov's inequality applied to the square root of the likelihood ratio. The union bound for N whole-period observations is therefore (2M−2)(1−v²a²)^(N/4)+(1−v²a²)^(N/2). The displayed packet counts make this expression at most 1/3. The ordinary lower follows already when the row is announced and only its sign remains. The proof uses the adaptive mixed-packet precision bound, including arbitrary quantum memories and interleaving. [Companion derivation](../phase-precision/walsh_waveform.tex)
+
+The calendar can also consume the entire apparent advantage. With d=16, M=65,536, and a=1/2, a definite-order receiver identifies the signed row in one complete sweep with success above 96%. A passive interferometer brings the repeated mean fields into their respective collective modes, number detectors identify occupied modes, and homodyne detection recovers signs. At this setting every method needs access to at least half a period to distinguish rows identical on its first half. The 65,536 coherent receiver modes are a substantial memory and control requirement. [Receiver proof and finite check](ordered-spectrum.tex)
+
+If the physical line is off the reference frequency grid, mode leakage enters as a measured mean field. For count fraction h, receiver occupancy q, and leaked complex amplitude A in a candidate background port, set Q=hq. At s>0 with sQ<1, the port's chance of exceeding count threshold r is at most exp(s|A|²/(1−sQ))/[(1−sQ)(1+s)^r]. This follows by integrating the normally ordered generating function over a circular Gaussian of variance s. Sampling windows, unresolved nearby lines and phase drift determine A. This bound allows their measured leakage to enter the finite false-alarm calculation.

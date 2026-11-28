@@ -1,0 +1,113 @@
+\section{Finite spin sensors with an all-adaptive one-pair bound}
+Two regions dephase a spin $j$ fully about their field directions.
+Equivalently, the spin precesses about each axis through an independent
+uniform angle on $[0,2\pi)$, sampled identically for the two order paths
+within each contact. The two directions are separated by a fixed $\theta$
+in an isotropically random shared frame. Both strategies receive two
+directed contacts, one per region, with arbitrary ancillary systems.
+An alarm must have exactly zero probability at $\theta=0$.
+This applies to an unresolved projective measurement; reporting its magnetic
+outcome or exposing the underlying pulses changes the experiment.
+
+\paragraph{Reduction of the ordinary tester.}
+Use the unnormalized Choi convention and identify each conjugate input
+spin with spin $j$ through the known singlet metric. Each slot's Choi
+operator is $\sum_{a=0}^{2j}|a,0;\boldsymbol n\rangle
+\langle a,0;\boldsymbol n|$. In a pair, slots 12 and 34 couple internally
+to integer spins $a,b$, then to total $K$. Twirling over the common
+frame makes the two-slot operator diagonal in $(a,b,K)$ and proportional
+to $I_K/(2K+1)$ in magnetic projection. Under alignment its weights
+are $|\langle a0,b0|K0\rangle|^2>0$ precisely when
+$|a-b|\le K\le a+b$ and $a+b-K$ is even. Positivity and zero false alarms
+therefore restrict the alarm effect to odd-parity sectors.
+After twirling the tester as well, let $E_K$ be its positive matrix on
+odd admissible $(a,b)$ paths. Its true-alarm probability is
+\[
+ \sum_K\operatorname{Tr}(W_K E_K),\quad
+ (W_K)_{ab,ab}=\sum_{r=-b}^b|d^b_{r0}(\theta)|^2
+ |\langle a0,br|Kr\rangle|^2 .
+\]
+For the coefficient of $\theta^2$ the weights are
+$b(b+1)|\langle a0,b1|K1\rangle|^2/2$. The latter expansion is uniform
+over the compact tester set in each fixed dimension. For rational
+$x=\cos\theta$, all finite-angle weights are rational, by the associated
+Legendre polynomial formula for $|d^b_{r0}|^2$.
+
+The ordinary forward tester normalization is $E\le S_{123}\otimes I_4$,
+$S\ge0$, $\operatorname{Tr}_3S=\rho_1\otimes I_2$. Isotropy gives
+$\rho_1=I/d$. Couple first spins 12 to $a$ and then spin 3 to $c$.
+Write the invariant $S$ by matrices $s_c\succeq0$ in admissible $a$ paths,
+tensored with the magnetic identity. Since 12 decomposes multiplicity-free,
+tracing spin 3 gives
+\[
+ \sum_{c:\,a\sim c}\frac{2c+1}{2a+1}(s_c)_{aa}=1/d .
+\]
+In the resulting four-spin path basis $(a,c),K$ the inequality is
+\[
+ V_K E_K V_K^{T}\ \preceq\
+       \bigoplus_{c:\,|c-j|\le K\le c+j}s_c ,
+\]
+where the $(a,c),(a',b)$ entry of $V_K$ is zero for $a\ne a'$ and
+otherwise equals the recoupling coefficient
+\[
+ (-1)^{a+2j+K}\sqrt{(2c+1)(2b+1)}
+ \left\{\begin{matrix}a&j&c\\ j&K&b\end{matrix}\right\}.
+\]
+Only the odd-parity columns are used. Real symmetric matrices suffice
+because all constraints and objectives are real and complex conjugation
+preserves feasibility. Swapping the two port labels is equivalent under
+the common rotation law, so reversed order and randomized order satisfy
+the same bound. This description keeps all ordinary memory, intermediate
+controls, and measurements allowed in a one-pair tester.
+
+\paragraph{Verifiable upper bounds.}
+A dual certificate consists of scalars $y_a$ and positive matrices $Y_K$
+on the $(a,c)$ path bases satisfying
+\[
+ V_K^{T}Y_K V_K\succeq W_K,\qquad
+ \operatorname{diag}_{a:\,a\sim c}
+     \left(\frac{2c+1}{2a+1}y_a\right)
+   \succeq\sum_{K:\,c\sim K}(Y_K)_{cc}.
+\]
+Multiplying these inequalities by the positive primal variables gives
+$\sum_K\operatorname{Tr}(W_KE_K)\le d^{-1}\sum_a y_a$.
+The supplied JSON files hold rational dual entries. The standard-library
+checker regenerates the exact rational weights, uses integer square roots
+to enclose each Racah radical to precision $2^{-65}$, and tests strict
+matrix positivity by rational elimination after deducting a rigorous
+row-sum bound on recoupling error. No optimization solver is needed for
+verification.
+
+At spin $1$ and $\cos\theta=24/25$, the switch alarms with probability
+$468391/9375000=0.0499617067$, while the ordinary certificate is
+$8615893541/300000000000=0.0287196451$. The gain in probability is at
+least $1.73963$ per pair. At spin $1$ and $\cos\theta=4/5$ the gain is
+at least $1.68402$. At spin $3/2$ and $\cos\theta=24/25$ it is at least
+$1.71145$. The certified lower bounds on the switch-to-ordinary local
+quadratic response ratio are $1.75031,1.73862,1.73284,1.72951$ for spins
+$1,3/2,2,5/2$, respectively. This statement is a finite-resource result
+for a single pair and a one-sided test. It does not optimize a many-pair
+coherent protocol or measure wall-clock cost.
+
+\paragraph{Allowing false alarms and imperfect interference.}
+For an ordinary false-alarm allowance $\alpha>0$, restore all admissible
+columns $(a,b)$ of $V_K$. Let $W_{0,K}$ be the diagonal null weights
+$|\langle a0,b0|K0\rangle|^2$. The additional primal constraint is
+$\sum_K\operatorname{Tr}(W_{0,K}E_K)\le\alpha$. In the dual replace
+$W_K$ by $W_K-\lambda W_{0,K}$ for a nonnegative scalar $\lambda$ and
+add $\lambda\alpha$ to the objective. Thus the comparison allows arbitrary
+ordinary false-alarm allocations and arbitrary noiseless readout. For
+fractional order-control visibility $\eta=1-2\alpha$ and otherwise ideal
+spin contacts, the switched dark probability changes from $p$ to
+$\alpha+(1-2\alpha)p$. Its null dark probability is exactly $\alpha$.
+
+At spin 1 and $\cos\theta=4/5$, visibility $0.90$ gives a true-positive
+probability $11113/50000=0.22226$ compared with an exact ordinary upper
+bound $184264456097/10^{12}<0.184265$ at the same 5\% false-alarm
+allowance. At visibility $0.80$ the corresponding values are $0.25312$
+and at most $0.240405$ at 10\% false alarms. At $\cos\theta=24/25$ and
+visibility $0.99$ they are approximately $0.0544621$ and at most
+$0.0361341$ at 0.5\% false alarms. The verifier also checks these duals.
+The model represents calibrated attenuation of the order coherence or an
+equivalent symmetric output-bit error. It does not treat arbitrary
+angle-dependent device defects or leakage of the hidden calibration record.

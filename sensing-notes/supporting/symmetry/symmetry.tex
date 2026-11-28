@@ -1,0 +1,161 @@
+\section{Spin and reciprocity as physical frame constraints}
+\paragraph{A direct transposition test.}
+With the convention $|M\rangle\rangle=(M\otimes I)|\Phi_d\rangle$,
+$(I\otimes D)|M\rangle\rangle=|MD^T\rangle\rangle$.
+Apply $A$ unconditionally to one arm of a maximally entangled pair.
+For the second contact, route $B$ forward on that arm on path zero
+or $B^T$ on the other arm on path one. The output is
+$(|0\rangle|BA\rangle\rangle+|1\rangle|AB\rangle\rangle)/\sqrt2$.
+This reproduces the switch on a maximally entangled target using temporal
+port order $A,B$; in particular, it recovers the mixed-target control
+statistic and any subsequent coherent scalar-phase use. Only one carrier
+traverses each device in either path; the ordinary strategy uses an extra
+entangled reference and requires indistinguishable path environments.
+
+For a lossless reciprocal two-port scatterer backward transmission realizes
+the forward transpose in paired port bases. This relation has been
+\href{https://arxiv.org/abs/2007.06996}{measured in a multimode fiber}.
+It does not imply that the forward matrix itself is symmetric. Coherent
+choice of propagation direction within one encounter would be an extra
+experimental capability in a strictly one-way oracle comparison. Conversely,
+if $B$ is symmetric up to a fixed known basis twist, the ordinary strategy
+needs only forward propagation and fixed conjugations. For real orthogonal
+hidden frames, $A=O Z O^T$ is symmetric for every frame, allowing ordinary
+order $B,A$. If every Kraus matrix of one channel is symmetric in one
+fixed basis the same construction applies Kraus by Kraus to the mixed
+switch Choi state. In particular this covers arbitrary linear-polarization
+dephasers, and spin dephasers whose axes remain in one known real plane.
+Merely permuting different Kraus labels under transpose does not suffice
+for preserving interference with the aligned environment labels.
+
+\paragraph{The forward-only ordinary experiment in a spin frame.}
+For spin $j$ and $d=2j+1$, define the invariant spin metric
+$\Omega|j,m\rangle=(-1)^{j-m}|j,-m\rangle$ and $T(B)=\Omega B^T\Omega^\dagger$.
+Then $T(R)=R^\dagger$ for every spin rotation $R$ and
+$T(RBR^\dagger)=RT(B)R^\dagger$.
+An alternative to the preceding transpose experiment routes ordinary $B$
+to the first arm or $\Omega^*B\Omega^T$ to the second arm, giving
+$|BA\rangle\rangle$ and $|AT(B)\rangle\rangle$.
+This requires fixed spin rotations/conjugations and controlled swaps, one
+forward-only use per contact, and no knowledge of the common frame.
+
+Write $X|i\rangle=|i+1\bmod d\rangle$, $Z|i\rangle=e^{2\pi i i/d}|i\rangle$,
+and let $B_s=f_s(X)$ be the standard fractional cyclic shift with Fourier
+eigenvalues $e^{2\pi i s r/d}$ in the index convention of the analog proof.
+In even $d$, $T(X)=-X$ and hence $T(B_s)=f_s(-X)$; its Fourier
+eigenvalues are cyclically advanced by $d/2$. The control statistic becomes
+\[
+ v_{\rm ord}(s)=d^{-1}\operatorname{Tr}
+    (Z^\dagger B_s^\dagger Z T(B_s))
+ =e^{2\pi i s/d}\left[\cos(\pi s)-\frac{2i}{d}\sin(\pi s)\right].
+\]
+There are $d/2-1$ exponent differences $1+d/2$ and $d/2+1$ differences
+$1-d/2$. Thus a locked integer $k$ gives unit visibility and exact phase
+$(-1)^k e^{2\pi i k/d}$. For $k+\delta$ the squared visibility is
+$1-(1-4/d^2)\sin^2(\pi\delta)$. At even $d\ge4$ two echoed ordinary
+pairs reject the integer carrier with probability of order $\delta^2$
+without knowing $k$. With variable sub-bin shifts, the same
+arithmetic--geometric mean bound as for the switch detects a fixed
+cumulative squared amplitude with fixed probability. This is substantially
+more sensitive than the Haar-frame switched dark-port experiment.
+
+\paragraph{A second comparator for any spin.}
+Input the ordinary spin singlet to $B$ on one arm, then measure the
+irreducible tensor rank $L$ with probabilities
+$p_L(B)=\|\Pi_L B\|_{\rm HS}^2/d$. These probabilities are rotation
+invariant. At $B=X^k$,
+\[
+ \mathbb E[L(L+1)]=d^{-1}\sum_{\alpha=x,y,z}\|[J_\alpha,X^k]\|_{\rm HS}^2
+ = k(d-k)+d^{-1}\sum_{i=0}^{d-1}(e_i-e_{i+k\bmod d})^2,
+ \qquad e_i=\sqrt{(i+1)(d-1-i)} .
+\]
+The $J_z$ summand is the first term. Adding the $J_x$ and $J_y$ summands
+gives the cyclic ladder difference. The nonnegative symmetric unimodal
+sequence $e_i$ has cyclic autocorrelation nonincreasing for shifts up to
+$d/2$: express it in concentric level-set arcs, whose intersection size
+decreases with their separation up to half a circle. Thus for two indices
+in $[d/8,3d/8]$ the bounded output $L(L+1)/[d(d-1)]$ changes in mean
+by at least $|k-k'|/[4(d-1)]$. This one-port signal already exceeds the
+one-pair $O(|\phi_k-\phi_{k'}|/d)$ Haar bound.
+
+For a fractional shift, $p_L(B_s)=\sum_\ell |c_\ell(s)|^2 p_L(X^\ell)$,
+where $|c_\ell(s)|^2=\sin^2(\pi(s-\ell))/
+[d^2\sin^2(\pi(s-\ell)/d)]$ with continuous limits. The different cyclic
+shifts have disjoint spherical-tensor magnetic weights modulo $d$.
+For a known central carrier $k$, ranks $L<k$ never occur at $X^k$.
+At $s=k+\delta$ and $|\delta|\le1/4$, the $\ell=k-1$ term has weight
+$\Omega(\delta^2)$. Its projection onto $L=\ell$ contains $J_+^\ell$
+and has probability at least
+\[
+ \frac{(\sum_i w_i)^2}{d\sum_i w_i^2},\qquad
+ w_i^2=\frac{(i+\ell)!}{i!}\frac{(d-1-i)!}{(d-1-i-\ell)!}.
+\]
+For $\ell/d$ bounded away from zero and one, $w_i$ peaks at the center
+$(d-1-\ell)/2$; over a window of width $O(\sqrt d)$ its consecutive
+squared ratios differ from one by $O((1+|i-(d-1-\ell)/2|)/d)$.
+Summing their logarithms gives $\Theta(\sqrt d)$ entries within a
+constant factor of the maximum. The displayed probability is
+$\Omega(d^{-1/2})$. This ordinary test resolves a known sub-bin
+deformation in $O(\sqrt d/\delta^2)$ calls in odd as well as even dimensions.
+
+\paragraph{Spin rotations without an artificial clock.}
+For fundamental rotations about directors $\boldsymbol n,\boldsymbol m$
+by $a,b$, the mixed-target switch dark probability is
+$\sin^2(a/2)\sin^2(b/2)[1-(\boldsymbol n\cdot\boldsymbol m)^2]$.
+For spin $j$ the corresponding visibility is the normalized character
+$U_{2j}(1-2\sin^2(a/2)\sin^2(b/2)[1-(\boldsymbol n\cdot\boldsymbol m)^2])/d$,
+where $U_l$ is the Chebyshev polynomial of the second kind. If both
+contacts are half-turns, $T(B)=B^\dagger=(-1)^{2j}B$, so the
+forward-only spin experiment exactly reproduces the switch coherence
+after the known sign correction. Related covariant spin-rotation learning
+models are studied by
+\href{https://doi.org/10.1088/1367-2630/ab4d9a}{Mo and Chiribella}.
+
+\paragraph{A physically motivated unresolved spin analyzer.}
+Consider full dephasing in the eigenbasis of $J_{\boldsymbol n}$ and a
+second analyzer at angle $\theta$. The spin operator space splits into
+one copy of tensor rank $L=0,\ldots,d-1$. A dephaser projects each
+rank onto its axis-$\boldsymbol n$, order-zero component, so that
+\[
+ p_{\rm sw,-}=\frac12\left[1-\frac1d
+     \sum_{L=0}^{d-1}P_L(\cos\theta)^2\right].
+\]
+Here $P_L$ is a Legendre polynomial. Under the spin-singlet Choi
+identification the normalized Choi state of this dephaser is also
+$d^{-1}\sum_L |L,0;\boldsymbol n\rangle\langle L,0;\boldsymbol n|$:
+the Kraus projectors form an orthonormal basis of the diagonal operator
+space. Two ordinary parallel queries reveal independent uniform ranks $a,b$
+without disturbing the corresponding order-zero directional states.
+Measure the coupled total rank $K$ of these states. Declare misalignment if
+$a+b-K$ is odd.
+
+To compute the exact response, take $a\ge b$, rotate the smaller-rank
+director, and condition on its final magnetic number $r$ (different $r$
+have distinct total $z$ projection and do not interfere in the $K$
+measurement). The forbidden-parity probability is zero for $r=0$.
+For $r\ge1$, the Wigner product identity for diagonal matrix elements gives
+\[
+ P_a(x)P_{b-r}^{(0,2r)}(x)
+  =\sum_K|\langle a0,br|Kr\rangle|^2 P_{K-r}^{(0,2r)}(x).
+\]
+The superscript denotes a Jacobi polynomial. The normalized functional
+$f\mapsto r2^{-r}\int_{-1}^1(1+x)^{r-1}f(x)\,dx$ maps
+$P_n^{(0,2r)}$ to $(-1)^n$: put $t=(1-x)/2$, integrate its terminating
+hypergeometric series under the beta$(1,r)$ weight, and apply
+Chu--Vandermonde. On the left the extra polynomial multiplying $P_a$
+has degree $b-1<a$, so Legendre orthogonality makes the integral zero.
+The odd and even $K$ probabilities hence agree at $1/2$. Negative $r$
+gives the same probabilities by symmetry. The atom at $r=0$ therefore
+gives the entire parity imbalance. The conditional dark probability is
+$[1-P_{\min(a,b)}(\cos\theta)^2]/2$, and hence
+\[
+ p_{\rm ord,-}=\frac12\left[1-\frac1{d^2}
+ \sum_{L=0}^{d-1}\{2(d-L)-1\}P_L(\cos\theta)^2\right].
+\]
+For aligned axes both probabilities are zero. At small misalignment,
+$p_{\rm sw,-}=(d^2-1)\theta^2/12+O_d(\theta^4)$ and
+$p_{\rm ord,-}=(d^2-1)\theta^2/24+O_d(\theta^4)$. Thus this single
+explicit ordinary test achieves exactly half of the switch's local
+rare-click coefficient, independently of the spin size. The fully optimized
+adaptive ordinary value can be larger. A dimension-scaling advantage for
+this physical transducer does not follow from a Haar-basis lower bound.

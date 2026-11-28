@@ -1,0 +1,71 @@
+\section{A precession line hidden from the magnetic power spectrum}
+
+Consider sampled three-component fields \(B_k=s_kR_kn_k\).
+The polarities \(s_k=\pm1\) are independent fair signs, and the
+independent radii \(R_k\) have the Maxwell law with component scale
+\(\sigma\). An isotropic unit vector \(n_k\) precesses along a great
+circle at angular frequency \(\omega\). Poisson resets of rate \(r\)
+redraw its entire frame independently. Each \(B_k\) has the Gaussian
+law \(N(0,\sigma^2 I)\); distinct samples have zero vector covariance
+at every lag. Their sampled power spectrum is therefore identical to
+that of independent Gaussian vectors. Nevertheless the connected
+fourth-order contraction at lag \(L\) is
+\[
+ \frac{\mathbb E[(B_0\!\cdot B_L)^2]-3\sigma^4}{6\sigma^4}
+ =e^{-rL}\left[\tfrac14+\tfrac34\cos(2\omega L)\right].
+\]
+The oscillation and decay describe memory invisible to second-order
+spectroscopy. Higher-order fluctuations have distinguished kinetic
+models in \href{https://doi.org/10.1103/PhysRevB.44.12613}{CuMn
+spin-glass resistance measurements}. Ordinary controlled qubits have already measured
+\href{https://doi.org/10.1038/s41467-019-11699-4}{higher-order noise
+spectra}; the comparison here uses the exact ordered two-exposure
+benchmark.
+
+Expose the spin for time \(\tau\) to each held field, with Hamiltonian
+\(\gamma B\cdot\sigma_{\rm P}/2\), where \(\sigma_{\rm P}\) is the
+vector of Pauli matrices. At calibrated \(|\gamma|\tau\sigma=1\), the
+Maxwell cosine transform \((1-u^2)e^{-u^2/2}\) vanishes. Averaging
+the polarity and radius conditional on \(n\) thus gives exactly the
+unread dephaser \((\mathrm{id}+\mathrm{Ad}_{n\cdot\sigma_{\rm P}})/2\).
+The signs and radii are independent between exposures, while their
+directions remain correlated. Conditional averaging followed by the
+common-frame average yields the affine angular Choi family at
+\[
+ t(L)=e^{-rL}\sin^2(\omega L)+\tfrac23(1-e^{-rL}).
+\]
+The joint Bell/control readout therefore has
+\(F_t=1/[2t(2-t)]\). At \(t=1/4\) its information exceeds the
+certified ordered bound by at least a factor \(1.4817\). For
+equal-prior binary testing on one pair, a fixed-order Bell-return
+measurement already matches the switch's total variation
+\(|t_1-t_0|/4\).
+
+At matched lags \(L=\Delta,2\Delta\), write
+\(z=(\omega\Delta,r\Delta)\). At \(z=(\pi/24,0.1)\) the two
+values of \(t\) are \(0.07886,0.17569\), and the determinant of their
+Jacobian with respect to \(z\) is \(-0.25129\). Both parameters are
+locally identifiable. Equal allocation gives switched information
+matrix \(\left(\begin{smallmatrix}0.61335&0.85425\\0.85425&1.32227\end{smallmatrix}\right)\)
+per pair. Applying the finite-interval certificate to every
+directional derivative bounds the ordered matrix by the switched
+matrix divided by \(1.2965\). This covers a predetermined lag/order
+schedule, independent complete pairs, and quantum memory between
+pairs. Other lag designs and global frequency aliases require their
+own comparison.
+
+The hardware must expose the same two frozen field samples once in
+either order, with the same records available to both protocols.
+Spatial cells frozen during traversal give a spatial correlation
+length and wave number under the corresponding spatial model.
+For temporal spectroscopy one needs addressable held samples or
+specific routing of the physical interactions. Two visits to one freely
+evolving bath in chronological time alone implement a different
+experiment. A quantum bath additionally requires a model of its
+\href{https://doi.org/10.1103/PhysRevLett.120.040405}{multitime
+dynamics} in both branches. For example, two spin-identity devices
+acting as Pauli \(X,Z\) on one shared bath qubit give a certain
+minus-port outcome by anticommutation. Independent bath qubits give
+zero. Access to full classical field logs also permits direct
+estimation of the fourth moment. The estimates assume calibrated pulse
+area and equal charged exposures.

@@ -1,0 +1,111 @@
+\section{A spatial diffusion experiment}
+
+Consider two addressable regions of a disordered medium separated by a
+known distance $L$. At position $x$, a probe undergoes an unread
+measurement in the local modal basis $U(x)$, with probability $p$ per
+traversal. Its channel is $(1-p)\operatorname{id}+p\Delta_{U(x)}$.
+The parameter of interest is the distance $\ell$ over which these bases
+lose correlation. Random mode coupling and a correlation length for
+local principal modes occur in multimode optical fibers.
+Transmission-matrix measurements have also characterized disorder
+induced by fiber deformation.
+Those experiments motivate the parameter. The proposed measurement
+requires two locally addressable dephasing operations and coherent
+routing through them in either order.
+\href{https://arxiv.org/abs/1104.4527}{Ho and Kahn (2011)} and
+\href{https://doi.org/10.1103/PhysRevX.11.021060}{Matthès et al. (2021)}.
+
+\paragraph{A smooth field with an exact two-slot law.}
+Take the initial basis Haar distributed. Let it evolve along $x$ by
+isotropic unitary Brownian motion, with Hermitian increment $dH$ normalized
+by $\mathbb E[dH_{ab}dH_{cd}]=(\kappa/d)\delta_{ad}\delta_{bc}\,dx$.
+Each basis projector then obeys
+$dP=i[dH,P]+\kappa(I/d-P)dx$.
+Write $S(x)=\sum_j P_j(x)\otimes P_j(x)$ and let $F$ exchange its
+two factors. The quadratic variation term for a single projector is
+\[
+ \mathbb E[dP\otimes dP\mid P]=\frac{\kappa}{d}
+ \big[(P\otimes I+I\otimes P)F-2P\otimes P\big]dx .
+\]
+This follows from $\mathbb E[dH\otimes dH]=(\kappa/d)F\,dx$ and
+$P^2=P$. Adding the drift terms and summing the projectors gives
+\[
+ \partial_x\mathbb E S=\frac{2\kappa}{d}(I+F)
+                 -2\kappa(1+1/d)\mathbb E S .
+\]
+Set $\ell=[2\kappa(1+1/d)]^{-1}$ and $r=e^{-L/\ell}$.
+The unnormalized Choi operator of the pinching channel is
+$J_{\Delta_{U(x)}}=S(x)^{T_1}$ in input--output order. The conditional solution gives
+\[
+ \mathbb E[J_{\Delta_{U(x+L)}}\mid U(x)]
+     =r J_{\Delta_{U(x)}}+(1-r)J_{\Lambda},
+ \qquad J_{\Lambda}=\big[(I+F)/(d+1)\big]^{T_1}.
+\]
+Consequently every single-visit, two-slot experiment on this smooth field
+has the same averaged outcome law as the fresh-pair model with common
+basis probability $r$. This transfers its fixed-order bound to the
+diffusion model. The same data also arise if mode bases reset to
+independent Haar bases at Poisson-distributed boundaries of mean spacing
+$\ell$. Distinguishing these mechanisms requires additional observables.
+
+\paragraph{Readout and identifiability.}
+For $m$ visits at each site within its switch slot, with independent
+unread meters and a stable basis on every visit, put $p_m=1-(1-p)^m$.
+The mean probability of the minus control outcome is
+\[
+ q(L)=\frac{p_m^2}{2}\frac{d-1}{d+1}(1-e^{-L/\ell}).
+\]
+A calibrated gain and offset give $\ell$ from one spacing, with practical
+sensitivity concentrated around $L$ of order $\ell$. Alternatively,
+write $q_{\mathrm{obs}}(L)=q_0+A(1-e^{-L/\ell})$. A zero-spacing
+calibration and measurements at $L,2L$ give
+$e^{-L/\ell}=[q_{\mathrm{obs}}(2L)-q_0]/[q_{\mathrm{obs}}(L)-q_0]-1$
+when the gain $A$ is common and nonzero. Each independent draw of a
+pair provides a sample of the disorder. Repeated shots on one stationary
+pair estimate that pair's overlap. Measuring a macroscopic correlation
+length requires independent specimens or a justified spatial sampling
+model, with sampled locations and traversals counted. In an optical
+implementation, coherent transfer matrices, loss, bright multi-photon
+probes, and access to the meter each change which conventional experiment
+is a fair physical comparison.
+
+\paragraph{A four-mode precision benchmark.}
+At $d=4$, $p=1$ and $r=3/4$, the switch sees a dark outcome with
+probability $3/40$. Its Fisher information about $r$ is $48/37$ per
+fresh pair. The project's
+\href{https://github.com/dtlics/Indefinite-Causal-Order/blob/358bc83a999e6f9e406d2716cae73f935017d8ed/research/topics/nr-noisy-recovery/application-search/finite-query.md#nr-r24}{NR-R24
+certificate} bounds the endpoint total variation of every ordinary
+two-call tester by $2(29/50)-1=4/25$. For such a tester, write $P,Q$
+for the two endpoint outcome distributions. The Fisher information of
+$rP+(1-r)Q$ is at most
+$\mathrm{TV}(P,Q)/[r(1-r)]$, since the denominator is at least
+$r(P-Q)$ on $P>Q$ and at least $(1-r)(Q-P)$ on $P<Q$. This gives a one-pair
+ordinary ceiling of $64/75$, hence a Fisher-information ratio of at
+least $225/148\simeq1.52$, also for $\ell$ by the chain rule.
+At any fixed $0<r<1$, inserting $\beta_d$ from the preceding section
+gives an $O(1/d)$ ordinary one-pair information bound. The serial Bell
+measurement attains $\Theta(1/d)$, while the switch gives $\Theta(1)$.
+For control visibility $V$ the observed probability becomes
+$(1-V)/2+Vq$. Against the lossless ordinary ceiling, the Fisher-information
+advantage at this setting survives for $V>0.9348$ at unit detection
+efficiency, or for efficiency above $148/225$ at $V=1$ with
+parameter-independent erasures.
+
+\paragraph{An ordinary learner may revisit a site.}
+There is a weaker dimension-dependent bound that permits arbitrary
+classically chosen locations, repeated visits, quantum memory and a
+collective measurement. Given Li's unknown channel with dephasing strength
+$p$, generate a Brownian path $W_{\kappa}(x)$ and an independent Haar
+rotation $R$ for each specimen. Simulate each requested local channel by
+conjugating the supplied box by $W_{\kappa}(x)R$, with one call. If the
+supplied box dephases in a fixed basis $U$, then $RU$ is Haar for every
+$U$ and the construction produces the required field. If the box is the
+matched depolarizing channel, conjugation leaves every site identical
+for all $\kappa$. A learner distinguishing two fixed rates with error at
+most $1/3$ has acceptance probabilities separated by at least $1/3$.
+For at least one simulated rate its acceptance probability therefore
+differs by at least $1/6$ from that for the matched channel. Independent
+simulations amplify this gap at constant cost for every input basis.
+Theorem~3 of \href{https://arxiv.org/abs/2611.16229}{Li (2026)} thus
+implies $\Omega(d^{1/16}/p)$ calls for $d=2^n$, even with these revisits.
+The simulator keeps the generated path and rotations hidden from the learner.

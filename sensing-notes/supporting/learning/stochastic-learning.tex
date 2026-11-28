@@ -1,0 +1,48 @@
+\section{Learning a noisy multi-component waveform}
+
+Let \(M=2^m\) clock bins repeat in natural binary order. A fresh, hidden-frame Weyl pair has commutation phase \(+i\) or \(-i\). Its kick sign is independent between packets with mean
+\[
+      \mu_t=\sum_{j=1}^{K}\theta_j\psi_j(t),\qquad |\mu_t|\le r<1 .
+\]
+The field enters through the probability \((1+\mu_t)/2\). One realization prepares a private spin along \(+x\), rotates it around \(-y\) by the angle \(\gamma \tau B_t\), measures its \(Z\) component internally, and uses that outcome to select the kick. This gives \(\mu_t=\sin(\gamma\tau B_t)\). Both routes through each packet must see the same selection. On a calibrated interval \(|\gamma\tau B_t|\le\alpha<\pi/2\), the pointwise inverse gives field RMS error at most the response RMS error divided by \(|\gamma|\tau\cos\alpha\), after clipping to the interval. Sparsity assumptions below concern the response \(\mu\). External access to either the spin flag or the driving field supplies a different measurement interface.
+
+The raw gates share their private Haar frame within one pair. Subsequent pairs have independent frames. A standard switch with independent order dephasing of known contrast \(0<v\le 1\) outputs a bit \(Y_t\) with mean \(v\mu_t\). This bit supplies the entire standard-switched channel: sample \(Y_t\) and apply its corresponding \(+i\) or \(-i\) gate on the order qubit. The Haar-averaged target action is common. Conversely a \(Y\)-basis measurement recovers that bit. Therefore coherent processing across stochastic packets cannot improve on the classical experiment of observing the entire bit record. A conventional two-register route produces independent bits of mean \(\mu_t/d\). At \(v=1/d\) this simple route and the measured switched signs have identical statistics. The dimension advantage below concerns fixed positive contrast as \(d\) grows. The standard-switch characterization presupposes physical dephasing of the specified form.
+
+\paragraph{Full waveform risk on a given subspace.}
+Assume \(N\) is a multiple of \(M\) and write \(\Psi_{tj}=\psi_j(t)\), with \(M^{-1}\Psi^{\mathsf T}\Psi=I\). The loss is the mean squared error across all bins, equivalently \(\|\widehat\theta-\theta\|_2^2\). For Walsh functions \(\psi_j(t)=(-1)^{j\cdot t}\) on a known set of \(K\) modes, restrict to \(|\theta_j|\le a_0\), \(K a_0\le r\). In this cube the minimax risks, allowing arbitrary coherent memory in the ordinary experiment, obey
+\[
+ R_{\rm sw}\asymp K\min\{a_0^2,1/(Nv^2)\},\qquad
+ R_{\rm ord}\asymp K\min\{a_0^2,d^2/N\}.
+\]
+The constants can depend on \(r\). Upper bounds follow by using the zero estimate or demodulating the entire bit record as \(\widehat\theta_j=\sum_tY_t\psi_j(t)/(N b)\), where \(b=v\) or \(b=1/d\). Each variance is at most \(1/(Nb^2)\).
+
+For the lower bound, the accompanying all-memory Weyl-packet converse gives along a scalar path
+\[
+ F_{\rm ord}\le 4\Gamma_d\sum_t\frac{(\partial\mu_t)^2}{1-\mu_t^2},
+ \qquad\Gamma_d=O(d^{-2}).
+\]
+This is obtained by replacing the scalar mixing derivative in each packet by \(\partial\mu_t/2\) in its Kraus purification. Cross-packet terms still vanish for an ordinary causal tester. It applies with classical adaptive scheduling, interleaved contacts and arbitrary retained quantum memory. Feed-forward cannot grant random access to future clock bins. The exact switched binary-record information is \(\sum_t v^2(\partial\mu_t)^2/(1-v^2\mu_t^2)\).
+
+Consider the \(2^K\) profiles with \(\theta_j=\pm a\). Neighbors differing in one sign are joined by varying that coefficient from \(-a\) to \(a\). The ordinary Bures angle between their outputs is at most \(2a\sqrt{N\Gamma_d/(1-r^2)}\). If their trace distance is at most \(D<1\), averaging the binary sign tests gives squared risk at least \(Ka^2(1-D)/2\). This follows directly because a wrong estimated sign incurs squared error at least \(a^2\). Choosing \(a\) to be the smaller of \(a_0\) and a sufficiently small multiple of \(d/\sqrt N\) gives the lower rate. The same argument with the binary-record information gives the switch lower rate. Thus the separation holds for simultaneous estimation in a parameter cube, without an unbiased-estimator assumption.
+
+For a finite example take \(M=256\), \(K=4\), \(d=64\), \(a_0=1/8\), and \(r=1/2\). To attain uniform mean summed squared error at most \(4(0.04)^2\), the sign cube at \(a=a_0\) requires some neighboring-pair distance at least \(1-2(0.04/a_0)^2\). Using \(\Gamma_{64}=0.000252209\) gives an ordinary requirement of at least 40,214 packets. Independent switched signs at \(v=0.8\) give RMS error per coefficient at most \(0.0390625\) in 1,024 packets. These are finite upper and lower bounds under the specified interface.
+
+\paragraph{Unknown support, actual samples and elapsed time.}
+Allow arbitrary sets of at most \(k\) nonzero Walsh coefficients with \(|\theta_j|\le a_0\) and \(k a_0\le r\). Demodulate all \(M\) bins and keep the \(k\) largest magnitudes. The sum of the largest \(2k\) squared coefficient-noise terms has expectation \(O(k\log(eM/k)/(Nb^2))\) by integration of their sub-Gaussian marginal tails. The top-\(k\) fit is a best \(k\)-term approximation, so its risk is at most a constant times that noise sum. The complete switched experiment has minimax risk
+\[
+ R_{\rm sw}\asymp k\min\!\left\{a_0^2,\frac{\log(eM/k)}{Nv^2}\right\}.
+\]
+To see the location penalty for \(k\ll M\), choose a constant-weight support packing of size \(\exp(c k\log(M/k))\), pairwise differing on \(\Omega(k)\) coordinates. Give each active coefficient amplitude \(a\). The bit-record relative entropy to the zero profile is at most \(\sum_t v^2\mu_t^2=Nv^2ka^2\), using the Bernoulli chi-square bound and Parseval. Fano's inequality with \(a=\min\{a_0,c'\sqrt{\log(M/k)/(Nv^2)}\}\) gives the lower rate. For \(k\) comparable to \(M\), the sign-cube bound supplies it. The ordinary subspace lower bound still applies. A factor of \(\log(M/k)\) \emph{cannot} simply be multiplied into the ordinary converse: coherent fixed-order receivers can collect frequency amplitudes across many packets.
+
+If each active coefficient has magnitude at least \(a_{\min}\), it suffices to measure \(O(\log(M/\zeta)/(v^2 a_{\min}^2))\) randomly selected distinct bins to learn support and signs with error probability \(\zeta\), whenever this number fits in one period. For each demodulated coordinate, condition on the selected rows to bound the outcome noise by Hoeffding. The average conditional mean over sampled rows differs from its full-period value by a bounded finite-population sampling error. Uniform random selection without replacement gives the same sub-Gaussian order. Apply both bounds and a union bound over coordinates. No restricted-isometry assumption or coherent clock-address query is being used.
+
+This sample saving need not shorten the sensing window. Suppose \(2k=2^s\le M\). Form two \(k\)-sparse signals by summing the even and odd products of the \(s\) most significant clock-bit characters, respectively, with coefficient \(a>0\). Both obey the same amplitude bound. Their difference is \(a\prod_{i=1}^s(1-\chi_i(t))\), supported entirely on the final \(M/(2k)\) clock slots. No instrument can identify these alternatives from the first \(M-M/(2k)\) slots. A common Walsh modulation shifts both supports away from the constant coefficient when a spare bit is available. This gives a chronological limit independently of the statistical comparison.
+
+\paragraph{Entire smooth pulse envelopes.}
+The same reasoning applies to a bounded, orthonormal real Fourier basis on the cycle, indexed by increasing frequency, with \(\sup_j\|\psi_j\|_\infty\le\sqrt2\). This permits a shape with many nonzero modes. On the finite-grid Sobolev ellipsoid \(\sum_{j=1}^M j^{2s}\theta_j^2\le L^2\), \(s>1/2\), choose \(L\) small enough to ensure \(|\mu_t|\le r\) throughout. Write \(h=1/v^2\) for switched access and \(h=d^2\) for ordinary access. In the resolved regime \(1\lesssim (NL^2/h)^{1/(2s+1)}\lesssim M\),
+\[
+     R\asymp L^{2/(2s+1)}(h/N)^{2s/(2s+1)} .
+\]
+Indeed, fitting \(K\) coefficients gives variance at most \(Kh/N\) and omitted squared energy at most \(L^2(K+1)^{-2s}\). For a matching lower bound place a sign cube of side amplitude proportional to \(L/K^{s+1/2}\) on the first \(K\) coordinates. It lies in the ellipsoid. Orthogonality controls each coordinate's total derivative cost. Choose \(K\) of order \((NL^2/h)^{1/(2s+1)}\) and apply the neighboring-sign tests above. At fixed target RMS error \(\epsilon\) the resulting sample budget is of order \(h L^{1/s}\epsilon^{-(2+1/s)}\) within this regime. This compares reconstruction of whole profiles through the same two devices. Frequencies outside the sampled band can alias, and the inequalities concern the grid waveform.
+
+Walsh waveform reconstruction already has \href{https://doi.org/10.1038/ncomms4141}{experimental demonstrations with a diamond spin}. \href{https://doi.org/10.1103/PhysRevA.111.022625}{Compressive waveform measurements} can exploit sparsity with ordinary controlled sensors. The new ingredient in these risk comparisons is the restricted pair of hidden gates and its all-memory ordinary information bound. The stochastic model also differs from \href{https://arxiv.org/abs/2611.21560}{Liu, Allen, Shen et al.'s full signal learning}, which uses coherent coupling to a deterministic time-varying Hamiltonian and counts physical sensing time.

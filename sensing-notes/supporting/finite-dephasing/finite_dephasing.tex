@@ -1,0 +1,82 @@
+\section{Finite Gaussian magnetic contacts}
+Use the tester normalization and recoupling maps $V_K$ of the accompanying
+spin-axis certificate. The two directed spin-one contacts have independent
+centered Gaussian pulse areas. A contact with $r=\exp(-\sigma^2/2)$
+multiplies $|m\rangle\langle m'|$ by $r^{(m-m')^2}$.
+In the local spin ranks $a=0,1,2$ the Choi operator is
+$\sum_{aa'}M_{aa'}|a0;\boldsymbol n\rangle
+\langle a'0;\boldsymbol n|$.
+To construct $M$, conjugate the $3$ by $3$ matrix
+$(r^{(m-m')^2})_{mm'}$ by the orthogonal row vectors
+$(1,1,1)/\sqrt3$, $(-1,0,1)/\sqrt2$, $(1,-2,1)/\sqrt6$.
+This gives
+\[
+M_{00}=1+(4r+2r^4)/3,\quad M_{11}=1-r^4,\quad
+M_{22}=1-4r/3+r^4/3,\quad M_{02}=M_{20}=\sqrt2(r^4-r)/3
+\]
+with all other entries zero.
+
+\paragraph{Two-contact twirl.}
+Choose $\boldsymbol n$ along $z$ and rotate $\boldsymbol m$ about
+$y$ through $\theta$. Write $C_{a0,bq}^{Kq}$ for the real
+Condon--Shortley Clebsch--Gordan coefficient. The common-orientation
+twirl leaves $I_K/(2K+1)$ on the magnetic index. Its path matrix is
+\[
+ (W_K)_{ab,a'b'} =
+ M^A_{aa'}M^B_{bb'}\sum_{q=-\min(b,b',K)}^{\min(b,b',K)}
+ d^b_{q0}(\theta)d^{b'}_{q0}(\theta)
+ C_{a0,bq}^{Kq} C_{a'0,b'q}^{Kq}.
+\]
+In particular $W_{0,K}$ uses $\theta=0$, and $W_{1,K}$ uses the
+alternative angle. For $r<1$ the Schur matrix has full rank because it
+is a Gram matrix for the three independent Fourier modes under a Gaussian
+phase density, with the uniform phase limit at $r=0$. In the aligned
+case all pairwise rank paths have full rank before projection onto $K$.
+Thus the support after twirling is precisely the even $a+b-K$ paths.
+For strictly zero false alarms the alarm effect has support in the
+odd paths. At positive false-alarm allowance $\alpha$, keep all paths.
+
+\paragraph{Ordinary bound.}
+For nonnegative $\lambda$, any positive $Y_K$ and scalars $y_a$
+satisfying
+\[
+ V_K^T Y_K V_K\succeq W_{1,K}-\lambda W_{0,K},\qquad
+ \operatorname{diag}_a\!\left((2c+1)y_a/(2a+1)\right)
+ \succeq\sum_{K:\,c\sim K}(Y_K)_{cc}
+\]
+prove $P_1-\lambda P_0\le\sum_a y_a/3$ for every ordinary adaptive
+one-pair tester of the chosen temporal order. For zero false alarms
+take $\lambda=0$ after restricting the tester to odd paths.
+For unequal contacts the reversed order exchanges $r_A,r_B$ in the
+forward problem. The certificates span the symmetric square and use the
+same $\lambda$ for all its coefficient problems. Both orders therefore
+obey $P_1\le P_{\rm sw}/c+\lambda(P_0-\alpha)$ for the same ratio $c$,
+and the inequality survives randomized order selection. For equal
+strengths, exchanging the slot labels gives an equivalent problem.
+Twirling the tester preserves its isotropic performance, and randomizing
+the common orientation of any fixed tester is an allowed ordinary
+control. The same value describes a worst-case orientation under a
+uniform per-orientation false-alarm cap.
+
+\paragraph{Whole intervals.}
+The entries in each channel matrix are polynomials of degree four in
+$r_i$. The Wigner products in the twirl are also polynomials of degree
+at most $b+b'\le4$ in $x=\cos\theta$. For $q\ge0$ they are proportional
+to $(1-x^2)^q P_b^{(q)}(x)P_{b'}^{(q)}(x)$.
+At fixed tilt the matrix is degree at most $(4,4)$ in $(r_A,r_B)$.
+The switch signal has the same maximal degrees. In either family,
+transform evaluations at equally spaced nodes exactly into Bernstein
+coefficients on the requested domain. Bernstein weights are positive
+in the interior and sum to one everywhere. For each coefficient $h$,
+the stored dual bounds the corresponding ordinary support objective
+by $u_h-\lambda\alpha$ and the switch coefficient is $s_h$.
+The same multiplier $\lambda$ is used for all $h$.
+If $s_h\ge c u_h$ for every $h$, recombination proves
+$P_{\rm sw}\ge cP_1$ for any tester satisfying $P_0\le\alpha$.
+This proof permits a receiver optimized separately for every parameter
+point. The coefficient matrices themselves need not represent channels.
+The signed radicals entering $W,V$ are regenerated with a deterministic
+$2^{-78}$ absolute enclosure. A row-sum correction accounts for every
+radical uncertainty before positive definiteness is tested by exact
+rational elimination. The separate Cartesian check computes the switched
+joint rotation signal directly.

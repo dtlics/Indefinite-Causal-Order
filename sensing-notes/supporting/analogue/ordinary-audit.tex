@@ -1,0 +1,23 @@
+\subsection{A two-point bound under endpoint energy constraints}
+
+The lower bound also follows directly for finite hypothesis gaps, including the endpoints \(\theta=\pm1\). On the first visit to a fresh specimen, give the ordinary experimenter \(j\) and the other port's sign \(y\) just after its input enters. The remaining visit can now be simulated from known settings. Put \(C_j=\cos(\delta n_{a,j})\) and \(S_j=\sin(\delta n_{a,j})\). Before applying the common squeeze, one Kraus representation of the first phase conditioned on \(j,y\) is
+\[
+ K_0=C_j+i y\theta S_j,\qquad K_1=i\sqrt{1-\theta^2}\,S_j.
+\]
+Let \(V_h\) retain the Kraus index in a purifying environment and record the independent uniform flags \(j,y\), at hypothesis \(h=0,1\). The shared squeeze cancels in the overlap, and the terms odd in \(y\) vanish. Thus
+\[
+ V_0^\dagger V_1=I-kR,\qquad R=\frac{1}{d}\sum_j S_j^2,\qquad
+ k=1-\theta_0\theta_1-\sqrt{(1-\theta_0^2)(1-\theta_1^2)} .
+\]
+At each first visit the change in the two global purifications' overlap is \(-k\langle\psi_0|R|\psi_1\rangle\). Parameter-independent controls between first visits preserve the overlap when purified. Let \(E_h\) be the sum of expected \emph{first-visit} signal photons at hypothesis \(h\). The number-basis inequality \(S_j^2\leq\kappa n_{a,j}\), with \(\kappa=\sup_{m\geq1}\sin^2(\delta m)/m\leq\min(1,|\delta|)\), and Cauchy--Schwarz over the visits give
+\[
+ \big|\langle\Psi_0|\Psi_1\rangle\big|\ \geq\
+ f:=\max\{0,1-k\kappa\sqrt{E_0E_1}/d\},
+ \qquad {\tfrac12}\|\rho_0-\rho_1\|_1\leq\sqrt{1-f^2}.
+\]
+This uses the energy promises at the two tested hypotheses alone. It includes unrestricted interleaving of fresh specimens, a choice of which port to use first, quantum memory and access to both output modes. Each first visit consumes a fresh independent pair of flags. Keeping a specimen's bin fixed over extra queries changes that property. For \(N\) specimens and summed mean incident dose \(ND\) under each hypothesis, any fixed discrimination bias requires \(N=\Omega(d/D)\) at fixed \(k,\delta\).
+
+\paragraph{An ordinary measurement attains the dimension scaling.}
+Choose one trial bin and illuminate its signal with \((|0\rangle+|1\rangle)/\sqrt2\) and its idler with vacuum. At \(\sinh^2r=1,\ \delta=\pi/2\), detecting one first-output idler photon certifies a hit and has probability \(1/(4d)\). A \(Y\)-quadrature measurement between signal number states \(|1\rangle,|2\rangle\) then reads the first sign perfectly. On a hit, send a fresh identical probe through the second port. Its zero-idler event has probability \(3/8\), and the corresponding signal \(Y\) readout between \(|0\rangle,|1\rangle\) has contrast \(2\sqrt2/3\). The coincidence frequency and the sign-bit product therefore give \(F_\theta=1/(12d)\) at \(\theta=0\) per attempted specimen. The incident dose is \(1/2+1/(8d)\). These contrasts follow from the squeeze amplitude
+\(\binom{t+\ell}{\ell}^{1/2}\tanh^\ell(r)/\cosh^{t+1}(r)\)
+for \(|t,0\rangle\) to reach \(|t+\ell,\ell\rangle\). For a fixed idler count \(\ell\), its pump phase is common to both signal components.

@@ -1,0 +1,193 @@
+\section{Distinguishing fluctuations with identical power spectra}
+
+Suppose two addressable cells hold snapshots of a stationary, unobserved
+rank-one dephasing basis taken at times $s,t$. Every call to a frozen cell
+uses a fresh private meter. Consider smooth isotropic unitary Brownian
+motion and abrupt Poisson resets to an independent Haar basis. Set the
+reset rate to $\lambda=2\kappa(1+1/d)$, where $\kappa$ is the Brownian
+increment normalization in the spatial model. The two processes have
+identical second moments at \emph{every} lag: for each process
+\[
+ \mathbb E[J_t-J_\Lambda\mid U_s]=
+      r(J_s-J_\Lambda),\qquad r=e^{-\lambda(t-s)},\quad t\ge s .
+\]
+Consequently any two linear observables of the centered channel have
+the same cross-covariance and power spectrum under both hypotheses.
+The third moments and hence the bispectra agree as well. Write
+$X_i=J_i-J_\Lambda$ for the centered channel at $t_i$. For
+$t_1\leq t_2\leq t_3$, conditioning on the middle frame, using
+reversibility and Markov independence, gives
+$\mathbb E[X_1\otimes X_2\otimes X_3]=r_{12}r_{23}
+\mathbb E[X_2^{\otimes3}]$, with $r_{ij}=e^{-\lambda(t_j-t_i)}$.
+The stationary one-frame law is Haar under both hypotheses. Thus every
+multilinear tester on up to three contacts has identical outcome laws,
+including repeated times. For classical adaptive time selection each
+outcome branch fixes its sampled times, so the same statement holds.
+A field that can be visited only in chronological order supplies a different
+resource. The switch requires addressable snapshots that it can traverse in
+either order. Four different snapshots suffice for the experiment below.
+
+\paragraph{A fourth-order statistic from four contacts.}
+Let $p_{ij}=|\langle u_i(s)|u_j(t)\rangle|^2$ and
+$Y=d^{-1}\sum_{ij}p_{ij}^2$. One switch gives a minus outcome with
+conditional probability $(1-Y)/2$. Run two independent switches on the
+\emph{same} frozen pair and record whether both controls are minus.
+Writing $\mu=2/(d+1)$ and $c=1-\mu$, its mean is
+\[
+ P_{--}=\tfrac14\big[(1-\mu-cr)^2+\operatorname{Var}(Y)\big].
+\]
+The two models differ in the variance. A reset occurs with probability
+$1-r$, so the law of total variance gives
+$\operatorname{Var}_{\rm reset}(Y)\ge r(1-r)c^2$. To bound the smooth
+case, put $f_j=\sum_i p_{ij}^2$. The conditional Brownian covariance of
+column intensities is
+$d\langle p_{ij},p_{kj}\rangle=(2\kappa/d)(\delta_{ik}p_{ij}-p_{ij}p_{kj})dt$.
+The martingale contribution to $f_j$ therefore has quadratic-variation rate
+\[
+ \frac{8\kappa}{d}
+ \left[\sum_i p_{ij}^3-\left(\sum_i p_{ij}^2\right)^2\right]
+ \le \frac{2\kappa}{d}.
+\]
+The bracket is the variance of the numbers $p_{ij}\in[0,1]$ drawn with
+probabilities $p_{ij}$. Cauchy--Schwarz gives the same upper bound for
+the martingale rate of the column average $Y$. Its drift is
+$-\lambda(Y-\mu)$ and its initial value is one. Integration gives
+$\operatorname{Var}_{\rm smooth}(Y)\le(1-r^2)/[2(d+1)]$. In particular,
+at $\lambda(t-s)=\log 2$ the difference in coincidence probabilities is
+bounded below by
+\[
+ \frac14\left[\frac{c^2}{4}-\frac{3}{8(d+1)}\right].
+\]
+This bound is positive from $d=4$ onward and tends to $1/16$. Repeating
+the experiment on independent pairs distinguishes the models with
+dimension-independent contact cost at fixed error. Since $Y$ is bilinear
+in the two channel Choi matrices, the two-control readout measures a
+particular contraction of a fourth-order correlation function. Equal means
+and covariances make its difference a fourth-cumulant difference as well.
+Conventional qubit spectroscopy also accesses higher spectra when the
+device supplies a Hamiltonian coupling and pulse control.
+\href{https://doi.org/10.1103/PhysRevLett.116.150503}{Norris et al. (2016)}
+and \href{https://doi.org/10.1038/s41467-019-11699-4}{Sung et al. (2019)}.
+
+\paragraph{One visit to each of four distinct snapshots.}
+Take any $t_1<t_2<t_3<t_4$, switch $(1,3)$ on one target and $(2,4)$ on
+a second, and record the two minus outcomes jointly. Write $Y_{ij}$ for
+the overlap at $(t_i,t_j)$ and $r_{ij}=\exp[-\lambda(t_j-t_i)]$.
+Both stationary processes are reversible. Given the middle two frames,
+the past and future are conditionally independent, and conditional
+expectation of the earlier channel given the later one obeys the same
+decay as the forward conditional expectation. Bilinearity of $Y$ gives
+\[
+ \mathbb E[Y_{13}\mid U_2,U_3]=\mu+r_{12}(Y_{23}-\mu),
+ \qquad \mathbb E[Y_{24}\mid U_2,U_3]=\mu+r_{34}(Y_{23}-\mu).
+\]
+It follows that $\operatorname{Cov}(Y_{13},Y_{24})=
+r_{12}r_{34}\operatorname{Var}(Y_{23})$ for both hypotheses. The
+coincidence difference is exactly the point-pair coincidence difference
+at the middle lag, multiplied by $r_{12}r_{34}$. For successive gaps
+$0.1,\log 2,0.3$ in units of $1/\lambda$, its lower bound tends to
+$e^{-0.4}/16\simeq0.04190$. The four-time measurement accesses one
+contraction of the channel trispectrum. Each snapshot is used once, and
+the two targets and their control measurements can be independent.
+
+At $d=4$ and middle survival $r=1/2$, an exact finite heat-generator
+calculation gives point-pair coincidence probabilities $0.0455357$
+(resets) and $0.0245297$ (diffusion). With the above irregular spacings,
+the four-distinct-cell gap is $0.0140807$. To reproduce the calculation,
+put $Q=(\sum_j |jj\rangle\langle jj|)^{\otimes2}$. Then
+$\mathbb E Y^2=d^{-2}\operatorname{Tr}[Q\,\mathbb E(U^{\otimes4}
+Q U^{\dagger\otimes4})]$ for a Brownian increment $U$. In units of
+$\kappa/d$, the eight-leg generator is $-4dI$, minus each same-side
+transposition, plus each ket--bra unnormalized Bell contraction. Diagonal
+phase symmetry requires each index label to occur equally often on both
+sides, and relabeling modes leaves every coefficient invariant. For $d=4$
+this leaves 131 equality patterns. The supplied script verifies the exact
+integer generator's spectral projections on the vector for $Q$ before
+evaluating the exponential.
+
+\paragraph{Measuring a continuous jump fraction.}
+Let Poisson resets contribute rate $\zeta\lambda$ to the decay and let
+Brownian diffusion contribute $(1-\zeta)\lambda$, with $0\leq\zeta\leq1$.
+All mixtures have the same stationary means, spectra and bispectra.
+Write $H_2=\mathbb E_{\rm Haar}Y^2$ and $F_B(r)=\mathbb E_{\rm smooth}Y^2$.
+Conditioning on whether at least one reset occurred gives exactly
+\[
+ \mathbb E_\zeta Y^2
+   =H_2+r^\zeta\big[F_B(r^{1-\zeta})-H_2\big]
+   =r^{2-\zeta}+O(1/d).
+\]
+The error is uniform in $\zeta$ at fixed $0<r<1$, by the Brownian mean
+and variance bounds above and $H_2\leq\mathbb E_{\rm Haar}Y=2/(d+1)$.
+Since $\partial_\zeta r^{2-\zeta}\geq|\log r|r^2$, the switches estimate
+the jump fraction to any fixed resolution with a dimension-independent
+number of independent specimens for sufficiently large $d$. The first
+control mean identifies the overall decay rate. The joint outcome then
+separates the two contributions to that rate. For four modes the exact
+finite-generator computation gives positive weights in $F_B(r)=
+H_2+\sum_a w_a r^a$, for $a=1,1.6,1.8,2,2.2,2.8$ and $w_a>0$.
+Consequently the four-mode response is also strictly increasing in
+$\zeta$ at every interior lag. The ordinary lower bound below applies
+to any two distinct fixed jump fractions via the same simulation.
+
+\paragraph{Ordinary probes on the same snapshots.}
+Conjugating a raw channel by a simulated trajectory and an independent
+Haar initial frame produces either stipulated field if the raw channel
+is hidden-basis dephasing. The matched depolarizing channel is unchanged
+under all conjugations. A strategy distinguishing the two fields at
+constant advantage therefore distinguishes at least one from the common
+matched model. Repetition and the single-box lower bound give
+$\Omega(d^{1/16}/p)$ ordinary calls for $d=2^n$, allowing revisits,
+quantum memory, collective measurements and adaptively chosen classical
+snapshot times. Here $p$ is the probability of an unread measurement per
+contact. For point snapshots, grouping $m=\lceil1/p\rceil$ consecutive
+calls into each slot replaces $p$ by $p_m=1-(1-p)^m$ and multiplies the
+coincidence gap by $p_m^4$. The switch therefore uses $O(1/p)$ calls
+at fixed error. This lower bound is inherited from
+\href{https://arxiv.org/abs/2611.16229}{Li (2026), Theorem 3}.
+An elementary ordinary readout at $p=1$ sends one half of a Bell state
+through both cells in sequence and tests Bell return. The conditional
+return probability is $Y/d$. Two independent returns therefore have a
+coincidence gap equal to the variance difference divided by $d^2$,
+and a total coincidence probability at most $1/d^2$. The empirical
+coincidence rate gives an $O(d^2)$-pair ordinary upper bound at fixed error.
+The optimal ordinary exponent for this four-contact statistic remains open.
+For independent quadruples with a maximum of four contacts per realization
+and $p=1$, the fixed-budget trace-distance estimate in the proof of
+Li's Theorem~3 gives $O(d^{-1/8})$ for either four-call wrapper against
+the matched channel. A replacement hybrid over independent quadruples
+then gives the stronger lower bound $\Omega(d^{1/8})$ quadruples in this
+restricted sampling model, including interleaved ordinary visits. For
+the four distinct cells the ordinary Bell-return coincidence is
+$\mathbb E[Y_{13}Y_{24}]/d^2$ and gives the same $O(d^2)$ upper bound.
+
+\paragraph{Finite exposure.}
+A stored exposure with kernel $g_a\ge0$, $\int g_a=1$, supplies the
+conditional channel $\int g_a(s)\Delta_{U(s)}ds$. This models an
+unheralded random capture time per contact in a reproducible trajectory
+window. For two such cells let $\bar Y=\int g_a(s)g_b(t)Y(s,t)\,ds\,dt$
+and write $\overline{r^k}$ for the same average of
+$e^{-k\lambda|t-s|}$. The mean remains matched for arbitrary kernels.
+Cauchy--Schwarz gives $\operatorname{Var}_{\rm smooth}(\bar Y)
+\le(1-\overline{r^2})/[2(d+1)]$. If both windows fit in a time span
+$T$, the probability of no reset anywhere in that span is $h=e^{-\lambda
+T}$ and then $\bar Y=1$. Hence
+$\operatorname{Var}_{\rm reset}(\bar Y)\ge c^2h(1-\bar r)^2/(1-h)$.
+For equal rectangular windows of width $w$ separated center-to-center
+by $L\ge w$,
+\[
+ \overline{r^k}
+ =e^{-k\lambda L}
+   \left[\frac{\sinh(k\lambda w/2)}{k\lambda w/2}\right]^2 .
+\]
+At $\lambda L=\log 2$, $\lambda w=0.2$ and $d=8$, the probability gap
+exceeds $0.0156$ even at finite exposure. A normalized kernel with at
+most tail mass $\eta$ outside each window changes a single model's
+coincidence probability by at most $[1-(1-\eta)^2]/2$ compared with its
+normalized truncation. This extends strict gaps to sufficiently narrow
+band-limited nonnegative kernels, for example scaled squared sinc kernels.
+The aperture result assumes full-strength conditional channels. Repeating
+a window-averaged channel with fresh sample times is a different operation
+from repeatedly probing one instantaneous basis.
+For four distinct, time-ordered exposures, the exact four-time
+coincidence difference is simply integrated over the four kernels.
+This follows from separate linearity because each cell is visited once.

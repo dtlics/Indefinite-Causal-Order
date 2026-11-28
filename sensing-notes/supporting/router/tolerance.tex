@@ -1,0 +1,40 @@
+\subsection{Tolerance to phase imprinted after transfer}
+
+Let a fresh uniform hidden side rail \(j\) be shared by the two visits. Let \(P_j(z)=e^{iz|j\rangle\langle j|}\), use
+\(T_x=P_j(f\delta x)S_jP_j((1-f)\delta x)\), and draw fair signs with \(\Pr(x,y)=(1+\theta xy)/4\). Here \(0\leq f\leq1\) is the fraction of phase applied after transfer. Assume at most one photon at either visit, noiseless reference memory, and a promised inert rail \(r\). The ordinary lower bounds below apply to arbitrary interleaving of independently refreshed specimens. They even allow knowledge of \(j\) and the other sign immediately after the first input enters.
+
+For a full swap define
+\[
+ M=\max\left\{\sin^2(f\delta),\,\frac{\sin^2((1-f)\delta)}{d}\right\},
+ \qquad H=\sin^2((1-2f)\delta).
+\]
+The ordinary optimum and the switch obey, per independent pair at an interior \(\theta\),
+\[
+ \frac{M}{(1-\theta)[4-(1-\theta)M]}
+ \ \leq\ F_{\rm ord}\ \leq\ \frac{4M}{1-\theta^2},
+ \qquad
+ F_{\rm switch,X}=\frac{H}{(1-\theta)[2-(1-\theta)H]} .
+\]
+The ordinary upper bound multiplies by \(N\) for any collective protocol on \(N\) fresh pairs. The input \((|0\rangle+|r\rangle)/\sqrt 2\) on each ordinary visit gives antisymmetric-comparison probability \((1-\theta)\sin^2(f\delta)/4\). Replacing the hub by one chosen side rail \(k\) gives \((1-\theta)\sin^2((1-f)\delta)/(4d)\): the comparison is exactly dark whenever \(j\ne k\). Selecting the better probe attains the left inequality. The switch illuminates the hub and its dark probability is \((1-\theta)H/2\).
+
+To see the all-strategy bound, put \(C_j=(T_++T_-)/2,\ D_j=(T_+-T_-)/(2i)\). Conditioned on the disclosed uniform flags \(j,y\), the first visit has Kraus operators \(C_j+i\theta yD_j,\ i\sqrt{1-\theta^2}D_j\). The remaining visit can be simulated from the flags. In the flagged Stinespring isometry \(V_\theta\), averaging over \(y\) gives \(V_\theta^\dagger\dot V_\theta=0\) and \(\dot V_\theta^\dagger\dot V_\theta=R/(1-\theta^2)\), where \(R=d^{-1}\sum_jD_j^\dagger D_j\). In any purified adaptive protocol the derivative vectors from distinct first visits are orthogonal. Their squared lengths sum to at most \(N\|R\|/(1-\theta^2)\); the QFI is bounded by four times that sum. For full transfer \(R\) is diagonal with norm \(M\). The same argument at two fixed hypotheses gives \(V_{\theta_0}^\dagger V_{\theta_1}=I-kR\), where \(k=1-\theta_0\theta_1-\sqrt{(1-\theta_0^2)(1-\theta_1^2)}\). Their final purification overlap has magnitude at least \(\max(0,1-kNM)\), giving the same \(1/M\) specimen scaling at fixed discrimination bias.
+
+For fixed \(\sin\delta\ne0\) and small \(f\), the ordinary complexity is therefore \(\Theta(\min\{d,1/(f\delta)^2\})\). A dimension-linear advantage requires leakage of order \(d^{-1/2}\) or less. At \(\delta=\pi/2,\theta=0,f=0.1,d=64\), the switch obtains \(0.8257\) against the ordinary upper bound \(0.0979\), a certified factor above eight.
+
+\paragraph{Incomplete transfer.}
+Write \(S_j=\left(\begin{smallmatrix}a&b\\c&e\end{smallmatrix}\right)\) on the hub and side, with \(\eta=|b|^2=|c|^2\). The following formulas allow arbitrary fixed phases for a matched pair of transducers. Put \(s=\sin(f\delta),\,t=\sin((1-f)\delta),\,w=\sin\delta\). The difference operator has the block
+\[
+ D_j=\begin{pmatrix}0&bt\\cs&ew\end{pmatrix}.
+\]
+Let \(A=\eta s^2,\ B=\eta t^2+(1-\eta)w^2\). Then \(\|R\|\leq A+B/d\); for the same transfer amplitudes in every bin the exact value is
+\[
+ \frac{A+B/d+\sqrt{(A-B/d)^2+4|c^*e\,s w|^2/d}}{2}.
+\]
+The two ordinary comparison probabilities above retain the form \((1-\theta)M'/4\), with \(M'=\eta(2-\eta)s^2\) for the hub and \(M'=[B+\eta(1-\eta)s^2]/d\) for the chosen side. These achieve the dimension and leakage scaling of the upper bound to constant factors. For a matched \(S_j\) at both visits, the switch formula replaces \(H\) by
+\[
+ H_\eta=\eta^2\sin^2((1-2f)\delta)+\eta\left|a\,s+e\,t\right|^2 .
+\]
+In particular \(H_\eta=\eta\sin^2\delta\) at \(f=0\). The first term supplies a phase-independent lower bound. At full transfer an unmatched pair instead adds the loop phase \(\arg(c_A b_B c_B^* b_A^*)\) to the order coherence. A common stable phase can be removed at readout. Unknown bin-dependent loop phases can wash out the fringe, and the matched ordinary comparison also requires its relative path phase to be stable or calibrated.
+
+\paragraph{Mean photon number changes the tolerance.}
+If only mean dose is limited, rare multiphoton trials can reveal the small post-transfer phase more efficiently. With probability \(1/m\), send the two ordinary probes \((|m_0\rangle+|m_r\rangle)/\sqrt2\) through the two full swaps; otherwise send vacuum. Keeping the trial flag gives order \(1/m\) Fisher information when \(m f|\delta|\) is near \(\pi/2\), at mean total input one photon per visit. Conversely \(\sin^2[z(n)]\leq 2\sin^2(f\delta n_0)+2\sin^2((1-f)\delta n_j)\) for \(z(n)=f\delta n_0+(1-f)\delta n_j\). Using \(\sin^2(u n)\leq\min(1,|u|)n\) in the same isometry proves the corresponding \(O(|f\delta|+1/d)\) rate bound at fixed interior \(\theta\). In this full-swap, mean-dose model, retaining dimension-linear scaling near \(f=0\) requires leakage of order \(d^{-1}\) or less.

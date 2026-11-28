@@ -1,0 +1,24 @@
+\section{An isolated higher-order noise correlation}
+\label{sec:noise-parity}
+Third-order noise measurements can distinguish sources whose ordinary power spectra agree. Here the same idea gives an explicit order-sensitive measurement comparison of any fixed order $r\ge2$, with the single-pair visibility and the target dimension held fixed even as $r$ changes.
+
+Construct independent blocks of $r$ hidden signs with distribution
+\[
+  \Pr_{\beta}(s_1,\ldots,s_r)=2^{-r}\left(1+\beta\prod_i s_i\right),\qquad |\beta|\le 1.
+\]
+The null is $\beta=0$. A source can generate the alternative by drawing $r-1$ independent uniform signs and taking $s_r=B\prod_{i<r}s_i$, where $B$ is an independent sign of mean $\beta$. Every nonempty proper subset has moment zero. The difference in the moment of all $r$ signs is $\beta$. For $r\ge3$ the power spectrum equals that of independent fair signs even though the connected $r$-point correlation differs. A uniformly random global block offset makes the law stationary on the chip lattice without requiring replay of any sign block.
+
+Embed each sign as the $\pm i$ Weyl phase in its own fresh hidden frame. For any chronological ordinary receiver with arbitrary memory and predetermined or measurement-adapted processing, the two local maps are $\bar K_t\pm\Delta_t$ with $\|\Delta_t(H)\|_1\le q_d\|H\|_1$ as in the preceding section. Averaging the composition across a complete block gives exactly
+\[
+ \bar K_r\cdots\bar K_1 + \beta\,\Delta_r\cdots\Delta_1.
+\]
+These are compositions of memory channels after all controls are included, not products of scalar distinguishabilities. The bound on Hermitian inputs yields a single-block trace-distance upper bound $|\beta|q_d^r/2$. Incomplete blocks are exactly null. Blocks are independent conditional on the timing offset, so a hybrid gives $D\le m|\beta|q_d^r/2$ on $m$ complete blocks. This argument even permits announcing the offset to the ordinary receiver. A fixed-confidence decision requires $\Omega(r/(|\beta|q_d^r))$ sampled chips. Temporal ordering and one completed fresh paired device per chip are essential.
+
+With independently noisy order readouts $Y_t=s_t E_t$, $\mathbb E E_t=v$, the product of the $r$ values in one complete block has mean $\beta v^r$ under the alternative, zero under the null. If the offset is unknown, test the mean product for each of the $r$ possible offsets at threshold $|\beta|v^r/2$ (use absolute scores when the sign is unknown). Under the null the disjoint products for each offset are independent; a union bound controls false alarms across all offsets. Under the alternative the aligned-offset products are independent and have the stated mean. Therefore $O(r\log(r/\epsilon)/(\beta^2 v^{2r}))$ chronological chips suffice, at worst-case error $\epsilon$. No quantum memory persists between samples.
+
+For fixed $r$ and $\beta,v$, growing dimension gives a certified $\Omega(d^r)$ ratio of ordinary to switched exposures. At fixed $d$ the ratio also grows at least as a constant times $|\beta|(v^2/q_d)^r/\log(r/\epsilon)$ when $v^2>q_d$. For example at $d=64,v=.9$ this base is at least $0.81/0.489524>1.65$. The problem family itself changes correlation order as $r$ grows. The switched cost increases as $v^{-2r}$ even in this favorable comparison. No claim of exponential improvement for estimating a fixed low-order natural noise spectrum follows.
+
+For $r=3$, $d=64$, $\beta=1$ and $v=.9$, suppose the beginning of a block is known. Six chips give two independent three-sign products. Declare a correlated source iff both products are positive. The null success is $3/4$, and the marked success is $[(1+.9^3)/2]^2=0.74736025$. For the same six samples, the ideal fixed-order equal-prior success is at most $1/2+q_{64}^3/2<0.558657$. This test concerns a purely third-order correlation with exactly equal all one- and two-time marginals.
+
+A phase-coupled triad with phases discretized to zero or $\pi$ motivates the three-sign observable; real three-wave coupling need not be binary or confined to predetermined blocks. \href{https://doi.org/10.1038/s42005-025-02304-w}{Laboratory bicoherence measurements} and \href{https://doi.org/10.1038/s41467-019-11699-4}{qubit measurements of higher-order noise} are precedents for the observable. The explicitly constructed sign distribution and its interaction with the same blind Weyl device remain assumptions of the separation. If lower-order moments also differ, contributions bounded by $\sum_{S\subsetneq[r]}|\delta m_S|q_d^{|S|}$ enter the ordinary distinguishability bound. The isolation of the specified higher-order correlation is therefore an experimentally relevant property. A direct sign-sensitive spin can supply the same product measurements, and using ordinary sensors to monitor the sign registers of a programmable source would void this paired-port comparison.
+

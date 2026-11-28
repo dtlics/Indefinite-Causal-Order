@@ -1,0 +1,43 @@
+\section{An ordinary collective measurement for sparse Walsh power}
+
+Let a packet supply two unitary gates with \(AB=isBA\), where \(s\in\{-1,1\}\). In slot \(t\) of a repeating \(M=2^m\) slot period, draw the sign independently with mean \(\mu_t\in[-1,1]\). The target basis may be private and fresh on each use. We give an ordinary \(A\)-then-\(B\) receiver for the support of
+\[
+ \widehat\mu_j=\frac1M\sum_t(-1)^{j\cdot t}\mu_t.
+\]
+It allows coherent storage across a period and counts every packet used, including unsuccessful projections. At a fixed nonzero amplitude floor and fixed confidence it uses \(O(d^2+M)\) packets.
+
+\paragraph{A weak coherent sign in fixed order.}
+Prepare target \(S\) in \(\psi\), an ancillary maximally entangled pair \(P,Q\) of local dimension \(d\), and a control in \(\sqrt{1-b}|0\rangle+\sqrt b|1\rangle\), \(0<b<1\). For control zero apply \(A\) to \(S\). For control one apply \(A\) to \(Q\), using controlled swaps before and after the same unconditional call. Next apply \(B\) to \(S\) on both branches. On branch one swap \(S,Q\). Finally project \(P,Q\) onto their original Bell state. Branch zero gives \(BA\psi\) with amplitude one. On branch one the Bell contraction teleports \(B\psi\) into the stored \(A\) gate state, giving \(AB\psi/d\). This is the elementary postselected contraction of \href{https://www.nature.com/articles/46503}{gate teleportation}.
+
+On success the control is proportional to \(\sqrt{1-b}|0\rangle+is\sqrt b\,|1\rangle/d\) and the target factors as \(BA\psi\). The success probability \(1-b+b/d^2\) is sign independent. Apply a known phase gate to remove \(i\), replace the control by \(|0\rangle\) on failure, and discard the flag. Every attempted packet now outputs the qubit
+\[
+ \rho_t=\begin{pmatrix}1-\tau & c\mu_t\\ c\mu_t&\tau\end{pmatrix},
+ \qquad \tau=b/d^2,\qquad c=\sqrt{b(1-b)}/d .
+\]
+This physical circuit makes one call to each device. Its amplitude calculation holds for each microscopic frame individually.
+
+\paragraph{Reading a Fourier position.}
+Store the \(M\) controls and project onto their subspace with exactly one excitation. This event has probability \(p_1=M\tau(1-\tau)^{M-1}\). Label its basis by excitation slot \(t\), define \(|\mu\rangle=\sum_t\mu_t|t\rangle\), and put \(h=(1-b)/(1-\tau)\). Multiplication of the independent \(\rho_t\) on this subspace gives
+\[
+ \rho_1=\frac1M\left[h|\mu\rangle\langle\mu|+
+        \sum_t(1-h\mu_t^2)|t\rangle\langle t|\right].
+\]
+Indeed its diagonal entries are \(1/M\). The \(t,u\) off-diagonal before normalization is \(c^2\mu_t\mu_u(1-\tau)^{M-2}\). A Walsh transform followed by a position measurement therefore gives
+\[
+ P_j=h|\widehat\mu_j|^2+
+       \frac{1-h M^{-1}\sum_t\mu_t^2}{M}.
+\]
+This transfers the spectral power to a position probability on top of a common background. It uses the joint-measurement principle familiar from \href{https://doi.org/10.1103/PhysRevLett.106.240502}{Hadamard receivers for weak optical signals}. Here the stored systems are control qubits supplied by a causal two-gate circuit. The power measurement by itself leaves coefficient signs undetermined.
+
+\paragraph{Resource bound and implication for support lower bounds.}
+Choose \(b=\min(1/2,d^2/(2M))\). Then \(h\geq1/2\) and \(p_1\geq\min(1,M/d^2)/4\), since \(M\tau\leq1/2\). Each retained sample thus costs \(O(\max(M,d^2))\) chronological packets in expectation. A binomial concentration bound converts this into a fixed-confidence budget for any prescribed number of samples.
+
+Suppose at least one coefficient vanishes and every nonzero coefficient has magnitude at least \(a>0\), including the possibility of an all-zero signal. Estimate each \(P_j\) using the frequencies in \(L\) retained samples. Their vector obeys \(\mathbb E\|\widehat P-P\|_2^2=(1-\|P\|_2^2)/L\). With \(O(a^{-4})\) samples at constant confidence every frequency is within \(ha^2/8\) of its mean. Keep labels whose frequency exceeds the smallest empirical frequency by \(ha^2/2\). The common background and the gap \(ha^2\) give exact support recovery. Independent batch voting raises confidence at a logarithmic cost. The assumption of an absent bin allows the common background to be estimated from the data.
+
+For a lone Walsh waveform \(\mu_t=a(-1)^{\nu\cdot t}\), each retained sample is a uniform label with probability \(1-ha^2\) and the true label otherwise. When \(M\) is sufficiently large compared with \(a^{-4}\), \(O(a^{-2})\) samples at fixed confidence suffice to see the true label twice, while the probability of any collision among the uniform draws is \(O(a^{-4}/M)\). The null gives exclusively uniform draws. Thus a multiplicative \(\log M\) lower bound on top of \(d^2\) for constant-amplitude sparse Walsh support recovery, uniformly in the unrestricted ordinary-memory model and \(M\lesssim d^2\), is contradicted by an explicit circuit. A Fisher-information bound for testing a binary sign parameter still applies to that binary task.
+
+The one-qubit output also makes the information distinction explicit. For equiprobable mean values \(+a,-a\), its average state has smaller eigenvalue \(\tau\), while each conditional state has smaller eigenvalue
+\[
+ \lambda=\tfrac12\!\left[1-\sqrt{1-4\tau(1-\tau)(1-ha^2)}\right].
+\]
+The Holevo information in nats is \(H_2(\tau)-H_2(\lambda)=ha^2\tau\log(1/\tau)+O(\tau)\), where \(H_2\) is the binary entropy with natural logarithms. For fixed nonzero \(a\) and fixed \(b\) this is of order \((\log d)/d^2\). A bound on ordinary Fisher information of order \(1/d^2\) therefore cannot be substituted for a dimension-uniform bound on per-packet quantum relative entropy of the same order.

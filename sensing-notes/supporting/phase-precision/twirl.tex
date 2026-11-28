@@ -1,0 +1,222 @@
+\section{An exact phase oracle from a fresh pair of sensing operations}
+\label{sec:fresh-phase-oracle}
+
+Suppose a pair of $d$-dimensional unitaries satisfies
+$A B=z B A$, where $|z|=1$. On one use per operation the standard
+switch implements
+\[
+ |0\rangle\langle0|\otimes BA+|1\rangle\langle1|\otimes AB
+ =\operatorname{diag}(1,z)\otimes BA .
+\]
+This equality preserves any logical input, including its entanglement with
+a separate computer. Keeping or tracing out the target produces the same
+logical phase gate. In a finite-dimensional unitary representation the
+determinant gives $z^d=1$.
+The experiment estimates or identifies a quantized phase
+on the $d$-point unit circle. The estimator can also be used coherently
+as an oracle with an order qubit.
+
+\paragraph{Specimens and a family including zero signal.}
+Let $Z|j\rangle=e^{2\pi i j/d}|j\rangle$, $X|j\rangle=|j+1\bmod d\rangle$.
+Sample a fresh hidden Haar $U$ for each specimen, independently of all
+others. Supply the operations $U A U^\dagger$ and $U B_k U^\dagger$,
+one use of each, with one common $k$ throughout the experiment.
+For $A=Z$ and $B_k=X^k$, the phase is $z_k=e^{2\pi i k/d}$.
+The ordinary lower bounds below hold between any two nonzero labels,
+including those with $\gcd(k,d)>1$. At $k=0$ this choice supplies the
+identity as its second operation, distinguishable in one Bell probe
+from any nonzero shift. For $d\ge4$ a fixed intrinsic bias covers the
+\emph{entire alphabet} with the same bounds:
+\[
+ A=Z,\qquad B_k=X^k Z^2,\qquad k=0,\ldots,d-1.
+\]
+Indeed $AB_k=z_kB_kA$, and for every $k$
+\[
+ \mathrm{Tr}\,A=\mathrm{Tr}\,B_k=\mathrm{Tr}(A B_k)
+                 =\mathrm{Tr}(A^\dagger B_k)=0 .
+ \tag{P1}\label{eq:phase-traces}
+\]
+For a nonzero shift each of the last three operators shifts every mode.
+At zero they are $Z^2,Z^3,Z$ (in the corresponding trace tests).
+Arbitrary unitaries with a nontrivial scalar commutator also obey
+(\ref{eq:phase-traces}): conjugation by $A$ multiplies $B$, $AB$ and
+$A^\dagger B$ by $z$, and conjugation by $B$ multiplies $A$ by
+$\bar z$. Thus the comparison extends to general projective
+representations and to commuting references satisfying these trace tests.
+
+The entire disorder-averaged switched specimen is the logical phase gate
+times a channel independent of $k$. To see the target assertion, the
+conjugation twirl of $\operatorname{Ad}_{BA}$ has depolarizing
+coefficient $(|\mathrm{Tr}(BA)|^2-1)/(d^2-1)=-1/(d^2-1)$.
+This follows by decomposing the operator space into the identity and
+traceless subspaces and taking its superoperator trace. The
+one-pair optimal switched trace distance is exactly $|z-z'|/2$.
+An equatorial control probe attains it.
+
+\paragraph{One-pair ordinary converse.}
+For $d\ge4$ and $\Delta=z-z'$, the fully adaptive ordinary
+trace-distance optimum $D_{\rm ord}$ satisfies
+\[
+ \frac{|\Delta|}{2d}\ \le\ D_{\rm ord}\ \le\
+ \min\{1,C_d^*|\Delta|\},\qquad
+ C_d^*=
+ \frac{d^5+6d^4-d^3+8d^2+8d+2}
+      {(d^2-1)(d^2-4)(d^2-9)}
+ -\frac{d^2-3}{2(d+1)(d^2-9)} .
+ \tag{P2}\label{eq:phase-finite}
+\]
+In particular $C_d^*=1/(2d)+O(d^{-2})$. The switched/ordinary
+single-pair distinguishability ratio approaches $d$ to leading order.
+The ordinary comparator allows entanglement, arbitrary finite clean
+memory, intermediate known instruments and final collective readout.
+Both strategies receive the same two opaque forward calls.
+
+For the upper bound use unnormalized Choi matrices, order the legs as
+input, output for each port, and transpose the two input legs by
+$\Gamma$. The two-port Choi moment in this representation is the
+$U^{\otimes4}$ Haar twirl of
+\[
+ K=(A^\dagger\otimes A\otimes B^\dagger\otimes B)V_h,\qquad
+ h=(12)(34).
+\]
+Its trace against a permutation $V_\sigma^\dagger$ factors into one
+word trace for each cycle of $h\sigma^{-1}$. A singleton or a
+three-letter cycle with a singleton complement gives zero. Two-letter
+cycles give either $d$ for an adjoint pair or zero by
+(\ref{eq:phase-traces}). Of the six full cycles, the four that put a
+unitary next to its adjoint reduce to the identity. The two remaining
+cyclic words give $d z$ and $d\bar z$. Their permutations are the two
+alternating four-cycles $\alpha=(1324)$ and $\alpha^{-1}=(1423)$.
+Since $\alpha^2=h$, undoing the change $\sigma\mapsto h\sigma^{-1}$
+leaves this same support. All other moments cancel between hypotheses.
+
+Let $w_d$ be the fourth unitary Weingarten function, the inverse of the
+permutation Gram matrix with entries $d^{\#\mathrm{cycles}(\sigma^{-1}\pi)}$.
+Schur--Weyl duality reconstructs the pre-transpose contrast as
+$\sum_\pi a_\pi V_\pi$, where, up to complex conjugation of $\Delta$,
+\[
+ a_\pi=d\big[w_d(\pi^{-1}\alpha)\Delta+
+                w_d(\pi^{-1}\alpha^{-1})\bar\Delta\big].
+\]
+For completeness the table gives its numerators, with common denominator
+$D=d^2(d^2-1)(d^2-4)(d^2-9)$. These values can be verified by their
+24-dimensional Gram inverse. The second column of numbers groups the
+causal-tester contraction caps $b_\pi$ for $V_\pi^\Gamma$ by the class
+of $\pi^{-1}\alpha$. The same counts hold for $\alpha^{-1}$.
+\[
+\begin{array}{c|r|r}
+\text{cycle type}&D\,w_d&\sum b_\pi\\ \hline
+1^4&d^4-8d^2+6&d^2\\
+2\,1^2&-d^3+4d&4d^2+2d\\
+2^2&d^2+6&d^2+2d\\
+3\,1&2d^2-3&d^3+2d^2+5d\\
+4&-5d&3d^2+2d+1
+\end{array}
+\]
+The caps follow from the ordinary tester normalization
+$D_T=\Xi_{123}\otimes I_4$, $\mathrm{Tr}_3\Xi=\rho_1\otimes I_2$.
+For $T_+-T_-$ signed and $T_++T_-=D_T$, a transposed permutation with
+$m$ bra/ket Bell links gives the cap
+$b_\pi=d^m\sqrt{\mathrm{Tr}(D_T P_R)\mathrm{Tr}(D_T P_L)}$,
+where $P_R,P_L$ are the bra/ket normalized Bell projectors. The
+single-link traces are $1$ except for $23$, whose bound is $d^2$.
+The two direct links $12,34$ give $d^{-2}$ and the crossed links
+$14,23$ give at most $1$. These statements follow by tracing out leg
+4 and then leg 3. The empty-link trace is $d^2$. These rules and the
+fourth Gram inverse above suffice to reproduce the table.
+
+Multiplying the last two columns in absolute value, summing and
+multiplying by $d/D$ gives the first term of $C_d^*$. This includes
+the factor $1/2$ converting signed expectation to trace distance, and
+the two alternating cycles. A refinement controls the leading constant.
+Write $P=P_{23},R=P_{14}$. Up to exchanging left and right,
+$L=V_\alpha^\Gamma/d$ is a partial isometry from $R$ onto $P$.
+Its free wires carry the remaining two coordinates, so the product
+of normalized Bell vectors spanning $PR$ is fixed by $L$. In indices
+$V_\alpha^\Gamma$ has factors
+$\delta_{y_2,y_3}\delta_{x_1,x_4}\delta_{y_1,x_3}\delta_{y_4,x_2}$
+for this orientation. Thus $L=PR+(P-PR)L(R-PR)$.
+Set $x=\mathrm{Tr}(D_TP)/d^2\in[0,1]$. Tracing out leg 4 gives
+$\mathrm{Tr}(D_TR)=1$, $\mathrm{Tr}(D_TPR)=x$.
+Cauchy--Schwarz on the two outcome effects gives the sharper common
+cap for $\alpha,\alpha^{-1}$
+\[
+ d\big[x+\sqrt{(d^2-1)x(1-x)}\big]\le d(d+1)/2 .
+\]
+Replacing their previous $d^2$ caps subtracts
+$d^2(d-1)[w_d(e)+w_d((12)(34))]/2$ from the coefficient of
+$|\Delta|$. Substitution gives exactly the second term of
+(\ref{eq:phase-finite}). Reversing the order of the two named ports
+swaps the conjugate moments and preserves the bound. A classical
+choice of first port can therefore be included.
+
+For opposite phases $z'=\bar z$ the two Gram columns interfere
+destructively on 14 permutations. On the two alternating terms the
+shared Bell line contributes zero to the imaginary signed sum. Using
+the difference of the two columns, with cap
+$d\sqrt{d^2-1}/2$ for those two terms, gives
+\[
+ D_{\rm ord}\le
+ \frac{2d(d+1)+(d^2/2)\sqrt{d^2-1}}
+      {(d^2-1)(d^2-4)}\,|\Delta|.
+\]
+For $d=16$, the labels $k=4,12$ produce $z=\pm i$. A single switch
+identifies the label with certainty. An ordinary tester's success
+probability is at most $54.03\%$ with equal priors, and the explicit
+interferometer below reaches $53.125\%$.
+
+\paragraph{An ordinary interferometer attaining the leading scale.}
+Initialize two targets $T,R$ in $I/d^2$ jointly and the control in
+$|+\rangle$. Both branches execute the chronological query word $A$
+then $B$. Branch zero calls both on $T$, giving $BA\otimes I$.
+Branch one sends $R$ through the first call by conditional known
+swaps, sends $T$ through the second, and finally swaps $T,R$, giving
+$F(B\otimes A)$. The control coherence reads the normalized overlap
+\[
+ d^{-2}\mathrm{Tr}[(BA\otimes I)^\dagger F(B\otimes A)]
+ =d^{-2}\mathrm{Tr}(A^\dagger B^\dagger A B)=z/d .
+\]
+This holds for every common frame. Optimal equatorial readout obtains
+the lower bound in (\ref{eq:phase-finite}). The ordinary state has
+control visibility $1/d$.
+
+\paragraph{Resolution and repeated use.}
+In a hybrid over $n$ independent specimens, insert the $z$-law in place
+of the $z'$-law one pair at a time. Other pairs can be sampled and run
+internally when bounding the replaced specimen. The resulting bound
+on the entire output trace distance is $n C_d^*|\Delta|$, including
+ordinary strategies with interleaved port visits and quantum memory
+between specimens. At fixed error below $1/2$, distinguishing a known
+pair of phases requires $\Omega(d/|\Delta|)$ ordinary specimens.
+The switch uses $O(1/|\Delta|)$: preserve the logical qubit and repeat
+its clean phase until the relative phase of the two hypotheses is of
+order one. This is also the correct optimal scaling for these switched
+packets, by a trace-distance hybrid for their logical phase gates.
+
+For worst-case angular resolution $\epsilon$ between $2\pi/d$ and a
+fixed small angle, choose two grid phases separated by more than
+$2\epsilon$ and by $O(\epsilon)$. Thus ordinary access needs
+$\Omega(d/\epsilon)$ specimens at fixed confidence. Conventional
+coherent phase estimation on the switched gates uses $O(1/\epsilon)$.
+At the grid scale a direct exact protocol prepares
+$d^{-1/2}\sum_{j=0}^{d-1}|j\rangle$ and, for $t=1,\ldots,d-1$,
+computes the predicate $j\ge t$ into the order control of a fresh
+pair, applies the switch and uncomputes the predicate. The result is
+$d^{-1/2}\sum_j z_k^j|j\rangle$. An inverse Fourier transform gives
+$k$ with certainty. An adjacent-label comparison requires
+$\Omega(d^2)$ ordinary specimens even at constant error. Precision
+below the grid spacing amounts to identifying the same discrete label.
+The exact dense-grid rate for the best ordinary algorithm remains open.
+
+The promise and the access model matter. When the intrinsic basis is
+known, the distinct $B_k$ have orthogonal Bell output kets, so one
+ordinary call identifies $k$. A reusable unitary port in the same
+frame permits the three-call ordinary switch simulation. Fresh disorder
+and the one-visit deadline preclude that simulation here. The Weyl
+commutator readout itself is present in
+\href{https://doi.org/10.22331/q-2023-03-09-945}{Escand\'on-Monardes et al.};
+random common conjugation appears in the four-gate witnesses of
+\href{https://doi.org/10.1103/PRXQuantum.2.010320}{Taddei et al.}
+The calculations here concern the quantitative two-port converse,
+its ordinary interferometer, and reuse of a clean logical phase across
+independently redrawn frames.

@@ -1,0 +1,54 @@
+\section{Collective recovery of a signed spectrum in definite order}
+\label{sec:ordered-spectrum}
+Consider independent fresh Weyl packets with commutation phase $i\epsilon_t$, where $\epsilon_t\in\{-1,1\}$ and $\mathbb E\epsilon_t=\mu_t$. Each packet offers one call per port. A definite-order instrument produces one qubit per packet, including failures, in state
+\[
+ \rho_t=\begin{pmatrix}1-q&m_t\\ m_t&q\end{pmatrix},\qquad
+ q=\beta/d^2,\quad m_t=c\mu_t,\quad c=\sqrt{\beta(1-\beta)}/d.
+\]
+Here $0<\beta<1$ is the probability weight of a coherent routing arm. To see the instrument directly, initialize a target $S$, a Bell pair $P,Q$, and the routing qubit in $\sqrt{1-\beta}|0\rangle+\sqrt\beta|1\rangle$. In branch zero, send $S$ through $A$ then $B$. In branch one, send $Q$ through $A$, send $S$ through $B$, then exchange $S,Q$. Project $P,Q$ onto their original Bell state. The two successful target amplitudes are $BA|\psi\rangle$ and $AB|\psi\rangle/d$. The relative scalar is $i\epsilon_t/d$ in the chosen convention. On failure reset the qubit to $|0\rangle$. Apply a calibrated quarter-turn and trace out the other systems. This gives the matrix above for every pure target and every frame. All calls are chronologically $A$ then $B$. The construction below processes the product of these qubits in quantum memory.
+
+Let $M=2^s$, $N$ be a multiple of $M$, and $w_j(t)=\chi_j(t\bmod M)/\sqrt N$ for the $M$ orthonormal repeated Walsh rows. Write $\theta_j=M^{-1}\sum_{t=0}^{M-1}\chi_j(t)\mu_t$. The field repeats statistically over periods and the kick signs are independent. We allow arbitrary real $|\mu_t|\le1$. In the support problem $K$ coefficients are nonzero, with $|\theta_j|\ge a$ for each. The null has $K=0$.
+
+Embed each stored qubit isometrically into the vacuum and one-photon states of a separate oscillator. Apply a passive unitary with measured output annihilation operators $b_j=\sum_t w_j(t)b_t$, completing the rows to an orthonormal basis. The passive unitary acts on the whole Fock space, including states with multiple excitations. The input space has at most $N$ total excitations, so the same receiver is a finite quantum measurement. The endpoint of the interferometer can route several photons into the same mode. Projecting onto exactly one global excitation would discard these outcomes. The matched mean field and residual energy are exactly
+\[
+  \langle b_j\rangle=\sqrt N c\theta_j,\qquad
+  \langle b_j^\dagger b_j\rangle-|\langle b_j\rangle|^2
+     =q-N^{-1}\sum_t m_t^2\le q.
+\]
+Only the $M$ signal modes require final readout, even when $N$ is much larger. This is the Walsh joint-detection architecture introduced for optical communication by \href{https://doi.org/10.1103/PhysRevLett.106.240502}{Guha (2011)} and demonstrated with optical codewords by \href{https://doi.org/10.1038/s41467-025-59107-4}{Cui et al. (2025)}. Here the inputs are mixed zero/one-excitation states from unknown, ordered quantum channels. We charge every physical packet, including instrumental failures.
+
+\paragraph{Counting and signed readout.}
+Split each signal mode on a lossless beamsplitter with vacuum input. Send fraction $h$ of its intensity to a number detector and the remaining fraction $l=1-h$ to a homodyne detector measuring $X=(b+b^\dagger)/2$ in a calibrated phase convention. Retain labels whose count is at least integer $r\ge1$. Give each retained label the sign of its homodyne outcome. The measurements on the two arms commute. For $S=Nc^2a^2$ and $K\ge1$, the joint error probability is at most
+\begin{align*}
+ &2(M-K)\bigg(\frac{2hq}{1+2hq}\bigg)^r\\[-2pt]
+ &\quad+K\bigg\{2\exp\!\bigg[-\frac{(\sqrt{hS}-\sqrt{2r})_+^2}{1+hq}\bigg]
+        +\exp\!\bigg[-\frac{2lS}{1+2lq}\bigg]\bigg\}.
+\end{align*}
+For $K=0$ only the first term occurs. With $\beta=h=1/2$, a signed-support error of at most $\eta$ therefore costs
+\[
+ N=O\!\left(M+\frac{d^2}{a^2}\left[1+\frac{\log(M/\eta)}{\log d}+\log((K+1)/\eta)\right]\right)
+\]
+paired encounters, where rounding accounts for a complete period. An appropriate choice is the least $r\ge1$ for which the first term is at most $\eta/3$, followed by the least full-period $N$ making each of the other terms at most $\eta/3$. The same argument applies to a unitary complex Fourier basis: two calibrated quadratures on split light estimate phase, with constants set by the promised phase resolution.
+
+\paragraph{Proof of the tails.}
+For any normalized output row $w$, also allowing attenuation $u$ so its coefficients have squared norm $u\le1$, let $A=\sum_t w_t m_t$ and $Q=uq$. The vacuum contribution from attenuation has normal moment generator one. Independence and the input photon cutoff give, for complex $z$,
+\[
+ G(z)=\langle e^{\bar z b^\dagger}e^{zb}\rangle
+ =\prod_t\left[1+2\mathop{\rm Re}(z w_t m_t)+|zw_t|^2 q\right]
+ \le \exp(2\mathop{\rm Re}(zA)+Q|z|^2).
+\]
+Each factor is nonnegative by positivity of $\rho_t$. For a dark mode $A=0$, integrate $z$ against a circular complex Gaussian with $\mathbb E|z|^2=s$. Its angular integral retains only diagonal terms in the power series. Its radial moments are $r!s^r$, giving $\langle(1+s)^{b^\dagger b}\rangle\le(1-sQ)^{-1}$ for $sQ<1$. Markov's inequality at $s=1/(2Q)$ gives the first term after summing over dark ports.
+
+For the bright count arm, introduce a heterodyne outcome $W$ of that same marginal as a mathematical device. Its exponential one-axis moment equals $e^{t^2/4}G(t/2)$, after rotating coordinates so $A$ is positive real. This identity follows by expanding the coherent-state heterodyne POVM, or commuting the two exponentials in its anti-normal characteristic function. Thus $\Pr(\mathop{\rm Re} W\le y)\le\exp[-(A-y)_+^2/(1+Q)]$. The radial heterodyne effect is diagonal in the number basis. Conditional on number $n$, $|W|^2$ has the Gamma density $e^{-s}s^n/n!$, with mean $n+1$. Every number $n<r$ therefore places at least half its radial mass below $2r$. Combining these facts gives $\Pr(n<r)\le 2\exp[-(A-\sqrt{2r})_+^2/(1+Q)]$. No heterodyne measurement is needed at the count port. Finally, the homodyne exponential moment is $e^{t^2/8}G(t/2)$. Chernoff's inequality yields $\Pr(\mathrm{sign}(X)\ne\mathrm{sign}(A))\le\exp[-2|A|^2/(1+2Q)]$ for a real bright amplitude. A union bound proves the result without assuming independent output modes.
+
+\paragraph{A finite one-tone example.}
+For a single signed tone, every wrong Walsh port has equally many positive and negative input signs. With $g=c^2a^2$, the exact bivariate normal generator at count fraction $h$ is
+\[
+ H(x,y)=\left[(1+hqxy/N)^2-hg(x+y)^2/N\right]^{N/2}.
+\]
+The coefficient $r![x^ry^r]H$ bounds $\Pr(n\ge r)$ via the factorial moment. Since $g\le q$, the absolute-coefficient majorant of the bracket at $x=y=u$ is exactly $(1+hqu^2/N)^2$. Consequently $\Pr(n\ge r)\le r!{N\choose r}(hq/N)^r\le(hq)^r$. For a bright count port, displacement by its mean leaves residual mean energy $h(q-g)$ and vacuum probability at least $1-h(q-g)$. Its count law is within $\sqrt{h(q-g)}$ in total variation of a Poisson law of mean $hS$. With $d=16$, $\beta=1/2$, $a=1/2$, $h=3/4$, $M=N=65{,}536$, and $r=4$, both the signed index and its sign are correct with probability exceeding $0.9614$ in one sweep. This counts $65{,}536$ pairs or $131{,}072$ individual port calls. The reference and coherent $N$-bin memory are receiver resources. A time sorter, stable relative phase across bins and resolved photon numbers are required by this implementation.
+
+\paragraph{What is optimal.}
+For a single tone at fixed confidence and $M$ bounded by a fixed polynomial in $d$, the cost is $O(M+d^2/a^2)$. The all-ordinary mixed-packet precision bound gives $\Omega(d^2/a^2)$ already with a disclosed Walsh label, for discrimination of its two signs. In natural chronological order the first $M/2$ bins cannot distinguish two rows differing only in their most significant bit. Their first possible distinction occurs at zero-based bin $M/2$, so fixed-cadence signed identification costs $\Theta(M+d^2/a^2)$ in this regime. The $M$ bound counts elapsed contiguous bins when the receiver starts at bin zero. Selectable free sensing times change the calendar comparison.
+
+For general $M$ a complementary converse concerns the specified qubit front end. Choose the signed tone uniformly among $2M$ codewords. Each local marginal averaged over the sign is $\mathrm{diag}(1-q,q)$. Every conditional local state has smaller eigenvalue $\lambda=[1-\sqrt{(1-2q)^2+4c^2a^2}]/2$. Entropy subadditivity and the Holevo bound give at most $N[H_2(q)-H_2(\lambda)]$ nats of information under any collective measurement, using natural-log binary entropy. At $\beta=1/2$, $d\ge4$, $0<a\le1/2$, one has $\lambda\ge\det\rho_t\ge q/2$ and $q-\lambda\le c^2a^2/(1-2q)$. The entropy difference is at most $c^2a^2\log(2/q)/(1-2q)$. Fano's inequality hence implies $\Omega(d^2\log M/(a^2\log d))$ at fixed error, up to the usual additive constant in the Fano numerator. Together with the binary and timing bounds, this matches the one-tone upper bound in the chosen front end. Extending this Holevo bound to every causal front end for superpolynomial alphabets remains open. A physically accessible raw kick record would carry more information and changes the comparator.

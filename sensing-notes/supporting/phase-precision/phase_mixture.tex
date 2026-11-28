@@ -1,0 +1,171 @@
+\section{A quadratic specimen lower bound for a signed phase}
+
+For dimension $d\ge4$ divisible by four, consider the two fresh Weyl
+packets with $z=+i$ or $-i$, where $AB=zBA$ and $A,B,AB,A^\dagger B$
+are traceless. Here every packet has one independent common Haar frame.
+Both $B=X^k$ for $k=d/4,3d/4$ and the biased family $B=X^k Z^2$ obey
+these hypotheses. One switch distinguishes the signs perfectly. An ordinary
+strategy needs $\Theta(d^2)$ packets at fixed success above one half; it
+may interleave packets and retain arbitrary quantum memory. An ordinary
+circuit attains this scaling by measuring the visibility-$1/d$ control
+in the two-register routing experiment. We prove the converse by embedding
+the sign decision into parameter estimation: independently for each packet,
+choose its sign positive with probability $0<x<1$. At fixed interior $x$,
+the best ordinary Fisher information from $n$ arbitrary packets is
+$\Theta(n/d^2)$, while the switch attains $n/[x(1-x)]$.
+
+\paragraph{Four irreducible summands and the adjoint multiplicity.}
+Use unnormalized Choi matrices on legs $(1,2,3,4)=(A_i,A_o,B_i,B_o)$.
+For fixed matrices let $\psi=|A\rangle\!\rangle|B\rangle\!\rangle$.
+Under common conjugation the two input legs transform in the dual and the two
+output legs in the defining representation. Let $\Pi_{st}$ project onto
+parity $s=\pm1$ under input exchange $(13)$ and $t=\pm1$ under output
+exchange $(24)$. Its rank is $n_sn_t$ with $n_s=d(d+s)/2$. The adjoint
+representation, the traceless matrices with Hilbert--Schmidt norm, occurs
+once in each of the four projected spaces. For a normalized traceless
+matrix $M$ its isometric embeddings are
+\[
+ L_{st}M=\frac{2}{\sqrt{d+s+t}}\Pi_{st}
+          |I\rangle\!\rangle_{23}|M\rangle\!\rangle_{14}.
+\]
+Indeed the four inner products with the identity, the two individual swaps
+and their product on the unprojected vector are $d,1,1,0$.
+When $s=t$, the same construction with $M=I$ also gives one scalar
+representation. The remaining subspace $R_{st}$ is irreducible, has
+rank $m_{st}=n_sn_t-(d^2-1)-{\bf1}_{s=t}$, and is distinct for each
+parity pair. One way to see the last fact is to take the highest weight
+vector given by the highest symmetric or exterior output tensor and
+the lowest symmetric or exterior input tensor, dualized. They have disjoint
+index supports. The Weyl dimension formula gives
+$d^2(d-1)(d+3)/4$, $d^2(d+1)(d-3)/4$ and
+$(d^2-1)(d^2-4)/4$ in the $++$, $--$ and two conjugate mixed cases,
+respectively. These are exactly the dimensions left after the stated
+adjoint and scalar subspaces are removed.
+
+The two scalar projections of $\psi$ vanish since
+$\mathrm{Tr} A=\mathrm{Tr} B=\mathrm{Tr}(AB)=0$. The squared norms
+$H_{st}=\|\Pi_{st}\psi\|^2=d(d+s+t)/4$ follow from the four swap
+expectations $d^2,d,d,|\mathrm{Tr}(A^\dagger B)|^2=0$.
+The adjoint contractions give $(BA+st AB)/(2\sqrt{d+s+t})$.
+Consequently the Haar-averaged packet $W(z)$ on the adjoint multiplicity
+is $|u+zv\rangle\langle u+zv|\otimes I_{\rm ad}/(d^2-1)$, where
+\[
+ u_{st}=\frac{\sqrt d}{2\sqrt{d+s+t}},\qquad v_{st}=st\,u_{st}.
+\]
+Here the tensor notation uses the orthogonal embeddings $L_{st}$.
+On each $R_{st}$ the packet is $(p_{st}+a_{st}\mathrm{Re}\,z)I_{R_{st}}/m_{st}$,
+where
+\[
+ p_{st}=H_{st}-\frac{d}{2(d+s+t)},\qquad
+ a_{st}=-\frac{st\, d}{2(d+s+t)}.
+\]
+These statements follow by taking the adjoint projection and filling the
+remaining irreducible sector with its Haar average. In particular
+$|a_{st}|/p_{st}=2/[(d+s+t)^2-2]\le1$. There is no other support.
+
+\paragraph{A purification adapted to time order.}
+Write $W(z)=W_{\mathrm{base}}+zD+\bar zD^\dagger$. The first-output
+and second-output partial traces of $D+D^\dagger$ both vanish: the
+one-port normalized Choi marginals of the Weyl family are constant, and
+the family includes the three phases $+i,-i,-1$.
+The same statement holds for $W_+-W_-$, where $W_\pm=W(\pm i)$.
+Construct paired Kraus columns $V_\pm$ for $W_\pm$ using the common
+orthonormal basis within each irrep and choosing their relative dilation
+phase as follows. Their cross Gram $X=V_+V_-^\dagger$ on the adjoint
+is $(u+iv)(u^\dagger+i v^\dagger)\otimes I_{\rm ad}/(d^2-1)$.
+On $R_{st}$ set $X=(p_{st}/m_{st}) e^{i\theta_{st}}I_{R_{st}}$, with
+$\sin\theta_{st}=a_{st}/p_{st}$, $\cos\theta_{st}\ge0$. These are valid
+cross Grams because the two endpoint weights on each high sector are
+equal. They give $X-X^\dagger=2i(D+D^\dagger)$ on every summand.
+
+An environment rotation on the two classical sign flags gives Kraus arrays
+\[
+ K_0=xV_++(1-x)V_-,\qquad K_1=\sqrt{x(1-x)}(V_+-V_-).
+\]
+Their squared sum is precisely $W_x=xW_++(1-x)W_-$. Define the two
+derivative tensors
+\[
+ B=\sum_{j=0,1}\dot K_j K_j^\dagger
+    =\tfrac12(W_+-W_-+X-X^\dagger),\qquad
+ G=\sum_{j=0,1}\dot K_j\dot K_j^\dagger
+    =\frac{W_++W_--X-X^\dagger}{4x(1-x)}.
+\]
+We have $\mathrm{Tr}_2 B=\mathrm{Tr}_4 B=0$, including for its
+adjoint. This identity removes the terms quadratic in the number of
+packets when a memory survives between contacts.
+
+In detail, purify the full adaptive experiment, retaining its inaccessible
+Kraus index registers solely for an upper bound on its Fisher information.
+A fixed circuit contracts the Kraus tensors linearly. The squared
+derivative norm of this purification is the deterministic tester evaluated
+on a sum of $n$ one-derivative-on-each-side terms with $G$ on a single
+packet, and cross terms with $B$ and $B^\dagger$ on two different packets.
+The remaining tensor factors in each term are ordinary $W_x$ packets.
+Their independent hidden variables can be sampled and their two ports
+implemented inside the tester. For each cross term, the last port queried
+among its two remaining packets has identity on its output in a
+deterministic tester. Tracing over it gives zero. This remains true for
+classically adaptive selection: condition on the decision immediately
+before the last selected call, sum over all subsequent outcomes, and use
+trace preservation of the remaining known processing. Unused ports can be
+padded with discarded queries. This proves the same cancellation for
+interleaved schedules. A one-packet $G$ term reduces to a deterministic
+tester $T$ on that packet. Thus
+$F_{\rm ord}^{(n)}(x)\le4n\sup_T\mathrm{Tr}(TG)$; the pure-state information
+is at most four times the squared derivative norm. This construction
+uses a purification of the joint Choi state only to bound the output of a
+linked circuit. It does not give the physical learner access to any Kraus
+index, to $U$, or to an inverse operation.
+
+\paragraph{Cost of the derivative in a fixed order.}
+For order $A$ then $B$, a deterministic $T=\Xi_{123}\otimes I_4$
+has $\mathrm{Tr}\,\Xi=d$. On the adjoint, $G$ is
+$|v\rangle\langle v|\otimes I_{\rm ad}/[(d^2-1)x(1-x)]$.
+The embedding $\sum_{st}v_{st} L_{st}$ has zero Bell contractions on
+legs $23$ and $12$, since the two contractions are proportional to
+$\sum_{st}st=0$ and $\sum_{st}t=0$. After tracing leg 4, its invariant
+positive tensor $|v\rangle\langle v|\otimes I_{\rm ad}/(d^2-1)$
+therefore has support in the corresponding two trace-free three-leg
+spaces, separated by input parity $s$. Each is irreducible of dimension
+$d(n_s-1)$, as detailed in Section~\ref{sec:weyl-angular}. Its weight
+there is $w_s=\sum_t|v_{st}|^2=(d+s)/[2(d+2s)]$. Bounding its largest
+eigenvalue times $\mathrm{Tr}\Xi$ yields
+\[
+ \mathrm{Tr}(T G_{\rm ad})\le
+ \frac{\max_s w_s/(n_s-1)}{x(1-x)}
+ =\frac{d-1}{(d-2)^2(d+1)x(1-x)} .
+\]
+On each $R_{st}$ the operator $G$ is $W_x$ times
+$(1-\cos\theta_{st})/[2x(1-x)]$. Write $q=2/[(d-2)^2-2]$.
+Combining the bounds gives
+\[
+ F_{\rm ord}^{(n)}(x)\le\frac{4n\Gamma_d}{x(1-x)},\qquad
+ \Gamma_d=\frac{d-1}{(d-2)^2(d+1)}
+     +\frac{1-\sqrt{1-q^2}}{2}=O(d^{-2}).
+\]
+If a packet is always entered in the other order, exchange its labels
+in the construction and conjugate $z$. Classical choice of the first
+port can be recorded before entry. To use this order-specific purification
+for a data-dependent schedule, its environment flags may be rotated
+conditional on the recorded classical first-visit order, leaving the
+physical output unchanged. Each allowed deterministic branch then has the
+same bound. The control of a classical scheduling decision must remain
+classical in this argument. A coherent superposition of the two orders is
+the added resource of the switch experiment.
+
+Integrating the Bures line element along $0<x<1$ and taking endpoint
+limits gives a Bures angle at most $\pi\sqrt{n\Gamma_d}$. Endpoint
+trace distance consequently stays below any fixed target unless
+$n=\Omega(d^2)$. For interior $x$ the ordinary two-register routing
+experiment gives a binary control with bias $(2x-1)/d$ and Fisher
+information $4/[d^2-(2x-1)^2]$. Independent repetitions attain the
+stated scaling, including $O(d^2)$ specimens for the endpoint decision.
+
+\paragraph{Why a direct RLD bound loses this separation.}
+The interior adjoint multiplicity support is
+$\mathrm{span}\{u+iv,u-iv\}$. On this support
+$(W_+-W_-)W_x^+(W_+-W_-)=W_+/x+W_-/(1-x)$, using the inverse on
+the support. The normalized serial Bell-link deterministic tester
+$I_1\otimes P_{23}\otimes I_4$ obtains all its probability from this
+sector, since $\mathrm{Tr}(BA)=0$. Evaluating the RLD tensor therefore
+returns the entire classical sign information $1/[x(1-x)]$.

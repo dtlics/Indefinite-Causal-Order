@@ -1,0 +1,60 @@
+\section{Two scattering cells that share a fluctuating band}
+
+Consider \(d\) candidate pairs of bosonic modes \((a_j,b_j)\). Each specimen selects one pair \(J\) uniformly and holds it fixed during two device passages. In that pair, cells \(A,B\) apply
+\[
+ T_x=S_r e^{i\delta x N_{a,J}},\qquad
+ T_y=S_r e^{i\delta y N_{a,J}},\qquad
+ N_{a,J}=a_J^\dagger a_J .
+\]
+The incoming propagation phase is followed by the same Bogoliubov pair-production transformation \(S_r\), of calibrated mean gain occupation \(\bar n=\sinh^2r>0\). The remaining bands pass through unchanged. The reservoir selecting the two phases is classical and stable across the two alternative paths. It refreshes, along with \(J\), for the next specimen. The settings are either fair signs with \(\Pr(x,y)=(1+\theta xy)/4\) or jointly standard normal with correlation \(\theta\). Both individual devices have statistics independent of \(\theta\). Incoming flow or delay fluctuations can generate phases of this kind. The measurand is their correlation.
+
+\paragraph{One control bit.}
+Start with vacuum in every mode and the two passage orders in equal superposition. In either arm the first phase acts on vacuum. Immediately before the second phase the state is \(S_r|0,0\rangle\), and the final common squeezer cancels from the branch overlap. In the active signal mode the occupation \(M\) of this intermediate state has a geometric distribution of mean \(\bar n\). The control coherence at fixed settings is
+\[
+ \chi[\delta(y-x)]=\mathbb E_M e^{i\delta(y-x)M}
+     =\frac{1}{1+\bar n(1-e^{i\delta(y-x)})}.
+\]
+Thus for sign fluctuations the dark-port probability is
+\(p_-=(1-\theta)[1-\operatorname{Re}\chi(2\delta)]/4\).
+For Gaussian fluctuations the mean control \(X\) is
+\(\mathbb E_M e^{-\delta^2(1-\theta)M^2}\), a strictly increasing function of \(\theta\). Both quantities can distinguish two fixed interior correlations using \(O(1)\) specimens for fixed \(\bar n,\delta\), provided the chosen sign contrast is nonzero. Reading the control requires no mode sorting. The incident dose across all modes and both passages is \(D=2\bar n\) quanta per specimen, independent of \(d\). Equal-frequency spatial modes or a narrow fractional bandwidth make this a common energy comparison.
+
+\paragraph{Why an ordinary receiver needs to illuminate the band in advance.}
+The first call's phase is invisible whenever its signal mode is in vacuum. Even a receiver that learns \(J\) and the other phase immediately after this call must infer the first phase from the state it sent in. Write
+\(\kappa_\delta=\sup_{m\geq1}\sin^2(m\delta)/m\), which obeys \(\kappa_\delta\leq\min(1,|\delta|)\).
+A calculation with this strengthened receiver bounds the quantum Fisher information for \(N\) fresh sign pairs by
+\[
+ F_{\rm ord}^{(N)}(\theta)\leq
+ \frac{N}{1-\theta^2}\min\!\left\{1,\frac{4\kappa_\delta D}{d}\right\}.
+\]
+The proof allows quantum memories, entangled probes, interleaved specimens and collectively measured outputs, with total mean incident dose \(ND\). At two fixed interior Gaussian correlations the same dimension dependence holds. An ordinary protocol attains \(O(d)\) trials by seeding a candidate band and heralding that it was active. At fixed confidence the cost is therefore \(\Theta(d)\) ordinary specimens versus \(O(1)\) switched specimens in this one-passage-per-cell model.
+
+For \(\bar n=1/2,\ \delta=\pi/2,\ d=64\), and \(\theta=0\), the switch gives \(F_{\rm sw}=1/7\) per specimen. The ordinary upper bound is \(1/16\), a factor of at least \(16/7\) with just one incident quantum in total. A route-independent middle loss of power transmission \(\eta_a\) replaces \(\bar n\) in the control fringe by \(\eta_a\bar n\) for a vacuum bath. If leaks from the two routes occupy distinguishable vacuum ports, only the common no-loss component interferes. In that case the coherence is \(P_0\chi_{\bar n'}\), where
+\(P_0=[1+\bar n(1-\eta_a\eta_b)]^{-1}\) and \(\bar n'=P_0\bar n\eta_a\eta_b\).
+For 90\% transmission on each mode the same binary example gives \(F_{\rm sw}=0.07806\), above the lossless ordinary bound \(0.06250\). An orthogonal route record even on the no-loss component would erase that signal.
+
+\section{What changes when the partner is inaccessible}
+
+As a specific exterior-only model, let the active cell be the phase \(e^{i\delta xN_a}\) followed by a quantum-limited phase-insensitive amplifier of gain \(G=1+\bar n\). Each cell has a private vacuum idler which is discarded. Now the incident energy count is \(D=\bar n\). On vacuum, the exact switch coherence at fixed \(x,y\) is
+\[
+ C(x,y)=\frac{G^{-2}}{1-z(e^{i\delta y}+e^{-i\delta x})},\qquad
+ z=\frac{G-1}{G^{3/2}} .
+\]
+To obtain the expression, follow the two independent Kraus labels \(m,n\), the photons added by the two physical amplifiers. Their cross-order term is
+\(G^{-2}\binom{m+n}{m}z^{m+n}e^{i\delta(my-nx)}\).
+For Gaussian phases its expectation is a sum of positive terms proportional to
+\(\exp[-\delta^2(m^2+n^2-2\theta mn)/2]\). It is strictly increasing in \(\theta\). The same first-phase ordinary bound applies. A receiver can herald a correct band guess by projecting onto at least two outgoing photons after seeding it in a superposition of zero and one photon. Adjacent-number coherences survive this projection and contain the phase. This yields the same \(\Theta(d)\) ordinary versus \(O(1)\) switched scaling, including the Gaussian case.
+
+For \(G=7/4,\ \delta=\pi/9\), the real sign fringes for equal and opposite settings are \(0.83483\) and \(0.63196\). At \(\theta=0\) this gives \(F_{\rm sw}=0.022263\). Here \(\kappa_\delta=1/4\), attained at \(m=3\), and the ordinary bound is \(0.75/d\). At \(d=64\) the ratio is at least \(1.90\) at \(0.75\) incident quanta. The two-output and exterior-only calculations grant different physical access to the partner, hence their dose and interference formulas differ.
+
+\clearpage
+\paragraph{What a sonic horizon actually supplies.}
+The 2019 Bose--Einstein condensate experiment measured a joint density-correlation spectrum of outgoing phonons and partners across a sonic horizon. It reported thermality at the temperature associated with the flow's surface gravity in the measured regime. Laboratory imaging can reach both spatial regions. Upstream phonon transport through the supersonic region, coherent reversal of scattering order and access to a second independently routable horizon are separate physical capabilities. The hydrodynamic horizon constrains phonons in the fluid, while a gravitational event horizon constrains causal access to spacetime events. Real dispersive condensates can involve extra scattering channels, stimulation and greybody factors. An exterior signal port must be characterized before replacing it by the quantum-limited amplifier above. \href{https://doi.org/10.1038/s41586-019-1241-0}{Mu\~noz de Nova et al.},
+\href{https://arxiv.org/abs/1110.4464}{Larr\'e et al.}
+
+For an ideal thermal emission bin, ordinary counting of either member of a squeezed pair already attains the pair's full information \(F_r=4\) for estimating \(r>0\). Two identical lossless squeezers commute and both orders give \(S_{2r}\). More generally, if a source supplies only emitted states, any switched pair of state-preparation channels can be simulated with two ordinary samples and controlled swaps. To discriminate spontaneous pair emission from classically correlated coherent radiation with the same thermal marginals requires observing correlations or another difference in their states. In the pure two-mode model matched EPR quadratures have variance \(e^{-2r}/2\), while an explicit classical coherent mixture has variance \(1/2\). The paired-cell experiment above measures propagation-phase noise, and its control signal alone does not certify spontaneous quantum emission. \href{https://doi.org/10.1103/PhysRevD.92.024043}{Density-correlation criterion}.
+
+In a static gravitational potential an ordinary two-region matter-wave interferometer directly reads the tidal phase \(mT b\ell\,\Gamma/\hbar\) for constant potential Hessian \(\Gamma\), region separation \(b\), packet separation \(\ell\), and exposure \(T\) in each region. Existing atom interferometers have measured such tidal effects. \href{https://doi.org/10.1103/PhysRevLett.118.183602}{Asenbaum et al.}
+
+\paragraph{Experimental assumption to test first.}
+Both cells must couple to the same freshly selected band before a reference or pilot reveals it, with their phase preceding the gain and one indivisible passage through each. A pilot gain pulse on vacuum in the still-active band announces \(J\) with probability \(\bar n/(1+\bar n)\) on a nonzero count. If such a precursor is available before both unknown phases, ordinary receivers can address that band and the dimension-dependent conclusion no longer follows. A naturally broadband thermal spectrum or a stable band learned from earlier emissions is a different sensing experiment. Cell gain, pump coherence, transport time, specimen renewal rate and control visibility enter any comparison of elapsed time.

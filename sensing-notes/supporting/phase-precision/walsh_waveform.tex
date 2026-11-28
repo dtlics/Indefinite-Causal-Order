@@ -1,0 +1,45 @@
+\section{Weak signed Walsh waveforms}
+For a common amplitude sign $b=\pm1$, let independent kicks at time
+$t$ have mean sign $b a s_\nu(t)$ with $0<a\le1/2$. The possible
+$s_\nu$ are $M$ known, orthogonal Walsh sign patterns over one full
+period of $M$ bins. In the announced-pattern problem, interpolate
+$b$ by $\theta\in[-1,1]$, so $x_t=(1+\theta a s_\nu(t))/2$.
+Every mixture is interior. The purification calculation sums the
+diagonal costs with factor $a^2/4$ and annihilates the cross terms,
+giving $F^{\rm ord}_{N,\theta}=O(Na^2/d^2)$, uniformly in the
+announced signs. Thus an ordinary sensor needs $\Omega(d^2/a^2)$
+specimens at fixed error even with the pattern disclosed. The
+ordinary fringe measurement with a matched sign decoder attains
+$O(d^2/a^2)$ in the disclosed problem.
+
+More explicitly, the mixed-packet bound with constant $\Gamma_d$
+gives $F^{\rm ord}_{N,\theta}\le4N\Gamma_d a^2/(1-\theta^2 a^2)$.
+The Bures angle between $b=-1$ and $b=1$ is at most
+$\int_{-1}^1 \sqrt{F^{\rm ord}_{N,\theta}}\,d\theta/2
+=2\sqrt{N\Gamma_d}\arcsin a$ when the integrand is replaced by this
+upper bound. Equal-prior success $2/3$ requires trace distance at
+least $1/3$, hence an angle at least $\arcsin(1/3)$. The necessary
+number of ordinary specimens is therefore at least
+\[
+ \left\lceil\frac{\arcsin(1/3)^2}
+                    {4\Gamma_d\,\arcsin(a)^2}\right\rceil.
+\]
+At $d=64$ and $a=1/8$ this is 7289 specimens. Switch majority
+readout for a disclosed waveform reaches the same success criterion
+with 13 ideal specimens, or 15 under the visibility model $v=0.90$.
+
+With switch visibility $v>0$ independent of $t$, the observed
+$Y_t\in\{-1,1\}$ have mean $v b a s_\nu(t)$. For each candidate
+form $N^{-1}\sum_t s_\mu(t)Y_t$ over complete periods. Select the
+largest absolute value and its sign. The matched mean is $vba$ and
+all others average to zero. Hoeffding's bound and a union bound give
+error at most $\eta$ for
+\[
+ N=M\left\lceil\frac{8\log(2M/\eta)}{M v^2 a^2}\right\rceil .
+\]
+This last comparison gives a switched upper bound for a hidden
+pattern and an ordinary lower bound already for a known pattern.
+It does not establish the optimum dependence on $M$. The comparison
+requires stable common kick statistics, one visit per port, and a
+fresh independent frame at each specimen.
+

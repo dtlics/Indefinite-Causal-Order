@@ -1,0 +1,65 @@
+\section{Fresh pairs and spatial correlation length}
+\label{sec:fresh-pairs}
+
+Consider two locations separated by a distance $L$. In one realization, each
+location supplies one use of an unread rank-one projective measurement in
+$\mathbb C^d$. Write $\Delta_U(X)=\sum_i P_i^U X P_i^U$, with
+$P_i^U=U|i\rangle\langle i|U^\dagger$. Model the two frames by drawing one
+Haar frame $U$ and, with probability $r$, setting $V=U$. Otherwise draw $V$
+independently from Haar measure. A new pair has independent disorder. A
+spatial Poisson reset process with mean reset spacing $\ell$ gives
+$r=\exp(-L/\ell)$, since a single reset makes the second frame independent.
+The parameter is therefore the survival probability of the local measurement
+frame at separation $L$. Other microscopic laws with the same two-channel
+moment give the same experiment at this separation.
+
+\paragraph{A tight scaling at fixed precision.}
+For $d\ge4$, two fixed values $r_0,r_1$ separated by a constant, and
+fixed error below $1/2$, ordinary strategies require $\Theta(d)$ independent
+pairs and a switch needs $\Theta(1)$. Each strategy receives one contact per
+location per pair. Ordinary strategies may interleave independent pairs,
+use entangled probes, adapt by classical feedforward, and retain quantum
+memory of any size. The switched device supplies the standard channel
+switch \emph{conditional on the two sampled frames}. The Kraus records of
+each named location are paired across the two paths. The frames themselves,
+measurement outcomes and implementation ports are private.
+
+In the rank-one case the switch control on input $I/d$ measures the fourth
+moment $v(U,V)=d^{-1}\sum_{ij}|\langle u_i|v_j\rangle|^4$, as in
+\href{https://doi.org/10.1103/PhysRevLett.130.170201}{Gao et al.}
+The mean for independent complex Haar frames is $2/(d+1)$, since the
+fourth moment of one entry is $2/[d(d+1)]$. A control-minus outcome has
+probability
+\begin{equation}
+ p_{\rm sw}(r)=\frac{d-1}{2(d+1)}(1-r).
+ \label{eq:fresh-switch}
+\end{equation}
+Repeated control measurements therefore need
+$O(\log(1/\delta)/|r_1-r_0|^2)$ pairs for error $\delta$, uniformly in $d$.
+The result below bounds ordinary access to the same pair.
+
+
+\paragraph{Why the ordinary experiment takes longer.}
+One can send half a maximally entangled state through both regions and count
+returns to the original Bell state. The probability is
+$[2+r(d-1)]/[d(d+1)]$. At fixed interior $r$, only a fraction of order
+$1/d$ of the trials return. Counting those events requires $O(d)$
+specimens at fixed resolution.
+
+The converse must cover every ordinary experiment, including schemes
+that could look for a different and more frequent outcome. Let $H$ and
+$J$ be the shared-frame and independent-frame endpoints. For any
+ordinary two-slot strategy the maximum difference in its acceptance
+probability between the two endpoints is at most
+\[
+ \beta_d=\frac{5d^2+9d+2}{2d(d+2)(d+3)}<\frac{5}{2d}.
+\]
+With $n$ independent specimens, replacing one specimen at a time bounds
+the total difference by $n|r_1-r_0|\beta_d$, including for interleaved
+visits and stored quantum states. Appendix~\ref{sec:pair-proof} proves
+the one-pair inequality and the matching ordinary upper bound.
+The information advantage is already visible with a finite decision.
+At $d=16$, equal priors on $r=0.2,0.8$ and 90\% switch visibility,
+the control identifies the correct persistence with probability
+61.91\%. Every ideal ordinary one-pair strategy succeeds with probability
+at most 53.91\%. These probabilities assume equal detection throughput.

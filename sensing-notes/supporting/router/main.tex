@@ -1,0 +1,317 @@
+\documentclass[11pt]{article}
+\input{style}
+\title{\textbf{A passive optical model for sensing with a quantum switch}\\[2pt]
+\large Differential phase, fluctuating correlations, and an ordinary receiver that can try again}
+\author{Quantum-switch sensing project}
+\date{November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A single photon enters a known mode. Each of two devices exchanges
+that mode with the same hidden side mode and applies the sample phase
+to light entering on the side. The two possible orders return the
+photon to the known mode with the relative phase of the two samples.
+The signal can vary continuously, and the common phase and mode may
+change arbitrarily between switched samples. For independent, uniformly
+hidden choices among \(d\) side modes, distinguishing two constant
+differential phases at chord distance \(s\) costs \(\Theta(1/s)\)
+switched pairs versus \(\Theta(d/s)\) ordinary pairs. We give both the
+ordinary converse and a matching circuit that flags a successful phase
+query and preserves its logical input when it fails. For fluctuating
+phases, a one-pair switch measures their mutual coherence.
+At \(d=256\), five switched pairs with visibility 0.8 suffice
+for an 80-percent-success correlation test. An ideal ordinary
+receiver requires at least 103. All conversions in the basic model
+preserve photon number.
+\end{abstract}
+
+\section{Two single-pass devices}
+Use a known input mode \(|0\rangle\) and \(d\) side modes
+\(|1\rangle,\ldots,|d\rangle\). A specimen draws \(J\) with
+probabilities \(\pi_j\), independently of preceding specimens. Both
+devices in that specimen share \(J\). Let \(S_J\) exchange \(0,J\)
+and fix other modes. The two forward transformations are
+\[
+     T_x=S_J\exp(ix|J\rangle\langle J|),\qquad
+     T_y=S_J\exp(iy|J\rangle\langle J|).
+\]
+These are ordinary one-photon mode transformations. In a set of
+degenerate spatial modes, even the photon energy is unchanged.
+The device phases apply on \emph{entry} through the side mode.
+An incident hub photon is routed to \(J\) without picking up that
+phase. A photon arriving through \(J\) picks up the phase before it
+is routed back to the hub. These two directions through the internal
+mode exchange must be distinguished from backward propagation through
+the entire physical apparatus.
+
+The comparison allows one forward encounter per device before the
+specimen expires. The receiver has arbitrary quantum memory, local
+operations, interferometers, and ancillary systems. Both possible
+orders must see the same \(J,x,y\). For the basic comparison each
+encounter carries one probe photon; the phase converse also admits
+a total mean photon-dose bound. The receiver cannot interrogate the
+sample layer and mode converter as independent devices. The parameter
+enters through the phases \(x,y\), never through the program selecting
+the hidden side mode.
+
+With the input in the hub,
+\[
+   T_yT_x|0\rangle=e^{iy}|0\rangle,\qquad
+   T_xT_y|0\rangle=e^{ix}|0\rangle .
+\]
+Consequently the switched order qubit receives the relative phase
+\(y-x\), up to choice of control convention, and the photon returns
+to the hub for every realization. The identity holds when the
+order bit is entangled with a sensing algorithm. The device
+already supplies a coherent scalar gate for a continuous field
+parameter. Its two unitaries need only agree up to a phase
+\emph{on the hub input}; they need not commute projectively on the
+entire mode space. This avoids the finite-dimensional determinant
+restriction on scalar commutator phases.
+
+\section{A constant differential phase}
+Let \(x=\alpha,\ y=\alpha+\theta\pmod{2\pi}\), where
+\(\alpha\) is uniform and independently refreshed with each specimen.
+Either individual port has the same distribution at every \(\theta\).
+The switch acquires \(\theta\) on every pair. For two announced
+hypotheses of shorter angular separation \(\Delta\in(0,\pi]\),
+let \(s=2\sin(\Delta/2)\). Accumulation on a control for
+\(O(1/s)\) pairs attains constant distinguishing bias, and a
+single-gate trace-distance hybrid proves the same order is necessary
+for the raw hub-input phase interface.
+
+\paragraph{Ordinary converse.}
+Give an ordinary receiver the value of \(J\) and the phase of the
+second device \emph{immediately after the first input has entered}.
+The second operation can now be simulated for free. In this stronger
+experiment the first transformation, after known corrections using
+the revealed information, realizes \(e^{\pm i\theta P_J}\) on its
+original probe, \(P_j=|j\rangle\langle j|\). Indeed the revealed
+phase can be sampled uniformly before generating the first one. The
+sign depends on which named device was chosen first. The reveal is
+performed as a classical record. A purification stores a separate
+copy of the same record in the environment. For the two hypotheses
+the single-step Stinespring isometries then satisfy
+\[
+ V_0^\dagger V_1=I+(e^{\pm i\Delta}-1)\sum_j\pi_jP_j,\qquad
+ \big\|V_0^\dagger V_1-I\big\|_\infty=s\,\pi_{\max}.
+\]
+The initial states under the two hypotheses coincide. A known
+intermediate isometry preserves their overlap, and a fresh first
+visit changes it by at most \(s\pi_{\max}\). Adaptive first-port
+choices can be recorded in orthogonal classical branches, in each
+of which the same norm bound holds. Interleaving the later visits
+does not change the argument because those visits are now known.
+After \(N\) fresh pairs, the output trace distance is at most
+\[
+   \sqrt{1-\max(0,1-Ns\pi_{\max})^2}.
+\]
+Thus error at most \(\epsilon<1/2\) with equal priors requires
+\[
+   N\ \geq\ \frac{1-2\sqrt{\epsilon(1-\epsilon)}}{s\,\pi_{\max}} .
+   \tag{1}
+\]
+For multiphoton probes, the generator on side \(j\) is \(n_j\)
+and \(|e^{im\Delta}-1|\leq m s\) for integer \(m\).
+Applying Cauchy--Schwarz to the two hypothesis states at each
+step and summing replaces \(N\) in the overlap bound by
+\(\sqrt{E_0E_1}\), where \(E_h\) is the total expected
+\emph{side-mode photon dose on first visits} under hypothesis \(h\).
+A total incident dose upper bound also upper-bounds \(E_h\).
+
+\paragraph{An ordinary circuit that preserves a failed query.}
+Fix a most probable mode \(k\), and let \(b\) be a coherent logical
+bit. When \(b=0\) send hub \(0\) through the first device \(T_x\).
+When \(b=1\) send \(k\). Measure one joint yes/no flag: success means
+that the first output is \(k\) when \(b=0\), or \(0\) when \(b=1\).
+The flag equals \(1_{\{J=k\}}\) on both branches, so it reveals
+no logical information. On success, send that output into \(T_y\).
+The two outputs are \(e^{iy}|0\rangle\) and \(e^{ix}|k\rangle\).
+Erase the known mode label with a controlled permutation.
+
+On failure, branch \(b=0\) has an unknown photon mode \(J\), and
+branch \(b=1\) has known mode \(k\). For branch zero, store \(J\)
+and send a local \(k\) through \(T_y\); it stays \(k\). For branch
+one, store \(k\) and send a hub photon through \(T_y\); it becomes
+\(J\). A conditional swap leaves the same register ordering
+\((k,J)\) at the end of both branches. Neither branch accrued a
+phase. Local buffers can implement the permutation with one photon
+incident on each device. Thus failure is the identity channel on
+the logical input even when it is entangled with a reference.
+The success probability is \(\pi_{\max}\), and success supplies
+the desired phase up to the known control convention. Waiting for
+\(O(1/s)\) successes at fixed confidence takes
+\(O(1/(\pi_{\max}s))\) independent specimens, matching (1).
+This repeat strategy requires a constant or reproducibly replayed
+differential phase. Skipping a sample of an unrepeated transient
+would lose information about that time.
+
+For \(d=64\) uniform side modes and \(\Delta=\pi/32\), 32 ideal
+switched pairs discriminate the phases with certainty. At error
+\(\epsilon=0.1\), (1) requires at least 261 ordinary pairs. Each
+pair is two device encounters in either implementation. These
+figures do not include wall-clock cost of reprogramming or routing.
+
+\section{A fluctuating cross correlation}
+Set \(x=\delta X,\ y=\delta Y\), with fair binary signs
+\(\Pr(X,Y)=(1+\theta XY)/4\), independently drawn between specimens.
+The source parameter \(\theta=\mathbb E[XY]\) is now a correlation,
+not a deterministic phase. The complex switched fringe is
+\(\mathbb E e^{i\delta(Y-X)}\). At \(\delta=\pi/2\) the switched
+output measures \(XY\) exactly. Its Fisher information is
+\(1/(1-\theta^2)\). With independent calibrated order visibility
+\(v\), the measured binary variable has mean \(v\theta\), with
+information \(v^2/(1-v^2\theta^2)\). Each measurement is complete
+after a single pair. No long coherence time is required.
+
+For uniform \(J\), a one-photon ordinary receiver has information
+at most \(4N/[d(1-\theta^2)]\). To see this, grant the second sign
+and \(J\) after the first input. Conditional on the second sign
+\(y'=\pm1\), the first sign has mean \(\theta y'\).
+Write \(C_j=\cos(\delta P_j)\), \(H_j=\sin(\delta P_j)\). One
+purification uses operators \(C_j+i y'\theta H_j\) and
+\(\sqrt{1-\theta^2}\,H_j\), with classical flags \(j,y'\).
+Known final permutations can be removed. The first-derivative
+overlap vanishes after averaging \(y'\), and the derivative norm
+operator is \(\sum_j\pi_jH_j^2/(1-\theta^2)\). The usual
+purification derivative bound gives the stated limit, even with
+interleaved visits and coherent memory, because cross terms between
+fresh first visits vanish. A fixed guess with the flag above attains
+an ordinary information rate of \(1/[d(1-\theta^2)]\) at
+\(\delta=\pi/2\). This proves the dimension scaling on both sides.
+
+For an explicit decision, take \(\theta=\pm 1/2\), \(v=0.8\),
+and uniform \(d=256\). An odd number of independent switched
+parity measurements followed by majority is a natural receiver.
+Five suffice, with success \(0.83692\) under each hypothesis
+(already one suffices for the weaker \(2/3\) target).
+For ordinary receivers a stronger endpoint overlap bound follows
+from the two conditional purifications just constructed. At these
+two hypotheses their one-step overlap is the identity minus
+\((1/2)\sum_j\pi_jH_j^2\). At success \(0.8\) the trace distance
+must exceed or equal \(0.6\); hence the global overlap cannot
+exceed \(0.8\). At least \(\lceil0.4d\rceil=103\) ordinary
+pairs are required. Both strategies are charged the same
+one-photon budget at each visit. For \(v=0.8\) the switched
+majority example uses five pairs at this confidence.
+
+A smaller experiment can test perfectly correlated against perfectly
+anticorrelated signs, \(\theta=1\) versus \(-1\), using one pair.
+The endpoint overlap for the revealed-sign purification is now
+\(I-2\sum_j\pi_jH_j^2\). At \(d=8\) and \(\delta=\pi/2\), the
+balanced success probability of any ordinary one-photon receiver
+is at most \(1/2+\sqrt{7}/8=0.83072\). A switch with measured
+visibility \(v=0.70\) has success \(0.85\). The device has nine
+optical modes including the hub. The small numerical margin
+makes a measured visibility and a fair loss policy important.
+
+\section{What a laboratory comparison has to measure}
+\paragraph{Phase placement.}
+Suppose fraction \(f\) of the phase is seen by a photon entering
+on the hub and fraction \(1-f\) by a photon entering on the
+selected side. For complete exchange the switched differential
+phase is reduced by \(1-2f\). At \(f=1/2\) it vanishes. An
+ordinary two-probe test prepares each photon in an equal
+superposition of the hub and a known inert rail. After one
+encounter per device, project the two probes onto their
+antisymmetric subspace. For the binary-sign model the click
+probability is
+\[
+   \frac{(1-\theta)[1-\cos(2f\delta)]}{8},
+\]
+independent of \(d\). A fixed nonzero entry-phase response can
+therefore remove the asymptotic mode-count advantage. With hard
+one-photon visits the same purification argument bounds ordinary
+information by
+\[
+ \frac{4N}{1-\theta^2}
+ \max\!\left\{\sin^2(f\delta),\frac{\sin^2((1-f)\delta)}{d}\right\}.
+\]
+This quantifies the tolerance to a small fraction of phase acting
+on the hub. A mean photon constraint alone permits rare bright
+pulses and gives a different tolerance.
+At \(d=64,\ f=0.1,\ \delta=\pi/2,\ \theta=0\), the ideal
+switch retains Fisher information \(0.825665\), and the ideal
+one-photon ordinary upper bound is \(0.097887\).
+
+\paragraph{Conversion and pilot information.}
+If the two cells have the same imperfect number-preserving
+converter \(C\), with side-transfer probability \(p\) from the hub,
+the fringe is exactly \(1-p+p e^{i(y-x)}\). In fact the final
+common converter cancels in the inner product of the two outputs.
+The sign-correlation information at \(\theta=0,\delta=\pi/2\) is
+\(p/(2-p)\), before external control dephasing or loss. If \(J\)
+is disclosed before the first contact, the ordinary circuit
+succeeds on every trial for a perfect exchange. A readable pump,
+calibration tone, stable active mode across specimens or fast
+extra contact can supply that disclosure. An independently
+refreshed mode at \emph{each contact}, instead of a shared mode
+within a pair, changes the switched interference as well.
+
+\paragraph{Reversal, resources and a pilot design.}
+For a reciprocal component, backward passage can implement the
+transpose of its forward transfer matrix in paired mode bases.
+In this model \(T_x^{\mathsf T}\) puts the phase on light entering
+through the hub. Directional access must therefore be included in
+the ordinary benchmark when the apparatus permits it. In particular
+two independent reverse-addressed cells can reveal the correlation
+through ordinary two-probe interference. A reciprocal conversion
+whose unknown pump phase enters as opposite forward and backward
+mode-conversion phases already admits ordinary differential
+interferometry. It supplies a different phase placement.
+
+This issue also applies to the switch itself. If one interferometer
+arm uses \(T_yT_x\) and a counterpropagating arm uses
+\(T_x^{\mathsf T}T_y^{\mathsf T}\), both return the hub photon
+with phase \(y\). One must route both arms through the designated
+forward input of each cell. If a physical implementation opens each
+device at multiple time bins, measure how many independent ordinary
+probes can use those openings in one specimen.
+
+\clearpage
+A modest prototype could use degenerate spatial rails, two
+mode exchanges programmed with a hidden shared index, and a
+physically driven phase shifter placed before each exchange.
+Calibrate both entry phases, the full mode transfer, coherent
+order and any returns visible to a conventional receiver.
+Carry an additional inaccessible random common phase only if the
+physical nuisance being emulated actually has that property.
+Then compare the switch with the flagged ordinary receiver on
+held-out phase settings and charge all source photons, losses,
+pilot light, storage and time windows. Optical frequency-bin
+beam splitters, arbitrary two-bin rotations and coherently
+routed quantum switches have each been demonstrated. Those
+component results do not supply a naturally hidden shared mode
+or establish the predicted net advantage. Equal-frequency
+spatial rails avoid charging a frequency-conversion pump as
+signal energy. An inelastic Raman realization must additionally
+account for the material excitation and any which-order record.
+\href{https://arxiv.org/abs/1712.03992}{Lu et al., frequency beam splitters};
+\href{https://arxiv.org/abs/2008.07444}{arbitrary two-bin rotations};
+\href{https://doi.org/10.1103/PRXQuantum.5.010325}{time-bin switch};
+\href{https://arxiv.org/abs/2007.06996}{reciprocal propagation}.
+
+For the single-port fringe, classical coherent light in an
+interferometer traversing both orders produces the same normalized
+field interference. Photon counting, total launched energy and
+the independent-access opportunities determine its actual
+precision. This example establishes the value of coherent routing
+against a fixed-order receiver. Showing that a nonclassical source
+is required would be a different claim.
+
+\paragraph{Relation to computational sensing.}
+Every chronological switched pair can receive a bit computed by
+an external quantum algorithm and return it coherently after
+modulation by the physical differential phase. This is the
+interface needed for the previously derived Walsh receiver,
+including simultaneous filtering of a time series. It requires
+no ordered port relation on unused modes. At fixed order noise,
+the correlation variant instead obtains one noisy observation of
+\(\theta_t\) per pair and can fit a smooth time profile by ordinary
+statistical regression. The physical access advantage can survive
+when every measurement is completed within a pair. Distillation
+of a general algorithmic oracle with a threshold for different
+fault models is a separate result.
+\href{https://arxiv.org/abs/2611.21560}{Task-based quantum spectroscopy};
+\href{https://arxiv.org/abs/2609.31596}{oracle distillation}.
+\end{document}

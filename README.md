@@ -1,5 +1,9 @@
 # Infinite or indefinite: the query cost of simulating the quantum switch
 
+## Quantum sensing
+
+This branch collects theoretical applications of the quantum switch to magnetic spectroscopy, spatial sensing and laboratory analogues. The [research summary](sensing-notes/research-summary.md) gives the strongest quantitative comparisons and their experimental assumptions. The [notebook](sensing-notes/README.md) links to the full derivations, ordinary-receiver counterexamples and [reproducible checks](sensing-notes/checks/README.md).
+
 Lean 4 formalization and exact certificates for the paper
 
 > Dantong Li, *Infinite or indefinite: the query cost of simulating the quantum switch*,

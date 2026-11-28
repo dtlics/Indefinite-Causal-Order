@@ -1,0 +1,20 @@
+\section{Sensing the directional concentration of magnetic noise with \(A,A\)}
+
+Consider two independent exposures to the same distribution of short, sign-symmetric magnetic pulses in the body frame of a small source. A pulse with field \(B\) generates \(\exp[-i\gamma\tau B\cdot\sigma/2]\). Write \(b=B/|B|\), \(w=\sin^2(\gamma\tau |B|/2)\), \(q=\mathbb E w\), and \(M=\mathbb E[wbb^{\mathsf T}]/q\). Averaging the pulse and its negative gives the channel
+\[
+A(\rho)=(1-q)\rho+q\sum_{ij}M_{ij}\sigma_i\rho\sigma_j .
+\]
+For fixed pulse magnitude \(M=\mathbb E[BB^{\mathsf T}]/\mathbb E|B|^2\) exactly. The same covariance interpretation holds to leading order for weak pulses. For a general amplitude distribution \(M\) has the displayed sine-squared weighting. Nanoscale magnetic-noise measurements already use ordinary relaxometry and dephasing to characterize fluctuations. Multiaxis noise spectroscopy can recover cross-axis correlations using calibrated control. These are relevant experimental baselines. \href{https://doi.org/10.1021/acs.nanolett.5b00679}{Magnetite nanoparticle relaxometry}; \href{https://doi.org/10.1103/PhysRevA.100.042334}{multiaxis noise spectroscopy}.
+
+\paragraph{An identifiable invariant of two genuinely identical boxes.}
+The source orientation is held across the two calls and is independently redrawn from Haar measure before each pair. Conditional on its orientation the underlying pulse draws are independent. Their squared directional overlap averages to \(\operatorname{Tr}M^2\) under the kick-weighted law. The Haar-twirled two-slot Choi matrix is therefore exactly the dephaser alignment family with \(t=1-\operatorname{Tr}M^2\) and equal kick weights \(q\): the scalar, antisymmetric and symmetric-traceless parts of two axial Pauli vectors have weights \((1-t)/3,t/2,(4-t)/6\). This equality transfers the full ordered-tester bound. An ordinary Bell probe followed by an eigenframe-resolved readout can do substantially better if the frame is reusable.
+
+For the switch, a Bell probe and order control distinguish the three classes with probabilities \((1-q)^2+q^2(1-t),\,2q(1-q),\,q^2t\). The middle class estimates the unknown strength on the weak branch \(q<1/2\). The joint measurement's effective information about \(t\), after fitting \(q\), is
+\[
+F_{t\mid q}=\frac{q^2}{t+t^2 q(2-3q)/(1-2q)^2}.
+\]
+At \(q_0=1/20,\ t_0=1/4\), this gives \(324/33325\) per pair. The rational certificate \texttt{verify\_weak\_noise.py} bounds ideal ordered information by \(937219/125000000\) even with \(q\) supplied. Positivity \(J(q,t)\succeq(q/q_0)^2(t/t_0)J(q_0,t_0)\) gives a ratio of at least \(1.2967\) for every \(0<q\le q_0,\ 0<t\le t_0\). Separate checks give \(1.2485\) for \(q\le0.10\) and \(1.1102\) for \(q\le0.20\) on the same anisotropy range. The exact zero partial trace of the derivative gauge allows coherent memory across consecutively supplied fresh pairs of predetermined slot order. The absolute information per pair falls as \(q^2\) for fixed \(t\).
+
+At the \(q=0.05,\ t=0.25\) operating point the minus port clicks once per 1600 pairs on average. Ideal asymptotic standard deviation \(0.05\) in \(t\) requires about 41,142 pairs against at least 53,349 ordered. Independent symmetric control errors, a perfect Bell classifier, known visibility, and equal throughput give a required visibility above \(0.99615\) to beat the ideal ordered upper bound. These assumptions can be tested directly in a noise emulator.
+
+Two fresh-frame uses identify a measure of directional concentration. For example, tensors with eigenvalues \((1/2,1/2,0)\) and \((2/3,1/6,1/6)\) have the same \(\operatorname{Tr}M^2\) and therefore identical pair data for any receiver. If three exposures can share a frame, an ordinary receiver can retain three Pauli Choi states and project onto their totally antisymmetric subspace. The unconditional probability \(q^3\det M\) adds the invariant needed to recover all three unordered eigenvalues. A switching experiment needs two coherently routable noise regions or emulated channels. A spin in a naturally evolving field only visits successive times chronologically.

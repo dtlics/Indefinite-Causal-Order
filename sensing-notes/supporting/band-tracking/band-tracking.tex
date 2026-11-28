@@ -1,0 +1,199 @@
+\section{Tracking a persistent scattering band}
+
+A two-output specimen contains the cells
+$S_r e^{i\delta x N_{a,J_t}}$ and $S_r e^{i\delta y N_{a,J_t}}$ on
+one active mode pair among $d$. Within each specimen
+$\Pr_\theta(x,y)=(1+\theta xy)/4$ for $x,y=\pm1$. New settings are
+independent between specimens, including when their band persists.
+The first band is uniform. Subsequent bands copy the preceding one with
+probability $a$, and otherwise are uniformly redrawn. A pilot
+independently announces the actual current band before either phase
+with probability $l$, yielding a flagged erasure otherwise. First
+visits to new specimens are chronological. Finishing an earlier
+specimen may be interleaved with later calls. All comparisons grant
+arbitrary quantum memory and charge total mean incoming quanta to both
+cells. This model excludes access to future band labels before the
+current first contact.
+
+\paragraph{All-memory converse with a mean dose budget.}
+Let $D$ be the total available mean incident dose divided by $N$,
+$\kappa=\sup_{m\geq1}\sin^2(m\delta)/m$, and write
+\[
+ M(b)=\min(l,b)+a\min(1-l,x)+(1-a)\min(1-l,x/d),
+ \qquad x=(b-l)_+ .
+\]
+Then the ordinary quantum Fisher information is bounded by
+\[
+ F_N^{\rm ord}(\theta)\leq \frac{N}{1-\theta^2}M(4\kappa D).
+ \tag{T1}
+\]
+To prove it, strengthen the receiver by revealing the current band,
+the other cell's sign, and the copy-versus-redraw coin immediately
+after the current first input has entered. All remaining operations
+on this specimen can be simulated with known settings. Condition on
+the previous revealed band and the pilot. Conditional on the other
+sign $y$, write the two Kraus operators of the first phase as
+\[
+ K_0=\cos(\delta N_{a,j})+iy\theta\sin(\delta N_{a,j}),\qquad
+ K_1=i\sqrt{1-\theta^2}\sin(\delta N_{a,j}).
+\]
+Averaging over the fresh fair $y$ gives
+$\operatorname{E}_y\sum K_i^\dagger\dot K_i=0$.
+The resulting dilation has
+$\operatorname{E}_y\sum\dot K_i^\dagger\dot K_i
+=\sin^2(\delta N_{a,j})/(1-\theta^2)$.
+Alternatively, record the first sign using amplitudes equal to the
+square roots of its conditional distribution. This dilation has the
+same zero first-derivative contraction and per-visit FI cap
+$1/(1-\theta^2)$. Zero contraction makes cross terms between
+distinct visits vanish even with feedback on previous public records.
+The choice between these dilations can be made separately for the
+three classical classes. In a no-pilot redraw the expected input
+occupation of the active band is at most total input occupation
+divided by $d$. In a no-pilot copy, the known prior band may receive all
+input energy. This separation is valid because the copy coin is
+revealed after commitment to that input.
+
+Measure dose in units $4\kappa$ and divide by $N$. Allocate $z$ units
+to pilot-positive visits and $b-z$ to other visits. The resulting
+bound on $(1-\theta^2)F/N$ is
+\[
+ \min(l,z)+a\min(1-l,b-z)+(1-a)\min(1-l,(b-z)/d).
+\]
+The independent copy coin splits the unflagged input energy in those
+same proportions. The expression is maximized by filling the pilot
+class first, proving (T1). The first visit can be included by granting
+a fictitious preceding band that generates $J_1$ by the same rule.
+If the stronger dose bound $D$ holds conditionally after every prior
+record including the current pilot result, one may instead use
+\[
+ [l+(1-l)a]\min(1,b)+(1-l)(1-a)\min(1,b/d).
+\]
+An unconditional per-specimen mean cap does permit concentrating dose
+on pilot-positive visits. With only that cap it is incorrect to
+assign the same unconditional dose to each pilot class separately.
+
+\paragraph{Two-point bound using only the endpoint dose promises.}
+At $\theta_0,\theta_1$ define
+\[
+ h=\tfrac12\big[\sqrt{(1+\theta_0)(1+\theta_1)}
+                  +\sqrt{(1-\theta_0)(1-\theta_1)}\big].
+\]
+The sign-recording dilation has overlap $hI$. The displayed
+vacuum-sensitive Kraus dilation has averaged overlap
+$I-2(1-h^2)\sin^2(\delta N_{a,j})$. Consequently the trace distance
+of any ordinary output pair obeys
+\[
+ \mathrm{TD}\leq\sqrt{1-
+ \big[1-N(1-h)M(2(1+h)\kappa D)\big]_+^2}.
+ \tag{T2}
+\]
+Indeed, purify the tester and induct over chronological first visits.
+Inside a flagged class the change in the global overlap is a matrix
+element of its positive overlap deficit between the two endpoint
+input purifications. By Cauchy--Schwarz, its modulus is at most the
+geometric mean of its two diagonal expectations, hence at most their
+arithmetic mean. For each class choose the smaller total over all
+visits of the sign-recording and vacuum-sensitive bounds. The former
+costs $1-h$ times its expected count, and the latter costs
+$2(1-h^2)\kappa$ times the mean of the two endpoint hit doses. The
+copy coin is independent of committed inputs and a fresh uniform
+redraw introduces $1/d$. Optimizing over pilot-class dose gives (T2)
+by the same allocation as in (T1). Controlled classes on the previous
+band and current pilot are orthogonal classical records, as are
+the hidden copy and redraw flags in the purification. Thus arbitrary
+correlated quantum state preparations do not require factorization
+of endpoint inputs. Only the two endpoint means need be at most $ND$.
+
+\paragraph{Finite comparison.}
+At $\bar n=\sinh^2r=1/2$, $\delta=\pi/2$, the switch vacuum experiment
+costs $D=1$ and its dark probability is $(1-\theta)/8$, independent
+of the band process and pilot. For $\theta_0=-1/2,\theta_1=1/2$,
+declare the former on any dark click in six specimens. Its conditional
+successes are $1-(13/16)^6=0.71230$ and $(15/16)^6=0.67893$.
+For $d=256$ and $a=l=0.01$, $h=\sqrt3/2$ and
+$M(2(1+h))=0.03429387$. Trace distance of at least $1/3$ requires
+$N\geq[1-\sqrt{8/9}]/[(1-h)M]>12$ by (T2), hence at least 13 ordinary
+specimens. For $d=128$, $a=0.01$, $l=0.005$, the floor is ten. At
+$d=64$, $a=0.01$, $l=0$, it is seven. At $\theta=0$, $d=64$,
+$a=0.05$, $l=0.02$, (T1) gives $F_N^{\rm ord}/N\leq0.128079$,
+below the ideal switched $1/7$. At $a=0.01,l=0$ it gives $0.071875$,
+also below the $0.07806$ switched FI from the specified 90\% two-route
+transmission model. These are sufficient finite gaps under the
+stipulated interfaces.
+
+\paragraph{An ordinary receiver using the actual sensing pulses.}
+A corresponding achievable rate can be obtained without any precursor
+on a sensing specimen. Use odd specimens for band identification on
+vacuum. The first cell's nonzero partner count reveals its active
+band with probability $q=\bar n/(1+\bar n)$. On the following even
+specimen use the current independent pilot if available. Otherwise
+guess the previously observed band after a herald and pick a uniformly
+random candidate after an erasure. The hit probability is
+\[
+ p_{\rm hit}=l+(1-l)[qa+(1-qa)/d].
+\]
+This probability is independent of observations from earlier disjoint
+blocks since the training-herald probability is constant and the
+transition is label symmetric.
+
+On the sensing specimen send $(|0,0\rangle+|1,0\rangle)/\sqrt2$ in
+the candidate band into each cell using independent pulses. Measure
+the outgoing partner number $m$, then the signal Pauli $Y$ in
+$\{|m\rangle,|m+1\rangle\}$. A positive count on this partner certifies
+a correct address. It comes from the same pulse that interrogated the
+unknown sign. With $G=1+\bar n$ put
+\[
+ a_m=G^{-1}(1-1/G)^m,\qquad
+ b_m=(m+1)G^{-2}(1-1/G)^m .
+\]
+Given a hit, $m$ occurs with probability $(a_m+b_m)/2$ and the
+conditional $Y$-mean equals
+$2\sqrt{a_mb_m}\sin(\delta)x/(a_m+b_m)$ at the first cell. The
+product at the two cells senses $\theta$. At $\theta=0$ the classical
+FI, per sensing specimen, from positive counts in a set $S$ is
+\[
+ p_{\rm hit}\sin^4\delta
+ \left(\sum_{m\in S}\frac{2a_m b_m}{a_m+b_m}\right)^2.
+\]
+Both incoming seeds together cost one quantum of mean dose. At
+$G=3/2$, $\delta=\pi/2$, taking $S=\{1,2,3\}$ gives
+$p_{\rm hit}(16/63+8/81+32/891)^2$. With an independently known
+address this exceeds $1/7$ per sensing specimen. All specimens can
+then be sensing specimens. At zero pilot rate and zero persistence
+one can similarly skip training and uniformly guess each address.
+At fixed nonzero gains, nonzero $\sin\delta$ and fixed positive
+available mean dose, thinning the input seeds by a fixed factor if
+needed, pilot-only or training-and-sensing experiments attain information
+of order $N(l+1/d)+(N-1)a(1-l)$ on compact interior intervals.
+Together with (T1) this fixes the dimension and persistence dependence
+up to constants. In particular, a fixed positive $a$ or $l$ removes
+an unbounded advantage with growing $d$. Finite advantages can survive.
+The intermediate regime $a+l$ of order $d^{-\alpha}$ gives ordinary
+information per specimen of order $d^{-\min(1,\alpha)}$.
+
+\paragraph{Soft priors and other settings.}
+If fresh redraws use known weights $w_j$, replace $1/d$ by
+$\max_j w_j$ in the fresh part of the converse. This bounds expected
+illumination by the most likely band. A receiver can target that same
+band, or a previous positive herald. With a noisy preliminary
+measurement the relevant quantity for an individual first visit is
+the maximum posterior mass conditioned on all available records. Under
+a total mean budget, one must bound its product with the chosen
+record-dependent dose. Multiplying the separate means can fail.
+For a uniform $s$-element active subset, a common phase generated by
+$\sum_{j\in S}N_{a,j}$ gives $s/d$ in the fresh part by linearity of
+the hit-energy bound. Simultaneous squeezing of $s$ independent modes
+uses switch dose $2s\bar n$. At fixed total dose the gain per mode
+must be adjusted, so a matching lower comparison for growing $s$
+requires a new signal and readout calculation.
+
+For Gaussian phases the conditional first-phase energy bound from the
+scattering note and the latent bivariate-normal information
+$(1+\theta^2)/(1-\theta^2)^2$ yield the same powers of $a,l,1/d$
+on compact interior intervals. The ordinary same-pulse sign-quadrature
+products now have mean proportional to
+$e^{-\delta^2}\sinh(\theta\delta^2)$, strictly increasing for
+$\delta\ne0$. The explicit numerical constants and (T2) above use
+the binary model and refer to the two-output cells with accessible
+partners.

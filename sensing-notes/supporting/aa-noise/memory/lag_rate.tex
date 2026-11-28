@@ -1,0 +1,31 @@
+\paragraph{Reset rate with the conventional lag optimized.}
+Set \(\omega=0\) and let \(r_0\) denote the local operating rate. Charge
+each pair its full serial time \(L+H\), including waiting, two fixed
+interrogations, routing and readout. Suppose \(r_0H=0.1\). At
+\(y=r_0L\), the hold probability is \(p=e^{-y}\) and
+\(t=2(1-p)/3\). The rational certificate bounds ordered information
+for \(t\) by \(u/\min\{4t,4(1-t)/3\}\), \(u=0.771302\).
+Multiplying by \((2Lp/3)^2/(L+H)\) bounds the ordered rate \(R\).
+For \(p\ge5/8\),
+\[
+ r_0R\le \frac{u}{6}\frac{y^2e^{-2y}}{(1-e^{-y})(y+0.1)}
+       \le \frac{u}{12}.
+\]
+Indeed \(1-e^{-y}\ge ye^{-y/2}\), and \(e^{-3y/2}y/(y+0.1)\)
+is maximal at \(y(y+0.1)=1/15\). The root is between \(0.212\)
+and \(0.214\), giving a maximum below
+\(0.214/[0.314(1+0.318+0.318^2/2)]<1/2\). For \(p\le5/8\),
+\[
+ r_0R\le u\frac{y^2}{(e^{2y}+2e^y)(y+0.1)}\le\frac{u}{12}.
+\]
+Here \(y\ge\log(1.6)>0.3\). Cubic Taylor bounds give
+\(e^{2y}+2e^y-11y\ge(y-3/4)^2(5y/3+11/2)+5y/16-3/32\ge0\).
+Up to \(y=1.1\), use \(y/(y+0.1)\le11/12\). Above \(1.1\) the
+rate bound is decreasing, since the log derivative of
+\(y^2/(y+0.1)\) is at most one, while that of \(e^{2y}+2e^y\)
+exceeds one. The switch at
+\(y=\log(5/4)\) gives \(r_0R_{\rm sw}=4y^2/[7(y+0.1)]=0.0880512\).
+This exceeds the upper bound \(0.064276\) for any predetermined
+ordered lag schedule by at least \(36.98\%\), including quantum memory between
+fresh complete pairs. Parallel acquisition, a change in interrogation
+duration or unequal device dead times requires a new rate comparison.
