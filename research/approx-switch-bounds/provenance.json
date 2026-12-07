@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "branch": "approx-switch-bounds",
+  "base_commit": "0b58427278cc9d64659b5f30079412a561844deb",
+  "synced_date": "2026-12-07",
+  "origin_session": "Quantum-after-OAI exploratory screening run (2026-12-03 / 2026-12-04)",
+  "lean_verified": false,
+  "notes": "Proofs in proofs/ synthesize and audit the verbatim notes in source-notes/ against primary arXiv preprints; checks/verify_all.py provides finite-dimensional numerical verification recorded in evidence/validation.json. proofs/lean/ is untouched.",
+  "imported_source_notes": [
+    {
+      "archived_path": "source-notes/2026-12-03-goldin-overlap-scratch.md",
+      "origin_relative_name": "causal-order-transplants/2026-12-03-goldin-overlap-scratch.md",
+      "date": "2026-12-03",
+      "role": "Shared-Stinespring Omega(sqrt(D)) / Omega(2^(n/2)) lower bound refining Goldin Claim 4",
+      "bytes_lf": 4069,
+      "sha256_lf": "3f8a7b288a378ff5ab2296baf2dbbd0fdcbf21378fbf58ef23947cac6119be45",
+      "sha256_raw_source": "3f8a7b288a378ff5ab2296baf2dbbd0fdcbf21378fbf58ef23947cac6119be45"
+    },
+    {
+      "archived_path": "source-notes/2026-12-03-switch-program-precision.md",
+      "origin_relative_name": "causal-order-transplants/2026-12-03-switch-program-precision.md",
+      "date": "2026-12-03",
+      "role": "Single-slot O(d^2/sqrt(eps)) optimized deterministic PBT upper bound for switch simulation",
+      "bytes_lf": 5915,
+      "sha256_lf": "f3dd919aa7211d600b5d94de27a93398345b9ea4de4133a01a63cbee46bb587c",
+      "sha256_raw_source": "f3dd919aa7211d600b5d94de27a93398345b9ea4de4133a01a63cbee46bb587c"
+    },
+    {
+      "archived_path": "source-notes/2026-12-03-switch-query-screen.md",
+      "origin_relative_name": "causal-order-transplants/2026-12-03-switch-query-screen.md",
+      "date": "2026-12-03",
+      "role": "Quantum-switch query benchmark screen, L^(-1/2) coherence witness, and Li Sec. 4 Gram example",
+      "bytes_lf": 7840,
+      "sha256_lf": "45aea640bf4f913a4b1c2f5fc1eea12f10425ada1bcefdd4b034b7210afa0df9",
+      "sha256_raw_source": "45aea640bf4f913a4b1c2f5fc1eea12f10425ada1bcefdd4b034b7210afa0df9"
+    },
+    {
+      "archived_path": "source-notes/2026-12-04-sequential-dilation-comparator.md",
+      "origin_relative_name": "2026-12-04-sequential-dilation-comparator.md",
+      "date": "2026-12-04",
+      "role": "Exact and approximate sequential random-dilation comparator",
+      "bytes_lf": 5875,
+      "sha256_lf": "2787d58d5d642c1fa27c054b3f8e8442593a2acfd91c960b07e23bc77d2eee73",
+      "sha256_raw_source": "2787d58d5d642c1fa27c054b3f8e8442593a2acfd91c960b07e23bc77d2eee73"
+    },
+    {
+      "archived_path": "source-notes/2026-12-04-sequential-random-dilation-screen.md",
+      "origin_relative_name": "2026-12-04-sequential-random-dilation-screen.md",
+      "date": "2026-12-04",
+      "role": "O(m^(3/2) d_in^2/sqrt(eps)) forward-isometry upper bound and symmetric-subspace gauge gap",
+      "bytes_lf": 6076,
+      "sha256_lf": "51550d0bab6863f0d085f7b4b14f1e9b8f6dec349193e1bd841937d1e96a218a",
+      "sha256_raw_source": "51550d0bab6863f0d085f7b4b14f1e9b8f6dec349193e1bd841937d1e96a218a"
+    },
+    {
+      "archived_path": "source-notes/deterministic-pbt-screen.md",
+      "origin_relative_name": "port-teleportation-transplants/deterministic-pbt-screen.md",
+      "date": "2026-12-03",
+      "role": "Stabilizer-code and spin-zero subspace obstruction for deterministic PBT resource rounding",
+      "bytes_lf": 6151,
+      "sha256_lf": "b1f26d7cfa22442d3a596c9cb92f5d49bf3f8839c802cb6a948f68afebe7a006",
+      "sha256_raw_source": "b1f26d7cfa22442d3a596c9cb92f5d49bf3f8839c802cb6a948f68afebe7a006"
+    }
+  ],
+  "curated_files": [
+    {
+      "path": "checks/verify_all.py",
+      "bytes": 41741,
+      "sha256": "e62323cbb5ddcd4331054b53bba1b23842bd219a7f2164ed3dffb1b9bf8ce130"
+    },
+    {
+      "path": "evidence/validation.json",
+      "bytes": 8004,
+      "sha256": "9cb1959d068ef06c9175442bc619599f94c21be7ac651bac6cb3e3c9f95b3d11"
+    },
+    {
+      "path": "proofs/01-sqrt-d-lower-bound.md",
+      "bytes": 20054,
+      "sha256": "f9c29d44a9145f26d722694c63d0214bbdc4bf24108855975d50f19691aa01e3"
+    },
+    {
+      "path": "proofs/02-optimized-pbt-upper-bound.md",
+      "bytes": 10347,
+      "sha256": "475163eac240b0ad03e334c45e078d063a1316e50aa5bb7640e8af4b88fbdcd1"
+    },
+    {
+      "path": "proofs/03-boundaries-and-obstructions.md",
+      "bytes": 5481,
+      "sha256": "17f7549d17f6aa9c2138ae60756a0221f623f2a7faba179a3d19a8ed62197f29"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6453,
+      "sha256": "d0ee62aee3343e831fdf1de3cc88163c6296e7d324577b7f55cf014032704ada"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 12,
+      "sha256": "a83a2a4ed7ab2e022b9b8a83cfa2b8cf52cc243006c597e8b96f90a8365590ac"
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 7325,
+      "sha256": "26812744f3afa799de6a3d2ad5ebdf60fe49462cf61bf0ea5bb95763c546c11c"
+    },
+    {
+      "path": "source-notes/README.md",
+      "bytes": 2093,
+      "sha256": "9bc93617dd2e046b00bd91481bdf5fd17c26a4631bd5b1b7534aae651d49e9b0"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 4353,
+      "sha256": "1bcd8fa5123c11a372de505e037ca8caee1146b4744a39103c3b49b6a0ce0bc0"
+    }
+  ]
+}

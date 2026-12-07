@@ -82,6 +82,10 @@ sh verify.sh          # Windows: powershell -ExecutionPolicy Bypass -File verify
 
 Details are in [`proofs/lean/README.md`](proofs/lean/README.md).
 
+## Approximate simulation bounds on this branch
+
+The `approx-switch-bounds` branch adds [refined approximate quantum-switch simulation bounds](research/approx-switch-bounds/README.md)—an $\Omega(\sqrt{d}) = \Omega(2^{n/2})$ lower bound refining Goldin ([arXiv:2611.04573](https://arxiv.org/abs/2611.04573)) and a single-slot $O(d^2/\sqrt{\varepsilon})$ query upper bound via optimized deterministic port-based teleportation—along with companion sequential random-dilation bounds, proof-route boundaries, verbatim archived source notes, and [reproducible Python checks](research/approx-switch-bounds/checks/verify_all.py). These exploratory results are separate from the published paper (`arXiv:2611.16229`) and the Lean verification record above. Start with the [result-to-evidence index](research/approx-switch-bounds/RESULTS.md).
+
 ## History of this repository
 
 The default branch contains the release. Earlier commits and other branches
