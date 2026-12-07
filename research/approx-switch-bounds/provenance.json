@@ -5,7 +5,7 @@
   "synced_date": "2026-12-07",
   "origin_session": "Quantum-after-OAI exploratory screening run (2026-12-03 / 2026-12-04)",
   "lean_verified": false,
-  "notes": "Proofs 01-03 synthesize and audit the verbatim notes in source-notes/; proofs 04-07 add independently audited lower bounds (Omega(d) unrestricted, precision/joint (d, 1/eps), depth-1 Theta(d^2/sqrt(eps)), depth-2 Omega(d^{3/2})), parallel O(D/delta^2) observable estimator, sharpened upper bounds, Schur bounds, and Werner-Holevo SDPs. Verified by checks/verify_all.py, checks/verify_rational_certs.py (exact Q dual certificates in evidence/), and checks/verify_milestone1.py. proofs/lean/ is untouched.",
+  "notes": "Proofs 01-03 synthesize and audit the verbatim notes in source-notes/; proofs 04-07 add Milestone 1 audited bounds (ASB-10 to ASB-26); proofs 08-11 add Milestone 2 audited bounds (ASB-27 to ASB-41: zero-cutoff QC-CC(1,N) d^{3/2}/sqrt(eps), unrestricted d eps^{-1/4}, Woodbury resolvent SNR=Omega(d^2), log-free Omega(delta^2 d), closed asymmetric q_A q_B = tilde-Omega(d^2), depth-2 Omega(d^{5/3}), sharp L=3 cliff, WH aPBT/Sym-PBT O(log(d)/eps) programming compression, chi^2_ad q >= delta^2 d^2/e, exact COE 2nd moment, zero-cert 1-Pauli precision LB, qubit ABAB SDPs, unflagged Bernoulli factory, and one-branch asymmetric dPBT/Schur upper bounds with 7/16 at q=2). Verified by checks/verify_all.py, checks/verify_rational_certs.py, checks/verify_milestone1.py, and checks/verify_milestone2.py. proofs/lean/ is untouched.",
   "imported_source_notes": [
     {
       "archived_path": "source-notes/2026-12-03-goldin-overlap-scratch.md",
@@ -74,6 +74,11 @@
       "sha256": "eda93bb5c7baec0d39a0bd81ce72048000deb1d49b6e5490acfbea0477c13030"
     },
     {
+      "path": "checks/verify_milestone2.py",
+      "bytes": 73971,
+      "sha256": "176c5a514d9e7fedcfd7f10f9f11901c9094a6132a65b10ecb7df5081039ff08"
+    },
+    {
       "path": "checks/verify_rational_certs.py",
       "bytes": 20067,
       "sha256": "bd48b94f3cb5dd672abde8f1f41514f78c5b64bd11cf6b7a75da0ada1295cf2d"
@@ -97,6 +102,11 @@
       "path": "evidence/validation_milestone1.json",
       "bytes": 3522,
       "sha256": "3d02229f9bf46693b1ee8649eb705ac0f64e44bc69deb15bd3829f80887ee49c"
+    },
+    {
+      "path": "evidence/validation_milestone2.json",
+      "bytes": 4976,
+      "sha256": "244d2a01531c536ddfd8be2293b667070ca078d0b6607d16dacebfea6e0c1527"
     },
     {
       "path": "proofs/01-sqrt-d-lower-bound.md",
@@ -134,9 +144,29 @@
       "sha256": "f23fb8e9d61629f6bb38be2892f3b79b0634f6ed20fb4f8b278bedc6177aaa45"
     },
     {
+      "path": "proofs/08-zero-cutoff-joint-and-resolvent-bounds.md",
+      "bytes": 131814,
+      "sha256": "3aa0f0262ddd2aae731bf00fa3d42065343e735542ff6b4422b380823a4fccad"
+    },
+    {
+      "path": "proofs/09-depth-hierarchy-and-asymmetric-closure.md",
+      "bytes": 118298,
+      "sha256": "969291a22e78923bbf3d4442086aa9a77d390262cd8dd9d3df7012cff59fdb75"
+    },
+    {
+      "path": "proofs/10-werner-holevo-compression-and-chi2-adjoint.md",
+      "bytes": 98136,
+      "sha256": "3c12decee43c20b271c0e3055022f4185a40344fde814c2810a988538500ae48"
+    },
+    {
+      "path": "proofs/11-one-pauli-qubit-sdp-and-one-branch-pbt.md",
+      "bytes": 97471,
+      "sha256": "bb797c44fa1e2b94219dd706927efa1e2a6133df1cb0ef6124c0d44b65cc81f9"
+    },
+    {
       "path": "README.md",
-      "bytes": 10366,
-      "sha256": "fabbfcec93a716e0e23a579f8f014bfd33067f5451d3a98328c4d9a419ad9c6b"
+      "bytes": 13844,
+      "sha256": "ae71b531ea0ed0f3d0fcdfae055943c366d55b203472bbb44e4ede374a0c52bf"
     },
     {
       "path": "requirements.txt",
@@ -145,8 +175,8 @@
     },
     {
       "path": "RESULTS.md",
-      "bytes": 18491,
-      "sha256": "badb2059fa78f8452c2a9ada83cf7f62b16301d1e9783661d4841755593eab1e"
+      "bytes": 32957,
+      "sha256": "4911bfd9f1cdd5e77610d432c634a5461d5cc28a33b8057a1cc7482f08dd38c7"
     },
     {
       "path": "source-notes/README.md",
@@ -155,8 +185,8 @@
     },
     {
       "path": "SOURCES.md",
-      "bytes": 7524,
-      "sha256": "9f9d7bd0418e7f37329b60f81f730ad417e379161b5dec9f3f70bbb171126a49"
+      "bytes": 8702,
+      "sha256": "bb86c9f582c8c27818801330431eeb891e33acc621fa9f427765fdd58109bcda"
     }
   ]
 }
