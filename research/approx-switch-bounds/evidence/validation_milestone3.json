@@ -1,0 +1,80 @@
+{
+  "check_1_asb42_kerov_young_pt": {
+    "pass": true,
+    "max_repaired_pt_sq_err": 6.908295305060121e-16,
+    "min_eig_R_pt": 0.14666667,
+    "min_eig_R2_pt": 0.02222222
+  },
+  "check_2_asb43_44_qcc1n_constants": {
+    "pass": true,
+    "sqrt_3e": 2.855669,
+    "strict_ceil_lem52": 1.9039,
+    "e_vs_2sqrte": [
+      2.718282,
+      3.297443
+    ],
+    "max_col_no_qr": 0.4052,
+    "max_col_qr": 0.4362
+  },
+  "check_3_asb46_48_qccmn_multi_unitary": {
+    "pass": true,
+    "lem34_exact_ce": {
+      "d=3": 0.005401,
+      "d=4": 0.001823,
+      "d=5": 0.000767
+    },
+    "max_lem35_top_eig_err": 6.938893903907228e-18,
+    "thm43_max_row_norm_d3_to_40": 0.499232
+  },
+  "check_4_asb49_53_depth2_logfree": {
+    "pass": true,
+    "hook_pairs_checked_m1_to_12": 618,
+    "max_hook_ratio": 1.0,
+    "lemS_min_loewner_slack": 0.023321153292793
+  },
+  "check_5_asb50_flagged_depth2_sim": {
+    "pass": true,
+    "max_flagged_prob_err": 2.7755575615628914e-16,
+    "d2_r2_q2_exact_mu": 0.5625
+  },
+  "check_6_asb54_coe_zonal_schur": {
+    "pass": true,
+    "a_22_d2_exact_16_5_err": 4.440892098500626e-16,
+    "thm1_const_3_over_14e": 0.07883131,
+    "cor13_delta_star_d2": 0.08333333
+  },
+  "check_7_asb55_heisenberg_and_chi2": {
+    "pass": true,
+    "max_d2_spinflip_err": 5.042050700450315e-16,
+    "chirality_d2_d3_d4": {
+      "2": 0.08203125,
+      "3": 0.1563786,
+      "4": 0.19317627
+    },
+    "prop2_chi2_2_d50_q50_nodecay": 1129.9003
+  },
+  "check_8_asb57_exact_sym_pbt_and_apbt": {
+    "pass": true,
+    "sym_pbt_d2_c2_max_td_5_haar": 1.6865866935431903e-16,
+    "stirling_sqrt2_ratio_c10": 0.97939,
+    "rho_3_4_5": [
+      0.75,
+      0.592593,
+      0.488281
+    ]
+  },
+  "check_9_asb58_59_riesz_bernstein_and_disk": {
+    "pass": true,
+    "max_riesz_bernstein_ratio": 0.736837,
+    "mn_sharp_floored": 0.14253695,
+    "m1_sharp_floored": 0.21511291,
+    "m1_all_eps_gain_pct": 83.03,
+    "comp_real_null_dim_verified": 4
+  },
+  "check_10_asb60_61_eu_cuberoot_and_q3_hybrid": {
+    "pass": true,
+    "max_repaired_E_sign_err": 8.04881783272088e-16,
+    "f_plus_q3_baseline": 0.31753989,
+    "q2_pauli_exact_err": 2.2732027181141575e-16
+  }
+}
