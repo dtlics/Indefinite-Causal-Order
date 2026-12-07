@@ -5,7 +5,7 @@
   "synced_date": "2026-12-07",
   "origin_session": "Quantum-after-OAI exploratory screening run (2026-12-03 / 2026-12-04)",
   "lean_verified": false,
-  "notes": "Proofs in proofs/ synthesize and audit the verbatim notes in source-notes/ against primary arXiv preprints; checks/verify_all.py provides finite-dimensional numerical verification recorded in evidence/validation.json. proofs/lean/ is untouched.",
+  "notes": "Proofs 01-03 synthesize and audit the verbatim notes in source-notes/; proofs 04-07 add independently audited lower bounds (Omega(d) unrestricted, precision/joint (d, 1/eps), depth-1 Theta(d^2/sqrt(eps)), depth-2 Omega(d^{3/2})), parallel O(D/delta^2) observable estimator, sharpened upper bounds, Schur bounds, and Werner-Holevo SDPs. Verified by checks/verify_all.py, checks/verify_rational_certs.py (exact Q dual certificates in evidence/), and checks/verify_milestone1.py. proofs/lean/ is untouched.",
   "imported_source_notes": [
     {
       "archived_path": "source-notes/2026-12-03-goldin-overlap-scratch.md",
@@ -69,9 +69,34 @@
       "sha256": "e62323cbb5ddcd4331054b53bba1b23842bd219a7f2164ed3dffb1b9bf8ce130"
     },
     {
+      "path": "checks/verify_milestone1.py",
+      "bytes": 43920,
+      "sha256": "eda93bb5c7baec0d39a0bd81ce72048000deb1d49b6e5490acfbea0477c13030"
+    },
+    {
+      "path": "checks/verify_rational_certs.py",
+      "bytes": 20067,
+      "sha256": "bd48b94f3cb5dd672abde8f1f41514f78c5b64bd11cf6b7a75da0ada1295cf2d"
+    },
+    {
+      "path": "evidence/thm1_unital_rational_cert.json",
+      "bytes": 26877,
+      "sha256": "ec8a3c0bdb1d973f33274f99127957fb2149b849aa60d6e4a20afd34bfee1ed5"
+    },
+    {
+      "path": "evidence/thm3_schur_rational_cert.json",
+      "bytes": 3895,
+      "sha256": "ffb4d9122380fd7040b2827e5f6bf3923520a27a226fe7b9fcd36388df61fa36"
+    },
+    {
       "path": "evidence/validation.json",
       "bytes": 8004,
       "sha256": "9cb1959d068ef06c9175442bc619599f94c21be7ac651bac6cb3e3c9f95b3d11"
+    },
+    {
+      "path": "evidence/validation_milestone1.json",
+      "bytes": 3522,
+      "sha256": "3d02229f9bf46693b1ee8649eb705ac0f64e44bc69deb15bd3829f80887ee49c"
     },
     {
       "path": "proofs/01-sqrt-d-lower-bound.md",
@@ -89,9 +114,29 @@
       "sha256": "17f7549d17f6aa9c2138ae60756a0221f623f2a7faba179a3d19a8ed62197f29"
     },
     {
+      "path": "proofs/04-omega-d-unrestricted-lower-bound.md",
+      "bytes": 138731,
+      "sha256": "a0f537000616ad5d9fbb35e9ba8b7b6720fdafce967f6a200bfeadbd19ede27f"
+    },
+    {
+      "path": "proofs/05-precision-and-joint-lower-bounds.md",
+      "bytes": 145267,
+      "sha256": "d95394b665cfd3d3c764bd659b11d95b0f1c811b2b75a04e733c93cd8084450f"
+    },
+    {
+      "path": "proofs/06-depth-parallel-and-dPBT-tightness.md",
+      "bytes": 132968,
+      "sha256": "f1dfb6fd17786646382df83af1f1706c686cc0e1a93db50ceb9b4ea6cfcbb3b4"
+    },
+    {
+      "path": "proofs/07-sharpened-upper-bounds-schur-and-wh.md",
+      "bytes": 95749,
+      "sha256": "f23fb8e9d61629f6bb38be2892f3b79b0634f6ed20fb4f8b278bedc6177aaa45"
+    },
+    {
       "path": "README.md",
-      "bytes": 6453,
-      "sha256": "d0ee62aee3343e831fdf1de3cc88163c6296e7d324577b7f55cf014032704ada"
+      "bytes": 10366,
+      "sha256": "fabbfcec93a716e0e23a579f8f014bfd33067f5451d3a98328c4d9a419ad9c6b"
     },
     {
       "path": "requirements.txt",
@@ -100,8 +145,8 @@
     },
     {
       "path": "RESULTS.md",
-      "bytes": 7325,
-      "sha256": "26812744f3afa799de6a3d2ad5ebdf60fe49462cf61bf0ea5bb95763c546c11c"
+      "bytes": 18491,
+      "sha256": "badb2059fa78f8452c2a9ada83cf7f62b16301d1e9783661d4841755593eab1e"
     },
     {
       "path": "source-notes/README.md",
@@ -110,8 +155,8 @@
     },
     {
       "path": "SOURCES.md",
-      "bytes": 4353,
-      "sha256": "1bcd8fa5123c11a372de505e037ca8caee1146b4744a39103c3b49b6a0ce0bc0"
+      "bytes": 7524,
+      "sha256": "9f9d7bd0418e7f37329b60f81f730ad417e379161b5dec9f3f70bbb171126a49"
     }
   ]
 }
