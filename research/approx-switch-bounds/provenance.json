@@ -80,8 +80,8 @@
     },
     {
       "path": "proofs/02-optimized-pbt-upper-bound.md",
-      "bytes": 10347,
-      "sha256": "475163eac240b0ad03e334c45e078d063a1316e50aa5bb7640e8af4b88fbdcd1"
+      "bytes": 10676,
+      "sha256": "aec64af916e71ece4f39440c3691f71b3ea99c463fd1a627669c1d3050858673"
     },
     {
       "path": "proofs/03-boundaries-and-obstructions.md",
