@@ -1,0 +1,50 @@
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 38.02549648284912
+Pm built 38.652820348739624
+constraints (3039, 18043) 56.26922965049744
+irreps X [6, 18, 9, 9, 9, 9, 1, 1, 4, 2, 1, 2, 1, 2, 2] Y [4, 1, 1, 1, 1, 2] 162.54289412498474
+solving 162.5881371498108
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'B1', 'A2', 'B2'] d=6 N=17280 vP=0.386525 CSbound h<= 1.243423 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 39.84822392463684
+Pm built 40.49264669418335
+constraints (3039, 18041) 59.971076250076294
+irreps X [12, 12, 8, 16, 8, 3, 3, 3, 3, 2, 1, 2, 1, 1, 1] Y [3, 3, 1, 2, 1] 171.96937727928162
+solving 172.00918626785278
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'A3', 'B1'] d=6 N=17280 vP=0.044452 CSbound h<= 0.421673 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 37.24901843070984
+Pm built 37.864826679229736
+constraints (3039, 18041) 55.74074053764343
+irreps X [12, 12, 8, 16, 8, 3, 3, 3, 3, 2, 1, 2, 1, 1, 1] Y [3, 3, 1, 2, 1] 161.79879999160767
+solving 161.84328746795654
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'A3', 'B1'] d=7 N=17280 vP=0.048186 CSbound h<= 0.439025 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 37.565470457077026
+Pm built 38.18502449989319
+constraints (3039, 18041) 55.124250411987305
+irreps X [12, 12, 8, 16, 8, 3, 3, 3, 3, 2, 1, 2, 1, 1, 1] Y [3, 3, 1, 2, 1] 165.34101605415344
+solving 165.38327527046204
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/cs4.py", line 167, in <module>
+    vP, st, N = solve(d, order)
+                ~~~~~^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/cs4.py", line 161, in solve
+    p.solve(solver='CLARABEL', **S.KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.

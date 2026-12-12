@@ -1,0 +1,23 @@
+/mnt/attach/project-files/switch-gap/wb_sdp.py:215: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL')
+q=3 d=4 f_min=0.01142288 d^3*(1/d^2-f)=3.268935 a=0.522846 optimal_inaccurate
+q=3 d=8 f_min=0.00319088 d^3*(1/d^2-f)=6.366268 a=0.512764 optimal_inaccurate
+q=3 d=16 f_min=0.00087231 d^3*(1/d^2-f)=12.427038 a=0.506978 optimal_inaccurate
+q=3 d=32 f_min=0.00017741 d^3*(1/d^2-f)=26.186764 a=0.502838 optimal_inaccurate
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/wb_sdp.py", line 220, in <module>
+    v,s=solve(d,q,parallel=par)
+        ~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/wb_sdp.py", line 215, in solve
+    p.solve(solver='CLARABEL')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.

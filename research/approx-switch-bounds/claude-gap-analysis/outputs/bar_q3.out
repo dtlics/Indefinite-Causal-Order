@@ -1,0 +1,57 @@
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1', 'A2'] seq d=5 N=3744 norm=0.06392639 d*norm=0.319632 target p-/2=0.194444 optimal_inaccurate
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+Traceback (most recent call last):
+  File "sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'A2', 'B1'] seq d=5 N=3744 norm=0.06655285 d*norm=0.332764 target p-/2=0.194444 optimal_inaccurate
+Traceback (most recent call last):
+  File "sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.

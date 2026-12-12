@@ -1,0 +1,13 @@
+O built 38.59432768821716
+irreps X [8, 22, 10, 10, 10, 10, 1, 1, 4, 2, 1, 2, 1, 2, 2] Y [8, 22, 10, 10, 10, 10, 4, 2, 2, 1, 2, 2, 1, 1, 1] 144.1822431087494
+blocks 144 vars 436 149.7575364112854
+/bin/bash: line 29:  2587 Killed                  SUPPORT=2 CTOL=1e-8 timeout 6000 python3 /mnt/project-files/switch-gap/dual4.py A1,B1,A2,B2 $d
+O built 39.20652937889099
+irreps X [8, 22, 10, 10, 10, 10, 1, 1, 4, 2, 1, 2, 1, 2, 2] Y [8, 22, 10, 10, 10, 10, 4, 2, 2, 1, 2, 2, 1, 1, 1] 149.25024342536926
+blocks 144 vars 436 155.55335879325867
+/bin/bash: line 29:  2651 Killed                  SUPPORT=2 CTOL=1e-8 timeout 6000 python3 /mnt/project-files/switch-gap/dual4.py A1,B1,A2,B2 $d
+O built 39.14731049537659
+irreps X [8, 22, 10, 10, 10, 10, 1, 1, Terminated
+ 1, 2, 2] Y [8, 22, 10, 10, 10, 10, 4, 2, 2, 1, 2, 2, 1, 1, 1] 115.07600450515747
+blocks 144 vars 436 120.45173454284668
+Terminated

@@ -1,0 +1,4 @@
+{"sched": "AB", "either_unitary": 0.13565}
+{"sched": "BAB", "either_unitary": 0.05052}
+{"sched": "ABA", "either_unitary": 0.05051739103189382, "secs": 2778}
+{"sched": "ABAB", "either_unitary": 0.021969434659515782, "secs": 147}

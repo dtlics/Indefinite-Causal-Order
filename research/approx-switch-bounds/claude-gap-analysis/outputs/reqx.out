@@ -1,0 +1,6 @@
+{"sched": "AB", "val": 0.11401432707967718, "pairs": 48, "secs": 5}
+{"sched": "BA", "val": 0.11401637694805154, "pairs": 48, "secs": 42}
+{"sched": "BAB", "val": 0.04007942013514532, "pairs": 48, "secs": 21}
+{"sched": "ABA", "val": 0.04008466029194542, "pairs": 48, "secs": 40}
+{"sched": "ABAB", "val": 0.015703653476072332, "pairs": 48, "secs": 137}
+{"sched": "BABA", "val": 0.015702517742891043, "pairs": 48, "secs": 122}

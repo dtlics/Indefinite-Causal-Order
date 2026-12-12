@@ -1,0 +1,3 @@
+/mnt/attach/project-files/switch-gap/wb_sdp.py:191: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='SCS',eps=1e-9,max_iters=500000)
+q=3 d=16 f_min=0.00087456 d^3*(1/d^2-f)=12.417793 a=0.506996 optimal_inaccurate

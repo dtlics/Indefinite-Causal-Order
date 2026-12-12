@@ -1,0 +1,4 @@
+/mnt/attach/project-files/switch-gap/wb_sdp.py:217: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER, **SOLVER_KW)
+q=3 d=4 f_min=0.01142288 d^3*(1/d^2-f)=3.268935 a=0.522846 optimal_inaccurate
+q=3 d=5 f_min=0.00757460 d^3*(1/d^2-f)=4.053175 a=0.518937 optimal_inaccurate

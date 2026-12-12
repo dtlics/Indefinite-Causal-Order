@@ -1,0 +1,2 @@
+{"sched": "AB", "fam": "symD2", "n": 81, "val": 0.2079173409647382, "secs": 73}
+/bin/bash: line 22:   650 Killed                  python3 run_sym.py $s

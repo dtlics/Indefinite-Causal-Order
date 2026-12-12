@@ -1,0 +1,52 @@
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1'] seq d=4 N=240 norm=0.05968980 d*norm=0.238759 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['A1', 'B1'] seq d=5 N=240 norm=0.05393834 d*norm=0.269692 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['A1', 'B1'] seq d=8 N=240 norm=0.04034029 d*norm=0.322722 target p-/2=0.216049 optimal_inaccurate
+WIT=bar order=['A1', 'B1'] seq d=16 N=240 norm=0.02338133 d*norm=0.374101 target p-/2=0.233564 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1'] par d=4 N=240 norm=0.04527679 d*norm=0.181107 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['A1', 'B1'] par d=5 N=240 norm=0.03847123 d*norm=0.192356 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['A1', 'B1'] par d=8 N=240 norm=0.02636052 d*norm=0.210884 target p-/2=0.216049 optimal
+WIT=bar order=['A1', 'B1'] par d=16 N=240 norm=0.01429622 d*norm=0.228739 target p-/2=0.233564 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['B1', 'A1'] seq d=4 N=240 norm=0.05968980 d*norm=0.238759 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['B1', 'A1'] seq d=5 N=240 norm=0.05393833 d*norm=0.269692 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['B1', 'A1'] seq d=8 N=240 norm=0.04034027 d*norm=0.322722 target p-/2=0.216049 optimal_inaccurate
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 206, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 199, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['B1', 'A1'] par d=4 N=240 norm=0.04527679 d*norm=0.181107 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['B1', 'A1'] par d=5 N=240 norm=0.03847123 d*norm=0.192356 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['B1', 'A1'] par d=8 N=240 norm=0.02636052 d*norm=0.210884 target p-/2=0.216049 optimal_inaccurate
+WIT=bar order=['B1', 'A1'] par d=16 N=240 norm=0.01429622 d*norm=0.228740 target p-/2=0.233564 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'A2'] seq d=4 N=240 norm=0.04838240 d*norm=0.193530 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] seq d=5 N=240 norm=0.04085082 d*norm=0.204254 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] seq d=8 N=240 norm=0.02759227 d*norm=0.220738 target p-/2=0.216049 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] seq d=16 N=240 norm=0.01468563 d*norm=0.234970 target p-/2=0.233564 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:199: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'A2'] par d=4 N=240 norm=0.04475439 d*norm=0.179018 target p-/2=0.180000 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] par d=5 N=240 norm=0.03789977 d*norm=0.189499 target p-/2=0.194444 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] par d=8 N=240 norm=0.02585428 d*norm=0.206834 target p-/2=0.216049 optimal_inaccurate
+WIT=bar order=['A1', 'A2'] par d=16 N=240 norm=0.01402188 d*norm=0.224350 target p-/2=0.233564 optimal_inaccurate

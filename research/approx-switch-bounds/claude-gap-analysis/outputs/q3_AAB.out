@@ -1,0 +1,7 @@
+A1,A2,B1 d=10 pcost=0.42614 dcost=0.42559 gap=5.47e-04 pres=1.67e-05 ERR
+sh: 0: getcwd() failed: No such file or directory
+A1,A2,B1 d=12 pcost=0.53887 dcost=0.53248 gap=6.39e-03 pres=1.29e-04 ERR
+sh: 0: getcwd() failed: No such file or directory
+A1,A2,B1 d=16 pcost=3.5261 dcost=1.1781 gap=1.99e+00 pres=3.94e-04 ERR
+sh: 0: getcwd() failed: No such file or directory
+A1,A2,B1 d=20 pcost=6.1624 dcost=1.249 gap=3.93e+00 pres=1.90e-04 ERR

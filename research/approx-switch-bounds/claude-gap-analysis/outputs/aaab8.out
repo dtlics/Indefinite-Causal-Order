@@ -1,0 +1,23 @@
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 38.321484327316284
+Pm built 38.950348138809204
+constraints (3039, 18041) 57.317628383636475
+irreps X [12, 12, 8, 16, 8, 3, 3, 3, 3, 2, 1, 2, 1, 1, 1] Y [3, 3, 1, 2, 1] 238.2418818473816
+solving 238.28469824790955
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/cs4.py", line 167, in <module>
+    vP, st, N = solve(d, order)
+                ~~~~~^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/cs4.py", line 161, in solve
+    p.solve(solver='CLARABEL', **S.KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.

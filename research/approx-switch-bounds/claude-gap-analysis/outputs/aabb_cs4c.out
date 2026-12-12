@@ -1,0 +1,36 @@
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 37.22190237045288
+Pm built 37.85597014427185
+constraints (3039, 18053) 55.69558596611023
+irreps X [6, 18, 9, 9, 9, 9, 2, 2, 1, 2, 1, 4, 2, 1, 1] Y [4, 1, 1, 1, 1, 2] 222.5557894706726
+solving 222.60035300254822
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'B1', 'B2'] d=6 N=17280 vP=0.039092 CSbound h<= 0.395433 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 720, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 24}, 'Y': {((0, 0), (0, 0)): 24, ((0, 0), (1, 1)): 120, ((1, 1), (0, 0)): 120, ((1, 1), (1, 1)): 720}}
+O built 38.1792848110199
+Pm built 38.82132077217102
+constraints (3039, 18053) 56.70655870437622
+irreps X [6, 18, 9, 9, 9, 9, 2, 2, 1, 2, 1, 4, 2, 1, 1] Y [4, 1, 1, 1, 1, 2] 161.91023015975952
+solving 161.95942854881287
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'B1', 'B2'] d=7 N=17280 vP=0.041642 CSbound h<= 0.408129 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 120, ((0, 0), (1, 1)): 24, ((1, 1), (0, 0)): 24, ((1, 1), (1, 1)): 6}, 'Y': {((0, 0), (0, 0)): 6, ((0, 0), (1, 1)): 24, ((1, 1), (0, 0)): 24, ((1, 1), (1, 1)): 120}}
+O built 0.6679456233978271
+Pm built 0.6878416538238525
+constraints (159, 773) 1.1057729721069336
+irreps X [6, 6, 6, 2, 1, 2, 1, 1, 1] Y [2, 1, 1] 1.5501675605773926
+solving 1.5731205940246582
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'B1'] d=6 N=720 vP=0.033062 CSbound h<= 0.363657 optimal_inaccurate
+sizes {'X': {((0, 0), (0, 0)): 120, ((0, 0), (1, 1)): 24, ((1, 1), (0, 0)): 24, ((1, 1), (1, 1)): 6}, 'Y': {((0, 0), (0, 0)): 6, ((0, 0), (1, 1)): 24, ((1, 1), (0, 0)): 24, ((1, 1), (1, 1)): 120}}
+O built 0.6734061241149902
+Pm built 0.7022500038146973
+constraints (159, 773) 1.1411006450653076
+irreps X [6, 6, 6, 2, 1, 2, 1, 1, 1] Y [2, 1, 1] 1.6036453247070312
+solving 1.616788625717163
+/mnt/attach/project-files/switch-gap/cs4.py:161: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver='CLARABEL', **S.KW)
+order=['A1', 'A2', 'B1'] d=7 N=720 vP=0.036108 CSbound h<= 0.380040 optimal_inaccurate

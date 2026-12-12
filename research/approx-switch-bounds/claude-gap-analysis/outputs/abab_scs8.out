@@ -1,0 +1,4 @@
+/mnt/attach/project-files/switch-gap/corner_scan.py:21: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  (cp.Problem(cp.Minimize(t),cons).solve(solver="CLARABEL") if __import__("os").environ.get("SOLVER")=="clarabel" else cp.Problem(cp.Minimize(t),cons).solve(solver="SCS",eps=float(__import__("os").environ.get("SCS_EPS","1e-6")),max_iters=200000))
+{"sched": "ABAB", "lam": 0.1, "val": 0.0005280699827802314, "val_lam2": 0.052806998278023126, "secs": 3763}
+exit 0

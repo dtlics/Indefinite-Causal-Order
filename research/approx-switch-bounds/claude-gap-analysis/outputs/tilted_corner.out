@@ -1,0 +1,7 @@
+{"sched": "AB", "theta_deg": 0.0, "grid": "corner", "val": 0.1732402324953105, "secs": 16}
+{"sched": "BAB", "theta_deg": 0.0, "grid": "corner", "val": 0.055818052726655375, "secs": 144}
+{"sched": "AB", "theta_deg": 45.0, "grid": "corner", "val": 0.12138328308891091, "secs": 13}
+{"sched": "BAB", "theta_deg": 45.0, "grid": "corner", "val": 0.03006216801776056, "secs": 172}
+{"sched": "ABAB", "theta_deg": 0.0, "grid": "corner", "val": 0.023657683816827795, "secs": 74}
+{"sched": "BAB", "theta_deg": 45.0, "grid": "corner", "val": 0.030063193982322777, "secs": 17}
+{"sched": "ABAB", "theta_deg": 45.0, "grid": "corner", "val": 0.012241641904150799, "secs": 250}

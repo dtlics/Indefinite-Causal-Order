@@ -1,0 +1,3 @@
+{"sched": "AB", "fam": "gen", "n": 100, "val": 0.22345645392592078, "secs": 292}
+{"sched": "BA", "fam": "gen", "n": 100, "val": 0.22345645624539204, "secs": 296}
+Intel oneMKL FATAL ERROR: Cannot load /usr/local/lib/python3.13/dist-packages/scs/_scs_mkl.cpython-313-x86_64-linux-gnu.so.

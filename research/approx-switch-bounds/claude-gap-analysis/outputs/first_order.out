@@ -1,0 +1,5 @@
+{"sched": "ABA", "first_order": "B", "viol": 1.741698968432446e-09, "secs": 8}
+{"sched": "ABA", "first_order": "A", "viol": 0.14918866412076837, "secs": 12}
+{"sched": "ABAB", "first_order": "AB", "viol": 0.050649114678464384, "secs": 411}
+{"sched": "BABA", "first_order": "AB", "viol": 0.050649114067719145, "secs": 237}
+{"sched": "ABBA", "first_order": "AB", "viol": 0.0729141615849926, "secs": 603}

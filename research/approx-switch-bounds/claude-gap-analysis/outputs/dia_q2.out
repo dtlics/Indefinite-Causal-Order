@@ -1,0 +1,30 @@
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['A1', 'B1'] seq d=4 N=240 eps*=0.30624212 p-/2=0.180000 optimal_inaccurate
+order=['A1', 'B1'] seq d=5 N=240 eps*=0.34063188 p-/2=0.194444 optimal_inaccurate
+order=['A1', 'B1'] seq d=8 N=240 eps*=0.39648039 p-/2=0.216049 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['A1', 'B1'] par d=4 N=240 eps*=0.34595873 p-/2=0.180000 optimal_inaccurate
+order=['A1', 'B1'] par d=5 N=240 eps*=0.37960632 p-/2=0.194444 optimal_inaccurate
+order=['A1', 'B1'] par d=8 N=240 eps*=0.42829574 p-/2=0.216049 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['B1', 'A1'] seq d=4 N=240 eps*=0.30624212 p-/2=0.180000 optimal_inaccurate
+order=['B1', 'A1'] seq d=5 N=240 eps*=0.34063189 p-/2=0.194444 optimal_inaccurate
+order=['B1', 'A1'] seq d=8 N=240 eps*=0.39648482 p-/2=0.216049 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['B1', 'A1'] par d=4 N=240 eps*=0.34595873 p-/2=0.180000 optimal_inaccurate
+order=['B1', 'A1'] par d=5 N=240 eps*=0.37960632 p-/2=0.194444 optimal
+order=['B1', 'A1'] par d=8 N=240 eps*=0.42829574 p-/2=0.216049 optimal
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['A1', 'A2'] seq d=4 N=240 eps*=0.33543082 p-/2=0.180000 optimal_inaccurate
+order=['A1', 'A2'] seq d=5 N=240 eps*=0.37220848 p-/2=0.194444 optimal_inaccurate
+order=['A1', 'A2'] seq d=8 N=240 eps*=0.42502461 p-/2=0.216049 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_dia.py:97: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p=cp.Problem(cp.Minimize(t),cons); p.solve(solver=SOLVER,**KW)
+order=['A1', 'A2'] par d=4 N=240 eps*=0.34340601 p-/2=0.180000 optimal_inaccurate
+order=['A1', 'A2'] par d=5 N=240 eps*=0.37872461 p-/2=0.194444 optimal_inaccurate
+order=['A1', 'A2'] par d=8 N=240 eps*=0.42917023 p-/2=0.216049 optimal_inaccurate

@@ -1,0 +1,9 @@
+{"sched": "BAB", "grid_val": 0.05581819743550701}
+U UU {'UU': np.float64(0.0571), 'UM': np.float64(0.4561), 'MU': np.float64(0.4939), 'MM': np.float64(0.6994)}
+U UM {'UU': np.float64(0.2639), 'UM': np.float64(0.3106), 'MU': np.float64(0.4954), 'MM': np.float64(0.5743)}
+U MU {'UU': np.float64(0.3307), 'UM': np.float64(0.2468), 'MU': np.float64(0.4928), 'MM': np.float64(0.5252)}
+U MM {'UU': np.float64(0.5153), 'UM': np.float64(0.0561), 'MU': np.float64(0.5115), 'MM': np.float64(0.492)}
+M UU {'UU': np.float64(0.5242), 'UM': np.float64(0.502), 'MU': np.float64(0.0479), 'MM': np.float64(0.4595)}
+M UM {'UU': np.float64(0.626), 'UM': np.float64(0.5289), 'MU': np.float64(0.2368), 'MM': np.float64(0.3305)}
+M MU {'UU': np.float64(0.6595), 'UM': np.float64(0.5301), 'MU': np.float64(0.345), 'MM': np.float64(0.2244)}
+M MM {'UU': np.float64(0.7558), 'UM': np.float64(0.5242), 'MU': np.float64(0.5117), 'MM': np.float64(0.0527)}

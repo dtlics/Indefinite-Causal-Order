@@ -1,0 +1,91 @@
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1', 'A2'] seq d=6 N=3744 norm=0.05718347 d*norm=0.343101 target p-/2=0.204082 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'A2', 'B1'] seq d=6 N=3744 norm=0.05950267 d*norm=0.357016 target p-/2=0.204082 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1', 'A2'] par d=6 N=3744 norm=0.03621908 d*norm=0.217314 target p-/2=0.204082 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1', 'A2'] seq d=7 N=3744 norm=0.05157278 d*norm=0.361009 target p-/2=0.210938 optimal_inaccurate
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'A2', 'B1'] seq d=7 N=3744 norm=0.05368379 d*norm=0.375787 target p-/2=0.210938 optimal_inaccurate
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 210, in <module>
+    v,s,N=solve(d,order,par)
+          ~~~~~^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/switch-gap/sw_sdp.py", line 203, in solve
+    p.solve(solver=SOLVER,**KW)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1'] seq d=6 N=240 norm=0.04870106 d*norm=0.292206 target p-/2=0.204082 optimal_inaccurate
+WIT=bar order=['A1'] seq d=6 N=28 norm=0.03018408 d*norm=0.181104 target p-/2=0.204082 optimal
+/mnt/attach/project-files/switch-gap/sw_sdp.py:203: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,**KW)
+WIT=bar order=['A1', 'B1'] seq d=7 N=240 norm=0.04418640 d*norm=0.309305 target p-/2=0.210938 optimal_inaccurate
+WIT=bar order=['A1'] seq d=7 N=28 norm=0.02706329 d*norm=0.189443 target p-/2=0.210938 optimal
