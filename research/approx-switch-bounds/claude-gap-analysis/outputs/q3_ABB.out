@@ -1,0 +1,5 @@
+/mnt/attach/project-files/switch-gap/sw_sdp3.py:221: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  p.solve(solver=SOLVER,verbose=bool(os.environ.get("VERB")),**KW)
+WIT=bar order=['A1', 'B1', 'B2'] seq d=6 N=1872 norm=0.05075111 d*norm=0.304507 target p-/2=0.204082 optimal_inaccurate
+WIT=bar order=['A1', 'B1', 'B2'] seq d=7 N=1872 norm=0.04553379 d*norm=0.318737 target p-/2=0.210938 optimal_inaccurate
+WIT=bar order=['A1', 'B1', 'B2'] seq d=8 N=1872 norm=0.04126555 d*norm=0.330124 target p-/2=0.216049 optimal_inaccurate

@@ -38,6 +38,9 @@ claim there is tagged PROVED / NUMERICAL / CONJECTURE. Section numbers below ref
   - A,A,B: equals the exact value within solver accuracy.
   - A,B,A: 0.3559 / 0.3714 / 0.3839 (d = 6/7/8) against the exact 0.3431 / 0.3610 at d = 6/7.
   - A,B,A,B: building the matrices works, but the solve runs out of memory at 16 GB.
+- **New (Dec 13, §10.19q): exact two-sided A,B,B.** h = .304507 / .318737 / .330124 at d = 6/7/8, against
+  A,B = .2922 / .3093 / .3227. The difference is ≈ 0.46/d² → 0, so a second B adds nothing at d = ∞
+  (R_ABB = R_AB = 3), while a second A before B adds a full unit (R_AAB = 4). Output `outputs/q3_ABB.out`.
 
 ### Conjecture (the route to Ω(d²) at constant ε)
 - **Conjecture 15.2:** `h_q ≤ C√(q+1)` (data suggest C ≈ 1/4), uniformly for q up to about d².
@@ -49,6 +52,13 @@ claim there is tagged PROVED / NUMERICAL / CONJECTURE. Section numbers below ref
   between the two orders needs the measurement records to match. In a definite-order comb that means
   a reversed wire, which costs port-teleportation / storage-and-retrieval probability ~ (#ports)/d².
   The scale (q+1)/d² is exactly Thm 3.6 of arXiv 2507.05736 (stair operators).
+- **Unit formula (Dec 13, §10.19p–q), fits every exact and one-sided value so far:**
+  `R(order) = 2 + max_k #{A before B_k} + max_j #{B before A_j}` (R = 1 with one call type).
+  A 1, AB 3, AAB 4, ABB 3, BAA 3, ABA 4 (data 3.8–4.0), AAAB ≈ 5, AABB ≈ 4. Only one B can receive the
+  input and only one A can deliver the output; earlier calls of the other type add like teleportation ports.
+  It gives `R ≤ q+1` for every order, with equality exactly on (AB)^m (2 + m + (m−1)), i.e. Conjecture 15.3.
+  Needed lemmas: (L1) receiver/deliverer can be taken classical (monogamy); (L2) port additivity
+  ≤ n/(n+d²−1) for Werner–Holevo ports (the transposed analogue of PBT / Thm 3.6 of 2507.05736).
 - **Exact certificate shape:** on each branch, noise plus loops `Φ(A_j i, B_k o) ⊗ Φ(P, B_k i)` on the
   reversed pairs. A loop costs 1/d and noise costs 1.
 
@@ -63,9 +73,15 @@ claim there is tagged PROVED / NUMERICAL / CONJECTURE. Section numbers below ref
 - **`rgroup.py` single-comb routing test.** In the typed frame, the "reversed routing" is just the
   invariant pairing, so the test cannot detect monogamy. (§10.19o)
 - **Parallel calls.** They add almost nothing beyond one call; adaptivity is essential. (§10.17c)
+- **Time split by "first reversed wire" with one unit per call.** Gives R ≤ q, already false for A,B
+  (R = 3). Replaced by the receiver/deliverer split above. (§10.19p)
+- **A-side/B-side AM–GM split on alternating orders.** Both sides grow like m, so h ~ m. (§10.19p)
 
 ## Open next steps (most promising first)
-1. **Prove Conjecture 15.2 with a stair-operator / Thm-3.6-type operator inequality** for combs whose
+1. **Prove (L1) and (L2) of §10.19p.** (L1) is the new obstacle specific to alternating orders: show a
+   coherent superposition over which B receives the input (or which A delivers the output) does not help.
+   A,B,B ≈ A,B exactly is the evidence. (L2) is item 2's operator inequality.
+2. **Prove Conjecture 15.2 with a stair-operator / Thm-3.6-type operator inequality** for combs whose
    calls are `Ad_W∘Ψ` and `Ad_{W^T}∘Ψ`.
    - `Choi(A) = (I + |W⟩⟩⟨⟨W|^{T_in})/(d+1)`.
    - The witness is a degree-(q+1, q+1) Haar moment, the same degree as time reversal with q queries
@@ -74,12 +90,12 @@ claim there is tagged PROVED / NUMERICAL / CONJECTURE. Section numbers below ref
      compete, so `V₀` should count A-ports only and `V₁` B-ports only.
    - Watch out: if both V₀ and V₁ grow like m for (AB)^m, the product split gives only h ~ m. The
      split must be unbalanced, or use something sharper than AM–GM.
-2. **A,B,A,B two-sided.** Either the exact SDP (63,360 diagrams; a dense positivity map is out of
+3. **A,B,A,B two-sided.** Either the exact SDP (63,360 diagrams; a dense positivity map is out of
    reach, so it needs a Fourier-domain formulation) or `dual4.py SUPPORT=2` on a machine with more
    than 16 GB. This decides linear versus quadratic growth on alternating orders.
-3. **The d→∞ limit of the typed walled-Brauer SDP for all q.** Diagrams become orthogonal at leading
+4. **The d→∞ limit of the typed walled-Brauer SDP for all q.** Diagrams become orthogonal at leading
    order. This would give R_q combinatorially. It is still not uniform in q.
-4. **The ε-direction** (§6, §10.5): make the three-protocol quasi-comb physical (M ≈ N, error
+5. **The ε-direction** (§6, §10.5): make the three-protocol quasi-comb physical (M ≈ N, error
    O(1/(MN)²)), or prove the Balancing Conjecture.
 
 ## Scripts (`scripts/`; Python 3, numpy, scipy, cvxpy with Clarabel/SCS)

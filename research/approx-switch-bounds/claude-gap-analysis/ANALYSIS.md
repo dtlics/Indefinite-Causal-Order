@@ -1,6 +1,6 @@
 # The d²/√ε gap for approximate quantum-switch simulation: where it really sits, a sharper polynomial tool, and routes to close it
 
-*Working write-up for Dantong, prepared from the `approx-switch-bounds` branch (commit `af8cd50`). Synced to this folder on Dec 12, 2026; scripts are in `scripts/`, outputs in `outputs/`, saved arrays in `data/`. Every claim is tagged **[PROVED]** (full proof here or in a cited branch file), **[NUMERICAL]** (supported by the scripts), or **[HEURISTIC / CONJECTURE]**.*
+*Working write-up for Dantong, prepared from the `approx-switch-bounds` branch (commit `af8cd50`). Synced to this folder on Dec 12, 2026 and updated Dec 13; scripts are in `scripts/`, outputs in `outputs/`, saved arrays in `data/`. Every claim is tagged **[PROVED]** (full proof here or in a cited branch file), **[NUMERICAL]** (supported by the scripts), or **[HEURISTIC / CONJECTURE]**.*
 
 ---
 
@@ -990,3 +990,51 @@ testing reductions) supplies it as stated.
   one unit and an extra B adds none.
 - A,B,A,B one-sided: vP = .3865 at d=6 (h-bound 1.24), trivial as for B,A. Alternating orders need
   testers on both branches; the 4-call two-sided problem does not fit here.
+
+### §10.19(p) Candidate route for alternating orders: split by which B receives the input (Dec 13, CONJECTURAL; corrected)
+- Correction to the first version of this note (Dec 13 07:15): splitting h over "the call of first reversal" with one
+  unit c = 1/16 per call gives R_q <= q, which the exact data already violate (R_AB = 3 > 2). The bookkeeping must
+  follow the unit structure of §10.19(n): Q ~ (1/64)[E_B + sum_j E_Aj + sum_j R_j], with E_B one unit, the E_A group one unit
+  in total (the A outputs compete for F), and one unit per reversed pair R_j = Phi(P,B i)Phi(B o,A_j i)Phi(A_j o,F).
+- Unit model that fits every 1- to 4-call number we have (one-sided bound, d -> inf):
+      R = 1 + [a B call is present] + #(A calls that precede the B call that receives P).
+  A: 1. AB: 3. AAB: 4. AAAB: 5 (fit ~5). AABB: 4 (fit ~4; the second B adds nothing). ABA exact two-sided 3.8:
+  one side gives 3, the second side adds 0.8. So: B calls compete for the single input P (monogamy), and A calls add
+  like the ports of port-based teleportation (each earlier A is one more port the reversed wire can exit through).
+- Proof route this suggests (replaces the time split):
+  (L1) Classical receiver: without loss, which B receives P can be taken as a classical choice k with weights
+       p_k, sum p_k <= 1. Then h is a convex combination over k, so h^2 <= max_k R_k / 16, not a sum over k.
+       Numerical support: AABB ~ AAB. This is the monogamy step; a coherent superposition over receivers must be
+       shown not to help (sender-side analogue of PBT's port monogamy).
+  (L2) Port additivity: for a fixed receiver B_k with n_k earlier A ports, the reversed-wire weight is at most the
+       probabilistic-PBT / probabilistic-inversion success n/(n + d^2 - 1) <= n/d^2 (proved for unitary queries:
+       Ishizaka-Hiroshima / Studzinski et al. for parallel PBT, Thm 3.6 of 2507.05736 for adaptive inversion).
+       Needed: the same bound when the ports are Werner-Holevo calls, i.e. with the transposes of Psi absorbed.
+  (L1)+(L2) give R <= 2 + max_k n_k <= q + 1 on every order, alternating ones included, i.e. Conjecture 15.3:
+  h_q <= sqrt(q+1)/4 and Omega(d^2) at constant eps < 1/4. The PBT form also explains the saturation point:
+  n/(n+d^2-1) reaches a constant exactly at n ~ d^2.
+- Status: neither lemma is proved. (L2) is the same missing transposed stair-operator bound as §10.19(i)/(l).
+  (L1) is new and is the specific obstacle for alternating orders, where both branches have reversed pairs.
+  For alternating orders the two-sided version of (L1) is needed (receiver of P on branch 0, receiver of the
+  reference on branch 1); the ABA excess 0.8 over the one-sided 3 is the size of that second-side term at q = 3.
+
+### §10.19(q) Exact test of the "one receiver" lemma (L1): A,B,B (Dec 13) [NUMERICAL, exact two-sided SDP]
+sw_sdp3.py, DIAGOBJ=1, TMAX=4 (the through-line cut that is exact for AAB, §10.19(k)); Clarabel "optimal_inaccurate".
+| d | 6 | 7 | 8 |
+|---|---|---|---|
+| h_ABB | .304507 | .318737 | .330124 |
+| h_AB (exact, §10.18) | .2922 | .3093 | .3227 |
+| difference | .0123 | .0094 | .0074 |
+The difference times d^2 is .44, .46, .47: ABB - AB ~ 0.46/d^2 -> 0. So at d = inf the second B adds nothing to the
+two-sided coherence, R_ABB = R_AB = 3, while a second A placed before B adds a full unit (R_AAB = 4). Also h_ABB(6)
+equals h_BAA(6) = .3045 (§10.18), a time-reversal symmetry. This is the first exact two-sided evidence for (L1).
+
+Unit formula consistent with every value we have (exact or one-sided, d -> inf):
+    R(order) = 2 + max_k #{A calls before B_k} + max_j #{B calls before A_j}     (R = 1 if only one call type occurs)
+  A 1, AA ~1.1, AB 3, AAB 4, ABB 3, BAA 3, ABA = BAB 4 (data 3.8-4.0), AAAB 5 (one-sided ~5), AABB 4 (one-sided ~4).
+  Reading: forward pairs (A before B) count once per A for the single B that receives the input; reversed pairs
+  (B before A) count once per B for the single A that delivers the output. Repeating the receiving letter adds nothing.
+Consequence: for every order R <= q + 1, with equality exactly on the alternating family (AB)^m, where the formula gives
+2 + m + (m - 1) = 2m + 1 = q + 1. So the formula, if true, is precisely Conjecture 15.3 (h_q <= sqrt(q+1)/4) and gives
+Omega(d^2) at every constant eps < 1/4. The two lemmas needed are (L1) for each side (a classical receiver of the
+input and a classical deliverer of the output) and (L2) port additivity with Werner-Holevo ports.
