@@ -1,0 +1,736 @@
+import Indefinite
+
+/-! Axiom audit of the paper endpoints.  Every line must report exactly
+`[propext, Classical.choice, Quot.sound]` (or a subset).  `Checks/AxiomsAll.lean` checks every
+other declaration of the package as well. -/
+
+-- Theorem 1 (Exact simulation)
+#print axioms Indefinite.exact_simulation
+-- Q₀(d) = ∞, in the October form (no exact simulation on all pairs of channels)
+#print axioms Indefinite.no_bounded_circuit
+-- eq. (reflection), as displayed and in Kraus form
+#print axioms Indefinite.switch_reflection_apply
+#print axioms Indefinite.switch_reflection
+#print axioms Indefinite.switch_reflection_apply_mix
+-- D_U is a uniform mixture of two unitaries
+#print axioms Indefinite.mixKraus_mem_unitaryGroup
+-- eq. (equal-response)
+#print axioms Indefinite.response_x
+#print axioms Indefinite.response_y
+-- the sign form J_q: the two rules and anti-Hermiticity
+#print axioms ICO.BudgetQueryTree.Tree.twistForm_core
+#print axioms ICO.BudgetQueryTree.Tree.twistForm_antisymm
+-- path expansion of an adaptive circuit
+#print axioms ICO.BudgetQueryTree.Tree.channel_map_eq_ofKraus
+-- two Kraus representations of one map
+#print axioms Indefinite.kraus_two_decomposition
+
+-- Theorem 2, remarks: zero calls give error at least 1/2; at 1/2 two calls suffice
+#print axioms Indefinite.zero_call_error
+#print axioms Indefinite.measureControl_error
+-- Theorem 3, switch part: the 12-block test (O(1/p) calls) and the Ω(1/p) lower bound
+#print axioms Indefinite.switch_test
+#print axioms Indefinite.switch_lower_bound
+#print axioms Indefinite.process_distance
+#print axioms Indefinite.switch_test_is_process
+#print axioms Indefinite.switch_upper_bound_process
+#print axioms Indefinite.process_fresh_basis
+#print axioms Indefinite.process_distance_fresh
+#print axioms Indefinite.switch_lower_bound_fresh
+-- visibility of the switch and the noise models (Section 5)
+#print axioms Indefinite.visibility_eq_commutator
+#print axioms Indefinite.two_minusProbability_eq_visibility
+#print axioms Indefinite.visibility_dephasing
+#print axioms Indefinite.visibility_depolarizing
+#print axioms Indefinite.visibility_twirledDephasing
+#print axioms Indefinite.block_minus_dephasing
+#print axioms Indefinite.block_minus_depolarizing
+#print axioms Indefinite.block_strength
+#print axioms Indefinite.haar_average_dephasing
+#print axioms Indefinite.haar_average_promise
+#print axioms Indefinite.infidelity_promiseDephasing
+#print axioms Indefinite.infidelity_promiseDepolarizing
+-- Appendix I: two devices, MED², the coin mixture
+#print axioms Indefinite.two_device_blocks
+#print axioms Indefinite.two_device_strength
+#print axioms Indefinite.med2_estimate
+#print axioms Indefinite.med2_estimate_calls
+#print axioms Indefinite.med2_estimate_bundled
+#print axioms Indefinite.two_device_trials_process
+#print axioms Indefinite.mean_one_sub_med2
+#print axioms Indefinite.med2_large_whp
+#print axioms Indefinite.visibility_coin_mixture
+-- Appendix B: the selector channel
+#print axioms Indefinite.selector_switch
+-- Theorem 3, ordinary part, and the two-device and coin-mixture lower bounds
+#print axioms Indefinite.ordinary_lower_bound
+#print axioms Indefinite.two_device_lower_bound
+#print axioms Indefinite.coin_mixture_lower_bound
+#print axioms Indefinite.coinMixtureKraus_complete
+#print axioms Indefinite.ofKraus_coinMixtureKraus
+-- Lemma 7 (a hidden measurement) and Lemma 12 (one recorded measurement)
+#print axioms Indefinite.hidden_measurement
+#print axioms Indefinite.hidden_measurement_fixed
+#print axioms Indefinite.HM.one_recorded_measurement
+-- Proposition 8 (the cubic bound on a qubit)
+#print axioms Indefinite.qubit_cubic_lower_bound
+-- Proposition 13 (an ordinary test)
+#print axioms Indefinite.ordinary_test
+#print axioms Indefinite.ordinary_test_noise
+#print axioms Indefinite.isMeasurementMixture_dephasing
+#print axioms Indefinite.isMeasurementMixture_twirledDephasing
+-- Theorems 2, 5 and 6 (query cost of simulating the switch)
+#print axioms Indefinite.simulation_upper_bound
+#print axioms Indefinite.simulation_lower_bound
+#print axioms Indefinite.simulation_lower_bound_plus
+#print axioms Indefinite.qubits_query_cost
+#print axioms Indefinite.piKraus_complete
+#print axioms Indefinite.batchKraus_complete
+#print axioms Indefinite.three_batch_simulation
+#print axioms Indefinite.ThreeBatch.exists_tree
+#print axioms Indefinite.separate_budgets_upper
+#print axioms Indefinite.separate_budgets_lower
+-- Lemmas 4, 9, 10 and 11 (non-frozen Tier C lemmas)
+#print axioms Indefinite.TC.lemma4
+#print axioms Indefinite.TC.lemma9
+#print axioms Indefinite.TC.lemma10
+#print axioms Indefinite.TC.lemma11
+-- Tier D: general flagged phase-flip impossibility (Section 1 & Section 2, TD-12)
+#print axioms Indefinite.TD.flaggedFlipWith_pure_prob_eq_zero
+#print axioms Indefinite.TD.flaggedFlip_prob_eq_zero
+#print axioms Indefinite.TD.exact_simulation_of_flaggedFlip
+#print axioms Indefinite.TD.flaggedFlip_zero_satisfiable
+#print axioms Indefinite.TD.flaggedFlipAt_known_basis
+-- Tier D: known-basis Pauli channel exact switch simulation (Section 1 & Section 6, TD-04/05/06)
+#print axioms Indefinite.TD.pauli_switch_exact
+#print axioms Indefinite.TD.pauli_switch_exact_second
+#print axioms Indefinite.TD.pauliChannel_choi_rank
+#print axioms Indefinite.TD.coin_exact
+-- Tier D: known-V port factorisation (Section 4.2, TD-28)
+#print axioms Indefinite.TD.knownV_factorisation
+#print axioms Indefinite.TD.knownV_factorisation_registers
+-- Tier D: known-basis ordinary test (Section 6, TD-07)
+#print axioms Indefinite.TD.known_basis_test
+#print axioms Indefinite.TD.known_basis_test_kraus
+-- Tier D: MED / MED² ordinary estimation lower bound (Section 6 & Appendix I, TD-34)
+#print axioms Indefinite.TD.estimate_med2_lower_bound
+#print axioms Indefinite.TD.estimate_med_lower_bound
+#print axioms Indefinite.TD.estimate_med2_lower_bound_explicit
+#print axioms Indefinite.TD.estimate_med_lower_bound_explicit
+-- Tier D: single-call switch noise bound and distinguishing gap (Section 5.2, TD-29/30)
+#print axioms Indefinite.TD.switch_two_uses_close
+#print axioms Indefinite.TD.switch_two_uses_close_dephasing
+#print axioms Indefinite.TD.switch_two_uses_close_depolarizing
+#print axioms Indefinite.TD.replace_switches
+#print axioms Indefinite.TD.replaced_ordinary
+#print axioms Indefinite.TD.switch_calls_gap
+#print axioms Indefinite.TD.switch_calls_accept_gap
+#print axioms Indefinite.TD.switch_calls_gap_tendsto
+-- Tier D: Theorem 1 control-as-input and Theorem 3 arbitrary-Kraus wrappers
+#print axioms Indefinite.TD.no_bounded_circuit_full
+#print axioms Indefinite.TD.no_zero_error_full
+#print axioms Indefinite.TD.ordinary_lower_bound_kraus
+-- Tier D: mixed-unitary contractions, selector preservation, and uniform-mixture approximation (Appendix B.4, TD-20/23/24)
+#print axioms Indefinite.TD.contraction_sign_realization
+#print axioms Indefinite.TD.contraction_eq_average_unitaries
+#print axioms Indefinite.TD.svd_sign_realization
+#print axioms Indefinite.TD.selector_isUnitaryMixture
+#print axioms Indefinite.TD.selector_isMixedUnitary
+#print axioms Indefinite.TD.simulationError_lipschitz
+#print axioms Indefinite.TD.plusError_lipschitz
+#print axioms Indefinite.TD.exists_uniform_approx
+#print axioms Indefinite.TD.simulationError_le_of_uniform
+#print axioms Indefinite.TD.plusError_le_of_uniform
+#print axioms Indefinite.TD.exists_uniform_simulationError_gt
+#print axioms Indefinite.TD.exists_uniform_plusError_gt
+-- V2 interface (diamond all-references equivalence, channel invariance, flag targets, fixed-error uniform bridge)
+#print axioms Indefinite.V2.diamond_iff_all_references
+#print axioms Indefinite.V2.switch_eq_of_representatives
+#print axioms Indefinite.V2.error_eq_of_representatives
+#print axioms Indefinite.V2.promise_iff
+#print axioms Indefinite.V2.low_must_change
+#print axioms Indefinite.V2.high_must_change
+#print axioms Indefinite.V2.fixed_family_bound
+#print axioms Indefinite.V2.fixed_uniform_of_members
+-- V2 Proposition 9: mixed-unitary and uniform-mixture fixed-error lower bounds
+#print axioms Indefinite.V2.fixedBoxA_isMixedUnitary
+#print axioms Indefinite.V2.fixedBoxB_isMixedUnitary
+#print axioms Indefinite.V2.fixedMembersMixed
+#print axioms Indefinite.V2.fixedFam_in_mixedPair
+#print axioms Indefinite.V2.fixed_mixed_lower_bound_padded
+#print axioms Indefinite.V2.fixed_mixed_lower_bound
+#print axioms Indefinite.V2.fixed_uniform_lower_bound
+-- V2 Corollary 20: two-device MED / MED² estimation lower & switch-assisted upper bounds
+#print axioms Indefinite.V2.fourier_med2
+#print axioms Indefinite.V2.fourier_med
+#print axioms Indefinite.V2.pair_estimate_lower_bound
+#print axioms Indefinite.V2.tree_to_pairLaw_estimateWithinProbability
+#print axioms Indefinite.V2.ordinary_estimate_lower_bound
+#print axioms Indefinite.V2.ordinary_estimate_med2_lower_bound
+#print axioms Indefinite.V2.ordinary_estimate_med_lower_bound
+#print axioms Indefinite.V2.med2_estimate_upper_bound
+#print axioms Indefinite.V2.med_estimate_upper_bound
+#print axioms Indefinite.V2.switch_estimate_upper_bound
+-- V2 Lemma 19 (Haar L² recording step) and Theorem 4 (slot-model embedding & block-switch call accounting)
+#print axioms Indefinite.V2.linProjL2_eq_starProjection
+#print axioms Indefinite.V2.linProjL2_opNorm_le
+#print axioms Indefinite.V2.one_recorded_measurement_L2
+#print axioms Indefinite.V2.adaptive_tree_to_queryProcess_acceptProbability
+#print axioms Indefinite.V2.adaptive_tree_switch_lower_bound
+#print axioms Indefinite.V2.adaptive_tree_switch_lower_bound_fresh
+#print axioms Indefinite.V2.blockSwitchTree_switch_lower_bound
+#print axioms Indefinite.V2.blockSwitchTree_switch_lower_bound_fresh
+#print axioms Indefinite.V2.block_switch_query_cost
+#print axioms Indefinite.V2.theorem4_v2
+-- V2 Lemmas 6, 11, and 18 (orthogonal discarded remainder, Wishart radial factorization, unified selector)
+#print axioms Indefinite.V2.orthogonal_discarded_remainder
+#print axioms Indefinite.V2.orthogonal_discarded_remainder_state
+#print axioms Indefinite.V2.orthogonal_discarded_remainder_unitary_covariant
+#print axioms Indefinite.V2.radial_factorization_integral
+#print axioms Indefinite.V2.wishart_traceOne_moments_eq
+#print axioms Indefinite.V2.wishart_unnormalized_moments_gamma_ratio
+#print axioms Indefinite.V2.wishart_traceOne_clipped_moments
+#print axioms Indefinite.V2.selector_unified
+#print axioms Indefinite.V2.selector_unified_exact
+#print axioms Indefinite.V2.selector_unified_channel
+-- V2 Lemma 15: mixed-unitary active boxes and convex closure
+#print axioms Indefinite.V2.convexClosure_mixedUnitary
+#print axioms Indefinite.V2.lowActive_realizes
+#print axioms Indefinite.V2.highActive_realizes
+#print axioms Indefinite.V2.lowActiveBox_isMixedUnitary
+#print axioms Indefinite.V2.lowActiveBox_realizes
+#print axioms Indefinite.V2.highActiveBoxA_isMixedUnitary
+#print axioms Indefinite.V2.highActiveBoxA_realizes
+#print axioms Indefinite.V2.highBoxB_isMixedUnitary
+#print axioms Indefinite.V2.mixActiveBox_isMixedUnitary
+-- V2 Reductions (exact 6n high, exact 6n path-0 low, 8n full low reductions)
+#print axioms Indefinite.V2.high_full_reduction_v2
+#print axioms Indefinite.V2.channelError_highReduceTreeAdapt_boxA2_v2
+#print axioms Indefinite.V2.channelError_highReduceTreeAdapt_mixA2_v2
+#print axioms Indefinite.V2.low_path_reduction_v2
+#print axioms Indefinite.V2.low_full_reduction_v2
+#print axioms Indefinite.V2.low_full_reduction_v2_of_eight_mul_le
+-- V2 Lemmas 16 & 17 concrete test exports
+#print axioms Indefinite.LApp.lemma9_concrete_BHtSet
+#print axioms Indefinite.LApp.lemma10_concrete_score
+
+-- Reachable supply sectors
+#print axioms Indefinite.LApp.LAppDerivUVAAux.supSlotMatrix_iso_of_lt
+#print axioms Indefinite.LApp.LAppDerivUVAAux.supA_mass_sum_of_le
+#print axioms Indefinite.LApp.LAppDerivUVAAux.sum_normSq_B_orth_eq_sup_of_le
+#print axioms Indefinite.LApp.LAppDerivUVAAux.supA_bad_mass_le_exp_of_le
+
+-- Derivative bounds
+#print axioms Indefinite.LApp.derivU_h_sq_le
+#print axioms Indefinite.LApp.derivU_sq_le
+#print axioms Indefinite.LApp.derivU_le
+#print axioms Indefinite.LApp.LAppDerivUVAux.supSlotMatrixB'_iso
+
+-- Mixed and uniform promises
+#print axioms Indefinite.V2.accurateOn_mixedPair_of_uniform
+#print axioms Indefinite.V2.small_error_mixed_8n
+#print axioms Indefinite.V2.simulation_lower_bound_mixed
+#print axioms Indefinite.V2.simulation_lower_bound_uniform
+#print axioms Indefinite.V2.separate_budgets_errLE_mixed
+#print axioms Indefinite.V2.separate_budgets_lower_mixed
+#print axioms Indefinite.V2.separate_budgets_lower_uniform
+#print axioms Indefinite.V2.pullback_low_instance
+#print axioms Indefinite.V2.pullback_high_instance
+#print axioms Indefinite.V2.backward_mixed_target
+
+-- Additional references in the version 2 theorem map
+#print axioms Indefinite.HM.circuit_bound
+#print axioms Indefinite.IsMeasurementMixture
+#print axioms Indefinite.LApp.BHtSet
+#print axioms Indefinite.LApp.DvLow
+#print axioms Indefinite.LApp.exists_weighted_design
+#print axioms Indefinite.LApp.highC
+#print axioms Indefinite.LApp.highCu
+#print axioms Indefinite.LApp.highWeightData
+#print axioms Indefinite.LApp.lemma10TwoListOn
+#print axioms Indefinite.LApp.lemma9StatementOn_of_pathZero
+#print axioms Indefinite.LApp.lemma9StatementOn_of_portBound
+#print axioms Indefinite.LC.BackwardData
+#print axioms Indefinite.LC.WeightData.aStar
+#print axioms Indefinite.LC.branchB2
+#print axioms Indefinite.LC.haar2
+#print axioms Indefinite.LC.krausOf_boxB2
+#print axioms Indefinite.LC.mu1
+#print axioms Indefinite.OrdTest.otMix_visibility
+#print axioms Indefinite.PBT.portBound
+#print axioms Indefinite.TC.CenteredTestInstance
+#print axioms Indefinite.TC.CenteredTestInstance.le_two_mul_sqrt_of_error
+#print axioms Indefinite.TC.CenteredTestInstance.mean
+#print axioms Indefinite.TC.ErrLEOnFam2
+#print axioms Indefinite.TC.lemma10StatementOn_of_twoListOn
+#print axioms Indefinite.ThreeBatch
+#print axioms Indefinite.ThreeBatch.channel
+#print axioms Indefinite.UB.PortData.progT
+#print axioms Indefinite.UB.PortData.progT_expect
+#print axioms Indefinite.UB.PortData.retrieval_gram
+#print axioms Indefinite.UB.TwoProg.finite_word_bounds
+#print axioms Indefinite.UB.TwoProg.list_prod_commutator_bounds
+#print axioms Indefinite.UB.TwoProg.word_factor_bounds
+#print axioms Indefinite.UB.UBTheoremsAux.equal_batch_param
+#print axioms Indefinite.UB.crossP
+#print axioms Indefinite.UB.crossX
+#print axioms Indefinite.UB.exists_oneA_tree
+#print axioms Indefinite.UB.exists_tree_oneA
+#print axioms Indefinite.UB.expect_Zop_sq_le_sq
+#print axioms Indefinite.UB.lemma11
+#print axioms Indefinite.UB.lemma11_iv
+#print axioms Indefinite.UB.norm_Dop_mul_progT_le
+#print axioms Indefinite.UB.norm_postD_mul_postBProj_le
+#print axioms Indefinite.UB.oneAChannel_oneACircuit
+#print axioms Indefinite.UB.oneACircuitChannel
+#print axioms Indefinite.UB.oneALam_norm
+#print axioms Indefinite.UB.oneA_ctrl
+#print axioms Indefinite.UB.oneA_error
+#print axioms Indefinite.UB.oneA_map
+#print axioms Indefinite.UB.oneA_route_one_pt
+#print axioms Indefinite.UB.one_kronecker_postBProj
+#print axioms Indefinite.UB.postBProj
+#print axioms Indefinite.UB.postBProj_mul_postD_mul_postBProj
+#print axioms Indefinite.UB.postCalls_finite_word_bounds
+#print axioms Indefinite.UB.separate_budgets_upper'
+#print axioms Indefinite.UB.simulation_upper_bound_explicit
+#print axioms Indefinite.UB.three_batch_exists
+#print axioms Indefinite.UB.trace_hermCoord_mul
+#print axioms Indefinite.UB.twoProgOf_finite_word_bounds
+#print axioms Indefinite.UB.twoProgPostCalls
+#print axioms Indefinite.UB.twoProgPostCalls_operators
+#print axioms Indefinite.V2.AccurateOn
+#print axioms Indefinite.V2.BackwardMixedTarget
+#print axioms Indefinite.V2.BlockSwitchTree
+#print axioms Indefinite.V2.FamilyIn
+#print axioms Indefinite.V2.FixedMixedTarget
+#print axioms Indefinite.V2.HaarL2
+#print axioms Indefinite.V2.MixedPair
+#print axioms Indefinite.V2.OrdinaryEstimateTarget
+#print axioms Indefinite.V2.PairLaw
+#print axioms Indefinite.V2.RealizesActive
+#print axioms Indefinite.V2.Zslice_pos
+#print axioms Indefinite.V2.accurateOn_reduceTreeGen_of_uniform
+#print axioms Indefinite.V2.blockSwitch_to_pairLaw_prob_eq
+#print axioms Indefinite.V2.condAffineSubspace
+#print axioms Indefinite.V2.dependsOnL2
+#print axioms Indefinite.V2.errLEOnFam2_of_highReduceTreeAdapt
+#print axioms Indefinite.V2.highMark_eq
+#print axioms Indefinite.V2.incoming
+#print axioms Indefinite.V2.lowGo_live_eq
+#print axioms Indefinite.V2.markMap_coreOp_bot
+#print axioms Indefinite.V2.mixActiveBox_map
+#print axioms Indefinite.V2.queryProcess_estimate_lower_bound
+#print axioms Indefinite.V2.queryProcess_to_pairLaw
+#print axioms Indefinite.V2.queryProcess_to_pairLaw_event
+#print axioms Indefinite.V2.selectorChannelGen_congr
+#print axioms Indefinite.V2.separated
+#print axioms Indefinite.V2.simulation_lower_bound_plus_uniform
+#print axioms Indefinite.V2.simulation_lower_bound_plus_uniform_of_mixed
+#print axioms Indefinite.V2.sliceCoordMap_isometry
+#print axioms Indefinite.V2.traceOneMiddleData_eq_middleData
+#print axioms Indefinite.V2.traceOneWeight
+#print axioms Indefinite.V2.tree_to_pairLaw
+#print axioms Indefinite.allPlusProbability
+#print axioms Indefinite.batch
+#print axioms Indefinite.bellPairInput
+#print axioms Indefinite.blockTrialProcess
+#print axioms Indefinite.boxCalls
+#print axioms Indefinite.dephasing
+#print axioms Indefinite.mixKraus
+#print axioms Indefinite.piKraus
+#print axioms Indefinite.plusSwitchChannel
+#print axioms Indefinite.promiseDephasing
+#print axioms Indefinite.promiseDepolarizing
+#print axioms Indefinite.simulationError
+#print axioms Indefinite.twirledDephasing
+
+-- Additional references in the version 2 theorem map
+#print axioms Indefinite.V2.highBoxB_pass
+#print axioms Indefinite.V2.highBoxB_realizes
+#print axioms Indefinite.V2.highBoxB_sectors
+
+-- Witnesses and scope checks
+#print axioms Indefinite.LApp.Design.moment3_eq_haar
+#print axioms Indefinite.LApp.Design.quartic_moment_haar
+#print axioms Indefinite.LApp.Design.shadow_mean_eq_haar
+#print axioms Indefinite.LApp.Design.shadow_second_eq_haar
+#print axioms Indefinite.LApp.derivVG_le
+#print axioms Indefinite.SupplyCounterexamples.not_sum_normSq_B_orth_eq_sup
+#print axioms Indefinite.SupplyCounterexamples.not_supA_mass_sum
+#print axioms Indefinite.SupplyCounterexamples.not_supSlotMatrix_iso
+#print axioms Indefinite.V2.blockSwitchDistinguishes
+#print axioms Indefinite.V2.blockSwitchTree_min_call_bounds
+#print axioms Indefinite.V2.blockSwitchTree_switch_upper_bound
+#print axioms Indefinite.V2.highPolicy
+#print axioms Indefinite.V2.lowPolicy
+#print axioms Indefinite.V2.switchTrialTree
+#print axioms Indefinite.V2.switchTrialTree_accept
+#print axioms Indefinite.LApp.lemma10_concrete_design
+#print axioms Indefinite.LApp.weighted_tests_equal_budget
+
+/-! Continuous Haar observations, path-only tests and exact model bridges. -/
+
+-- theorem 1
+#print axioms Indefinite.V2.simulationFeasible
+#print axioms Indefinite.V2.simulationQueryCost
+#print axioms Indefinite.V2.simulationQueryCost_eq_top_iff
+#print axioms Indefinite.V2.simulationQueryCost_zero
+#print axioms Indefinite.V2.simulation_all_channels_iff
+
+-- theorem 2
+#print axioms Indefinite.V2.ReachableWord
+#print axioms Indefinite.V2.identical_from_path_tests
+#print axioms Indefinite.V2.mixed_from_path_tests
+#print axioms Indefinite.V2.prune_forbidden_queries
+#print axioms Indefinite.V2.recost_of_path_lengths
+#print axioms Indefinite.V2.restrict_paths_on_promise
+#print axioms Indefinite.V2.simulationFeasible_upper
+#print axioms Indefinite.V2.simulationQueryCost_bounds
+#print axioms Indefinite.V2.simulationQueryCost_finite
+#print axioms Indefinite.V2.simulationQueryCost_half
+#print axioms Indefinite.V2.simulationQueryCost_le_iff
+#print axioms Indefinite.V2.simulationQueryCost_le_iff_paths
+#print axioms Indefinite.V2.simulationQueryCost_le_iff_reachable
+#print axioms Indefinite.V2.simulationQueryCost_minimum
+#print axioms Indefinite.V2.simulationQueryCost_path_attained
+#print axioms Indefinite.V2.uniform_from_path_tests
+
+-- theorem 3
+#print axioms Indefinite.LApp.Haar.Full.Unequal.marked_factors_relabel
+#print axioms Indefinite.LApp.Haar.Full.Unequal.order_slots_relabel
+#print axioms Indefinite.LApp.Haar.Full.Unequal.ordinary_factors_relabel
+#print axioms Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit
+#print axioms Indefinite.LApp.Haar.Full.Unequal.weighted_tests_relabel
+#print axioms Indefinite.LApp.Haar.Unequal.bound
+#print axioms Indefinite.LApp.Haar.Unequal.bound_relabel
+#print axioms Indefinite.LApp.Haar.Unequal.short_measurement_support
+#print axioms Indefinite.LApp.Haar.Unequal.short_ordinary_factors
+#print axioms Indefinite.V2.boxCalls_le_iff_paths
+#print axioms Indefinite.V2.le_simulationMinimaxError_iff
+#print axioms Indefinite.V2.separateBudgetErrors
+#print axioms Indefinite.V2.separateBudgetErrors_iff_reachable
+#print axioms Indefinite.V2.simulationMinimaxError
+#print axioms Indefinite.V2.simulationMinimaxError_bounds
+#print axioms Indefinite.V2.simulationWorstCaseError
+#print axioms Indefinite.V2.simulationWorstCaseError_le_iff
+
+-- theorem 4
+#print axioms Indefinite.V2.SamplesControlBit
+#print axioms Indefinite.V2.binaryControlTV
+#print axioms Indefinite.V2.binaryControlTV_eq_abs_minus
+#print axioms Indefinite.V2.control_bit_sampler_comparison
+#print axioms Indefinite.V2.control_bit_sampler_gap
+#print axioms Indefinite.V2.control_bit_sampler_lower_bound
+#print axioms Indefinite.V2.samplerMinusGap
+
+-- proposition 7
+#print axioms Indefinite.UB.oneA_exact_branch
+#print axioms Indefinite.UB.oneA_exact_branch_map
+
+-- lemma 8
+#print axioms Indefinite.LApp.Haar.Coeff.a_second_of_path_score
+#print axioms Indefinite.LApp.Haar.Full.U_centeredTestInstance
+#print axioms Indefinite.LApp.Haar.Full.U_centeredTestInstance_coeff
+#print axioms Indefinite.LApp.Haar.Full.U_centeredTestInstance_gen
+#print axioms Indefinite.LApp.Haar.Full.U_centeredTestInstance_mean
+#print axioms Indefinite.LApp.Haar.Full.U_centeredTestInstance_normD_add_normM
+#print axioms Indefinite.LApp.Haar.Full.a_second_bound_of_error
+#print axioms Indefinite.LApp.Haar.Full.abs_signed_loss
+#print axioms Indefinite.LApp.Haar.Full.abs_star_loss
+#print axioms Indefinite.LApp.Haar.Full.gen_isHermitian
+#print axioms Indefinite.LApp.Haar.Full.hasDerivAt_corr_uFlow2
+#print axioms Indefinite.LApp.Haar.Full.ideal_parity_trace
+#print axioms Indefinite.LApp.Haar.Full.signed_Msecond
+#print axioms Indefinite.LApp.Haar.Full.signed_loss_of_error
+#print axioms Indefinite.LApp.Haar.Full.signed_wrong_mass
+#print axioms Indefinite.LApp.Haar.regime2
+#print axioms Indefinite.LApp.Haar.regime2_from_path17
+#print axioms Indefinite.LApp.Haar.regime2_instance_explicit
+#print axioms Indefinite.LApp.Haar.regime_high
+#print axioms Indefinite.LApp.LowFull.scaled_instance_of_lowTest2_of_pathZero
+#print axioms Indefinite.LApp.LowFull.sigma_insert_of_pathZero
+#print axioms Indefinite.LApp.LowFull.signedMean
+#print axioms Indefinite.LApp.LowFull.toBackwardData
+#print axioms Indefinite.LApp.LowFull.toCenteredTestInstance
+#print axioms Indefinite.V2.BackwardMixedFullPauliTarget
+#print axioms Indefinite.V2.BackwardMixedFullPauliTarget.toBackwardMixedTarget
+#print axioms Indefinite.V2.BackwardMixedTarget.cubic
+#print axioms Indefinite.V2.FullPauliWitness
+#print axioms Indefinite.V2.FullPauliWitness.expansions
+#print axioms Indefinite.V2.PauliCoordinates
+#print axioms Indefinite.V2.backward_from_path_tests
+#print axioms Indefinite.V2.backward_mixed_full_pauli
+#print axioms Indefinite.V2.cubic_error_from_path_tests
+#print axioms Indefinite.V2.fullReturnGenerator
+#print axioms Indefinite.V2.fullReturnRotation
+#print axioms Indefinite.V2.fullReturnRotation_off
+#print axioms Indefinite.V2.fullReturnRotation_on
+#print axioms Indefinite.V2.full_high_of_signed_loss
+#print axioms Indefinite.V2.high_full_pauli_witness
+#print axioms Indefinite.V2.low_full_pauli_witness
+#print axioms Indefinite.V2.nonzero_pauli_properties
+#print axioms Indefinite.V2.pullback_low_pauli_full
+#print axioms Indefinite.V2.return_flow_get
+
+-- lemma 10
+#print axioms Indefinite.haar_average_dephasing_nonempty
+#print axioms Indefinite.hidden_measurement_haar
+
+-- lemma 11
+#print axioms Indefinite.UB.norm_expect_Zop_sq_uniform
+#print axioms Indefinite.V2.traceOneDensity
+#print axioms Indefinite.V2.traceOneLaw
+#print axioms Indefinite.V2.traceOneLaw_isProbabilityMeasure
+#print axioms Indefinite.V2.traceOneLaw_moments
+#print axioms Indefinite.V2.traceOneLaw_program
+#print axioms Indefinite.V2.traceOneLaw_support
+#print axioms Indefinite.V2.wishart_traceOne_clipped_moments_uniform
+
+-- lemma 15
+#print axioms Indefinite.LApp.Haar.PhysicalOracleLaw17
+#print axioms Indefinite.LApp.Haar.physical17_oracleLaw
+#print axioms Indefinite.LApp.Haar.physical17_protocol
+#print axioms Indefinite.LApp.Haar.recordProtocol17
+#print axioms Indefinite.V2.PathZero.ExactLowPair
+#print axioms Indefinite.V2.PathZero.exact_low_pair
+#print axioms Indefinite.V2.PathZero.keyPad
+#print axioms Indefinite.V2.PathZero.lowActiveBox_eq_ensemble
+#print axioms Indefinite.V2.PathZero.lowCoins_exist
+#print axioms Indefinite.V2.PathZero.lowEnsemble
+#print axioms Indefinite.V2.PathZero.lowK
+#print axioms Indefinite.V2.PathZero.lowKAvg
+#print axioms Indefinite.V2.PathZero.lowKAvg_eq
+#print axioms Indefinite.V2.PathZero.mixed_low_ensemble
+#print axioms Indefinite.V2.PathZero.moment_cross
+#print axioms Indefinite.V2.PathZero.moment_out
+#print axioms Indefinite.V2.PathZero.moment_ret
+
+-- lemma 16
+#print axioms Indefinite.LApp.LowFull.Mtest
+#print axioms Indefinite.LApp.LowFull.Mtest_eq_pathProj_mul_dataOp
+#print axioms Indefinite.LApp.LowFull.abs_wrongMean_le
+#print axioms Indefinite.LApp.LowFull.bellXorCorrected_eq
+#print axioms Indefinite.LApp.LowFull.bellXorFinal_eq
+#print axioms Indefinite.LApp.LowFull.c0Full
+#print axioms Indefinite.LApp.LowFull.c0Full_pos
+#print axioms Indefinite.LApp.LowFull.ideal_expect_corr_congr
+#print axioms Indefinite.LApp.LowFull.lowCorr
+#print axioms Indefinite.LApp.LowFull.lowGen
+#print axioms Indefinite.LApp.LowFull.lowGen_eq_pathProj_mul_dataOp
+#print axioms Indefinite.LApp.LowFull.mean
+#print axioms Indefinite.LApp.LowFull.mean_eq
+#print axioms Indefinite.LApp.LowFull.mean_ge_full
+#print axioms Indefinite.LApp.LowFull.mean_withControl_eq
+#print axioms Indefinite.LApp.LowFull.mixed_corrected_split
+#print axioms Indefinite.LApp.LowFull.normM
+#print axioms Indefinite.LApp.LowFull.normM_le_CLemma9
+#print axioms Indefinite.LApp.LowFull.pullback_low_unsigned
+#print axioms Indefinite.LApp.LowFull.signedMean_withControl_eq
+#print axioms Indefinite.LApp.LowFull.tagged_pairs_of_path_zero
+#print axioms Indefinite.LApp.LowFull.w
+#print axioms Indefinite.LApp.LowFull.wrongMean
+#print axioms Indefinite.LApp.LowFull.wrongVector
+#print axioms Indefinite.LApp.LowFull.wrong_L2_le_equal
+#print axioms Indefinite.LApp.LowFull.wrong_integral_le
+#print axioms Indefinite.LApp.LowFull.wrong_mass_le
+#print axioms Indefinite.V2.LowBellPairsOn
+#print axioms Indefinite.V2.LowFullTaggedPairsOn
+#print axioms Indefinite.V2.LowFullTaggedPairsOn.bell
+#print axioms Indefinite.V2.LowFullTaggedPairsOnXor
+#print axioms Indefinite.V2.full_tagged_pairs_on_original_protocol
+#print axioms Indefinite.V2.lemma16
+#print axioms Indefinite.V2.lemma16_bell
+#print axioms Indefinite.V2.lemma16_xor
+#print axioms Indefinite.V2.liftLowBell_Mlow
+#print axioms Indefinite.V2.lowFullTaggedPairsOnXor_iff
+#print axioms Indefinite.V2.lowPairAlpha
+#print axioms Indefinite.V2.lowPairAlpha_pos
+#print axioms Indefinite.V2.lowPairAlpha_range
+
+-- lemma 17
+#print axioms Indefinite.LApp.Haar.Coeff.DU
+#print axioms Indefinite.LApp.Haar.Coeff.DVG
+#print axioms Indefinite.LApp.Haar.Coeff.DW
+#print axioms Indefinite.LApp.Haar.Full.Unequal.kernel
+#print axioms Indefinite.LApp.Haar.Full.Unequal.kernel_eq_observed
+#print axioms Indefinite.LApp.Haar.Full.Unequal.mark_agreement
+#print axioms Indefinite.LApp.Haar.Full.Unequal.output_operator_eq
+#print axioms Indefinite.LApp.Haar.Full.Unequal.tests
+#print axioms Indefinite.LApp.Haar.Full.Unequal.tests_design_tendsto
+#print axioms Indefinite.LApp.Haar.Full.Unequal.tests_on_records
+#print axioms Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq
+#print axioms Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable
+#print axioms Indefinite.LApp.Haar.Full.XorGood
+#print axioms Indefinite.LApp.Haar.Full.aStar
+#print axioms Indefinite.LApp.Haar.Full.aStar_eq
+#print axioms Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error
+#print axioms Indefinite.LApp.Haar.Full.bellXorCorrected_eq
+#print axioms Indefinite.LApp.Haar.Full.bellXorCorrected_split
+#print axioms Indefinite.LApp.Haar.Full.bellXorFinal_eq
+#print axioms Indefinite.LApp.Haar.Full.bellXorFinal_split
+#print axioms Indefinite.LApp.Haar.Full.controlXor
+#print axioms Indefinite.LApp.Haar.Full.cook
+#print axioms Indefinite.LApp.Haar.Full.corr
+#print axioms Indefinite.LApp.Haar.Full.corrected
+#print axioms Indefinite.LApp.Haar.Full.ctrlBotProj
+#print axioms Indefinite.LApp.Haar.Full.ctrlPathProj
+#print axioms Indefinite.LApp.Haar.Full.design_kernel_eq_weight
+#print axioms Indefinite.LApp.Haar.Full.isClosed_good
+#print axioms Indefinite.LApp.Haar.Full.joint_operator
+#print axioms Indefinite.LApp.Haar.Full.kernel
+#print axioms Indefinite.LApp.Haar.Full.kernel_eq_observed
+#print axioms Indefinite.LApp.Haar.Full.lemma17
+#print axioms Indefinite.LApp.Haar.Full.lemma17_physical
+#print axioms Indefinite.LApp.Haar.Full.lemma17_physical_xor
+#print axioms Indefinite.LApp.Haar.Full.lemma17_records
+#print axioms Indefinite.LApp.Haar.Full.normFirst
+#print axioms Indefinite.LApp.Haar.Full.normSecond
+#print axioms Indefinite.LApp.Haar.Full.normW
+#print axioms Indefinite.LApp.Haar.Full.normW_bound
+#print axioms Indefinite.LApp.Haar.Full.norm_bounds
+#print axioms Indefinite.LApp.Haar.Full.norm_bounds_finite
+#print axioms Indefinite.LApp.Haar.Full.norm_set
+#print axioms Indefinite.LApp.Haar.Full.observedLaw_eq
+#print axioms Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity
+#print axioms Indefinite.LApp.Haar.Full.observedTest_independent
+#print axioms Indefinite.LApp.Haar.Full.recordBase
+#print axioms Indefinite.LApp.Haar.Full.recordDensity
+#print axioms Indefinite.LApp.Haar.Full.recorded_branch
+#print axioms Indefinite.LApp.Haar.Full.sandwich
+#print axioms Indefinite.LApp.Haar.Full.score_ge
+#print axioms Indefinite.LApp.Haar.Full.tests
+#print axioms Indefinite.LApp.Haar.Full.tests_derivatives_eq
+#print axioms Indefinite.LApp.Haar.Full.tests_design_tendsto
+#print axioms Indefinite.LApp.Haar.Full.tests_eq
+#print axioms Indefinite.LApp.Haar.Full.tests_eq_observed
+#print axioms Indefinite.LApp.Haar.Full.tests_integrable
+#print axioms Indefinite.LApp.Haar.Full.tests_mem_closed
+#print axioms Indefinite.LApp.Haar.Full.tests_on_records
+#print axioms Indefinite.LApp.Haar.Full.tests_output_rms
+#print axioms Indefinite.LApp.Haar.Full.tests_variations_eq
+#print axioms Indefinite.LApp.Haar.Full.weightedScoreBothPt
+#print axioms Indefinite.LApp.Haar.Full.weightedScoreBoth_ge
+#print axioms Indefinite.LApp.Haar.Full.xorAStar
+#print axioms Indefinite.LApp.Haar.Full.xorCorrected
+#print axioms Indefinite.LApp.Haar.Full.xorFinal
+#print axioms Indefinite.LApp.Haar.Full.xorGood_tests_iff
+#print axioms Indefinite.LApp.Haar.Full.xorNormFirst
+#print axioms Indefinite.LApp.Haar.Full.xorNormSecond
+#print axioms Indefinite.LApp.Haar.Full.xorNormW
+#print axioms Indefinite.LApp.Haar.Instrument.integral_norm_sq
+#print axioms Indefinite.LApp.Haar.Instrument.isometry
+#print axioms Indefinite.LApp.Haar.Instrument.law
+#print axioms Indefinite.LApp.Haar.Instrument.law_isProbabilityMeasure
+#print axioms Indefinite.LApp.Haar.Unequal.priorInputs
+#print axioms Indefinite.LApp.Haar.Unequal.weights
+#print axioms Indefinite.LApp.Haar.Weights.ePair
+#print axioms Indefinite.LApp.Haar.Weights.jOut
+#print axioms Indefinite.LApp.Haar.Weights.jRef
+#print axioms Indefinite.LApp.Haar.born
+#print axioms Indefinite.LApp.Haar.constants
+#print axioms Indefinite.LApp.Haar.contribution
+#print axioms Indefinite.LApp.Haar.dirK
+#print axioms Indefinite.LApp.Haar.dirK_adjoint_mul
+#print axioms Indefinite.LApp.Haar.effect
+#print axioms Indefinite.LApp.Haar.filterInv
+#print axioms Indefinite.LApp.Haar.first
+#print axioms Indefinite.LApp.Haar.input_test_comparison
+#print axioms Indefinite.LApp.Haar.inputs
+#print axioms Indefinite.LApp.Haar.integral_effect
+#print axioms Indefinite.LApp.Haar.lemma17
+#print axioms Indefinite.LApp.Haar.mark
+#print axioms Indefinite.LApp.Haar.normU
+#print axioms Indefinite.LApp.Haar.norm_bounds
+#print axioms Indefinite.LApp.Haar.observedLaw
+#print axioms Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure
+#print axioms Indefinite.LApp.Haar.observedLaw_unit_vectors
+#print axioms Indefinite.LApp.Haar.outcomeLaw
+#print axioms Indefinite.LApp.Haar.outcomeLaw_quartic
+#print axioms Indefinite.LApp.Haar.outcomeLaw_shadow
+#print axioms Indefinite.LApp.Haar.outcomeLaw_shadow_second
+#print axioms Indefinite.LApp.Haar.rFilt
+#print axioms Indefinite.LApp.Haar.rawEnv
+#print axioms Indefinite.LApp.Haar.rawTests
+#print axioms Indefinite.LApp.Haar.response
+#print axioms Indefinite.LApp.Haar.sampleLaw
+#print axioms Indefinite.LApp.Haar.sampleLaw_isProbabilityMeasure
+#print axioms Indefinite.LApp.Haar.sampleLaw_unit_vectors
+#print axioms Indefinite.LApp.Haar.second
+#print axioms Indefinite.LApp.Haar.uFilt
+#print axioms Indefinite.LApp.Haar.varG
+#print axioms Indefinite.LApp.Haar.varU
+#print axioms Indefinite.LApp.Haar.varV
+#print axioms Indefinite.LApp.Haar.varW
+#print axioms Indefinite.LApp.Haar.weights
+#print axioms Indefinite.LApp.Sampled.derivU_le_equal
+#print axioms Indefinite.LApp.Sampled.derivVG_le
+#print axioms Indefinite.LApp.Sampled.highWeightData
+#print axioms Indefinite.LApp.Sampled.highWeightData_Jout_A_eq
+#print axioms Indefinite.LApp.Sampled.highWeightData_Jout_B_eq
+#print axioms Indefinite.LApp.Sampled.highWeightData_Ui_A_eq
+#print axioms Indefinite.LApp.Sampled.highWeightData_Ui_B_eq
+
+-- lemma 19
+#print axioms Indefinite.V2.linProjL2_eq_self_iff_column_representatives
+#print axioms Indefinite.V2.mem_dependsOnL2_iff_ae_dependsOn
+#print axioms Indefinite.V2.mem_dependsOnL2_iff_exists_representative
+
+-- corollary 20
+#print axioms Indefinite.V2.PairSwitchTree
+#print axioms Indefinite.V2.PairSwitchTree.channel
+#print axioms Indefinite.V2.PairSwitchTree.estimate_lower_bound
+#print axioms Indefinite.V2.PairSwitchTree.gate
+#print axioms Indefinite.V2.PairSwitchTree.gate_blocks
+#print axioms Indefinite.V2.PairSwitchTree.povmLaw_estimates_iff
+#print axioms Indefinite.V2.PairSwitchTree.povm_lower_bound
+#print axioms Indefinite.V2.PairSwitchTree.route
+#print axioms Indefinite.V2.PairSwitchTree.toPairLaw
+#print axioms Indefinite.V2.blockEstimationFeasible
+#print axioms Indefinite.V2.blockEstimationFeasible.to_tree
+#print axioms Indefinite.V2.corollary20
+#print axioms Indefinite.V2.pairEstimationFeasible
+#print axioms Indefinite.V2.pairTreeFeasible
+#print axioms Indefinite.V2.pairTrialTree
+#print axioms Indefinite.V2.pairTrialTree_event
+#print axioms Indefinite.V2.two_device_adaptive_minima
+
+-- proposition 21
+#print axioms Indefinite.V2.fixed_basis_visibility
+#print axioms Indefinite.V2.freshBasisLaw
+#print axioms Indefinite.V2.fresh_basis_visibility
+#print axioms Indefinite.V2.meanDisturbance
+#print axioms Indefinite.V2.meanDisturbance_eq_visibility
+#print axioms Indefinite.V2.proposition21
+
+/-! Direct proofs of the optimized query bounds. -/
+
+-- Theorem 2
+#print axioms Indefinite.V2.theorem2_from_paths
+#print axioms Indefinite.V2.identical_all_from_paths
+#print axioms Indefinite.V2.identicalPlusError
+#print axioms Indefinite.V2.identicalPlusError_eq
+#print axioms Indefinite.V2.identicalPlusError_le_iff
+#print axioms Indefinite.V2.identicalPlusError_le
+#print axioms Indefinite.V2.ThreeBatchAt
+#print axioms Indefinite.V2.ThreeBatchAt.feasible
+#print axioms Indefinite.V2.threeBatchAt_explicit
+
+-- Theorem 3
+#print axioms Indefinite.V2.simulationMinimaxError_bounds_from_paths
+#print axioms Indefinite.V2.separate_channels_lower_from_paths
+#print axioms Indefinite.V2.separate_budgets_lower_from_paths
+#print axioms Indefinite.V2.separateLarge_from_paths
+#print axioms Indefinite.V2.PathSeparate.large
+#print axioms Indefinite.V2.PathSeparate.channels
+#print axioms Indefinite.V2.PathSeparate.minimax
+#print axioms Indefinite.V2.PathSeparate.Low
+#print axioms Indefinite.V2.PathSeparate.High
+#print axioms Indefinite.V2.PathSeparate.Lower
+#print axioms Indefinite.V2.PathSeparate.ChannelLower
+#print axioms Indefinite.V2.regime_low_sep_from_paths
+#print axioms Indefinite.V2.regime_low_sep_from_paths_of_error
+#print axioms Indefinite.V2.regime_high_sep_from_paths
+#print axioms Indefinite.V2.unequal_bound_from_paths
+#print axioms Indefinite.V2.unequal_path_score_loss
+#print axioms Indefinite.V2.unequal_path_response_bound

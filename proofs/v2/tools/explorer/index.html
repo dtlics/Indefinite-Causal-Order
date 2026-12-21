@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Infinite or indefinite · Lean proof explorer · v2.0</title>
+<style>{{style}}</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+ <symbol id="outside" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+ <symbol id="mag" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="m5 8 7 7 7-7"/></symbol>
+ <symbol id="wrap" viewBox="0 0 24 24"><path d="M3 5h18M3 11h14a4 4 0 0 1 0 8h-5m2.5-3L11 19l3.5 3M3 19h3"/></symbol>
+</svg>
+<a href="#reading" id="skip">Skip to the selected result</a>
+<header class="mast">
+ <div class="identity">
+  <svg class="mark" viewBox="0 0 58 40" aria-hidden="true">
+   <path d="M5 9h6c14 0 20 22 34 22h8" stroke="var(--accent)"/>
+   <path d="M5 31h6c14 0 20-22 34-22h8" stroke="var(--paper)" stroke-width="7"/>
+   <path d="M5 31h6c14 0 20-22 34-22h8" stroke="var(--bronze)"/>
+   <g fill="var(--accent)"><circle cx="5" cy="9" r="3.7"/><circle cx="53" cy="31" r="3.7"/></g>
+   <g fill="var(--bronze)"><circle cx="5" cy="31" r="3.7"/><circle cx="53" cy="9" r="3.7"/></g>
+  </svg>
+  <div>
+   <div class="brand">Infinite or indefinite</div>
+   <div class="subtitle">The query cost of simulating the quantum switch</div>
+  </div>
+ </div>
+ <div class="edition">
+  <div><span class="edition-name">Lean proof explorer</span> <span class="version">v2.0</span></div>
+  <div class="date">December 2026 manuscript</div>
+ </div>
+ <button id="openIndex" aria-expanded="false" aria-controls="index"><svg class="ico"><use href="#list"/></svg>Index</button>
+</header>
+<div class="workspace">
+ <div id="veil" hidden></div>
+ <aside id="index" aria-label="Proof index">
+  <div class="navtop">
+   <div class="choices">
+    <button id="resultsButton" aria-pressed="true" aria-controls="entries">Results <span id="resultCount">21</span></button>
+    <button id="definitionsButton" aria-pressed="false" aria-controls="entries">Definitions <span id="definitionCount">14</span></button>
+    <button class="square" id="closeIndex" aria-label="Close index"><svg class="ico"><use href="#cross"/></svg></button>
+   </div>
+   <label class="search"><svg class="ico"><use href="#mag"/></svg>
+    <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search titles or Lean names" aria-label="Search titles or Lean names" aria-controls="entries" aria-keyshortcuts="/">
+    <kbd>/</kbd>
+   </label>
+  </div>
+  <nav id="entries" aria-label="Results and library definitions"></nav>
+  <div id="searchStatus" class="sr-only" role="status"></div>
+ </aside>
+ <main id="reading" tabindex="-1">
+  <article id="article">
+   <noscript>Enable JavaScript to browse this self-contained edition. All statements and Lean excerpts are embedded in the file.</noscript>
+  </article>
+ </main>
+</div>
+<dialog id="chooser" aria-labelledby="choiceTitle">
+ <div class="dialog-top">
+  <div class="row">
+   <h2 id="choiceTitle">Lean declarations</h2>
+   <button class="square" id="closeChooser" aria-label="Close declaration list"><svg class="ico"><use href="#cross"/></svg></button>
+  </div>
+  <label class="search"><svg class="ico"><use href="#mag"/></svg>
+   <input type="search" id="declSearch" spellcheck="false" placeholder="Filter by name, kind or file" aria-label="Filter declarations by name, kind or file" autocomplete="off" aria-controls="decls">
+  </label>
+ </div>
+ <div id="decls"></div>
+</dialog>
+<script type="application/json" id="data">{{payload}}</script>
+<script>
+{{script}}
+</script>
+</body>
+</html>

@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this formalization, please cite the paper."
-title: "Indefinite causal order: proofs, Lean formalization and certificates"
+message: "Please cite the paper and identify the software release used."
+title: "Infinite or indefinite: Lean formalization of the query cost of simulating the quantum switch"
 type: software
+version: "2.0"
+date-released: "2026-12-21"
 authors:
   - family-names: Li
     given-names: Dantong

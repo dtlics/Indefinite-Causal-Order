@@ -10,3 +10,5 @@ __pycache__/
 *.fls
 *.synctex.gz
 .DS_Store
+/proofs/v2/.build/
+/proofs/v2/quantum-switch-v2.0.html

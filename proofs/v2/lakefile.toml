@@ -1,0 +1,22 @@
+name = "quantumSwitch"
+defaultTargets = ["Indefinite"]
+moreLeanArgs = ["-s65536"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "QIT"
+srcDir = "vendor/Lean-QIT"
+globs = ["QIT.+"]
+moreLeanArgs = ["-DautoImplicit=false"]
+
+[[lean_lib]]
+name = "ICO"
+srcDir = "vendor/October"
+globs = ["ICO.+"]
+
+[[lean_lib]]
+name = "Indefinite"

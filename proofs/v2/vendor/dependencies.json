@@ -1,0 +1,2244 @@
+{
+  "lean": "leanprover/lean4:v4.30.0",
+  "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "roots": [
+    "ICO.AdaptiveSequentialProtocol",
+    "ICO.AllChannelDilation",
+    "ICO.AllChannelPadding",
+    "ICO.BudgetContinuity",
+    "ICO.BudgetQueryTree",
+    "ICO.C6BosonicCCR",
+    "ICO.C6ChoiceCompiler",
+    "ICO.DiamondPreprocessing",
+    "ICO.EmbeddingChannels",
+    "ICO.EmbeddingSwitchChannels",
+    "ICO.HaarFamily",
+    "ICO.HaarMoments",
+    "ICO.HaarSecondMoment",
+    "ICO.LudersPromise",
+    "ICO.MHHaarInverseTransport",
+    "ICO.MHHaarRecordingTrivial",
+    "ICO.MHSymmetric",
+    "ICO.MemoryEmbedding",
+    "ICO.OracleLift",
+    "ICO.OraclePadding",
+    "ICO.ProtocolSchedule",
+    "ICO.RecordingDistance",
+    "ICO.SequentialPureSemantics",
+    "ICO.SwitchExperiment",
+    "QIT.Channels.Diamond",
+    "QIT.Core.Map",
+    "QIT.States.MaximallyEntangled",
+    "QIT.States.TraceNorm.Distance",
+    "QIT.States.TraceNorm.Variational",
+    "QIT.Symmetry.SymmetricSubspace",
+    "QIT.Symmetry.UnitaryTwirl",
+    "QIT.Util.Matrix",
+    "QIT.Util.Matrix.PosSqrt"
+  ],
+  "libraries": {
+    "ICO": 189,
+    "QIT": 47
+  },
+  "modules": {
+    "ICO.AdaptiveHaarBound": {
+      "path": "vendor/October/ICO/AdaptiveHaarBound.lean",
+      "sha256": "7d2f983eb49054fb740e640297fa937da57050d9f8dfaa6d96d9ca9e66bca309",
+      "bytes": 3012,
+      "imports": [
+        "ICO.ProtocolHaarOutput"
+      ]
+    },
+    "ICO.AdaptiveReverse": {
+      "path": "vendor/October/ICO/AdaptiveReverse.lean",
+      "sha256": "364f76f3648a24698999fb0fe2b9aa8622afb5e0a9a4f3d0fd17941106662d7b",
+      "bytes": 4670,
+      "imports": [
+        "ICO.ClassicalDilation",
+        "ICO.TwoQueryTree"
+      ]
+    },
+    "ICO.AdaptiveSequentialProtocol": {
+      "path": "vendor/October/ICO/AdaptiveSequentialProtocol.lean",
+      "sha256": "32e8d435b41906451129b0f640f808eab266d6be6ef632621efd7971a3c183cf",
+      "bytes": 3395,
+      "imports": [
+        "ICO.CoincidentBudgetLabels",
+        "ICO.InstrumentProtocol"
+      ]
+    },
+    "ICO.AllChannelDilation": {
+      "path": "vendor/October/ICO/AllChannelDilation.lean",
+      "sha256": "3a7a0a1c7da8a1e9b3d8dab497541efc73ccc80de9eb7d264e9682f7e54e5917",
+      "bytes": 8008,
+      "imports": [
+        "ICO.ClassicalDilation"
+      ]
+    },
+    "ICO.AllChannelPadding": {
+      "path": "vendor/October/ICO/AllChannelPadding.lean",
+      "sha256": "5692862ca752974959bbbb7c26f70bd7c02c77c662c0cf5d2baedb2f37a6915f",
+      "bytes": 4068,
+      "imports": [
+        "ICO.AllChannelDilation",
+        "ICO.MemoryEmbedding"
+      ]
+    },
+    "ICO.AtMostLabelledQueryTree": {
+      "path": "vendor/October/ICO/AtMostLabelledQueryTree.lean",
+      "sha256": "12e7a913e3b70a4841cffda7e8274465647ad4bfd7c37c11882606ee33c3414a",
+      "bytes": 3601,
+      "imports": [
+        "ICO.InstrumentCompression",
+        "Mathlib.LinearAlgebra.Multilinear.Basic"
+      ]
+    },
+    "ICO.AverageCoherence": {
+      "path": "vendor/October/ICO/AverageCoherence.lean",
+      "sha256": "dc8ba75039d7f69a4486779777682017206b1fa3dd48e91f280a2e528b786bf9",
+      "bytes": 9584,
+      "imports": [
+        "ICO.ControlCoherence",
+        "ICO.FirstQueryInstrument",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ]
+    },
+    "ICO.BudgetContinuity": {
+      "path": "vendor/October/ICO/BudgetContinuity.lean",
+      "sha256": "4c6cad21fa3f365d7966e608c625247071ecf943462551ecbadd520b47dc2825",
+      "bytes": 4156,
+      "imports": [
+        "ICO.BudgetKnownOracle",
+        "Mathlib.Topology.Instances.Matrix"
+      ]
+    },
+    "ICO.BudgetHaarBound": {
+      "path": "vendor/October/ICO/BudgetHaarBound.lean",
+      "sha256": "08c6a32ac7d96627b6d0f897d4aa438d4dc8bd9f92377175ec89e26b80889465",
+      "bytes": 4743,
+      "imports": [
+        "ICO.AdaptiveHaarBound"
+      ]
+    },
+    "ICO.BudgetKnownOracle": {
+      "path": "vendor/October/ICO/BudgetKnownOracle.lean",
+      "sha256": "df02a8de3eb0fdcbd089cda58c08aba64467e2ee15079938926e1e1724a8eb47",
+      "bytes": 4473,
+      "imports": [
+        "ICO.BudgetHaarBound"
+      ]
+    },
+    "ICO.BudgetQueryTree": {
+      "path": "vendor/October/ICO/BudgetQueryTree.lean",
+      "sha256": "9ccd0d69fee090e2968d57e35b420e83597466349da7a30e6fea362dc3b4f0a6",
+      "bytes": 1780,
+      "imports": [
+        "ICO.InstrumentCompression"
+      ]
+    },
+    "ICO.C6BosonicCCR": {
+      "path": "vendor/October/ICO/C6BosonicCCR.lean",
+      "sha256": "19c8ab4ab085b95b5bf9bebc592e6bede82f2458857ad4d75f9e29196d3234da",
+      "bytes": 7317,
+      "imports": [
+        "ICO.MHCreationCoefficients",
+        "ICO.MHCreationCovariance",
+        "ICO.MHOccupationCounts",
+        "ICO.MHOccupationSupport",
+        "ICO.MHSymmetric",
+        "QIT.Symmetry.SymmetricSubspace"
+      ]
+    },
+    "ICO.C6ChoiceCompiler": {
+      "path": "vendor/October/ICO/C6ChoiceCompiler.lean",
+      "sha256": "750cb0706f62802e54fc80470e859188eb069cc6d266b98fca61c5c7ecec222a",
+      "bytes": 4169,
+      "imports": [
+        "ICO.C6ChoiceOracle"
+      ]
+    },
+    "ICO.C6ChoiceOracle": {
+      "path": "vendor/October/ICO/C6ChoiceOracle.lean",
+      "sha256": "45ce696ed35b47e9bcb3b104c26d928f7571f2e08d21c8d71e12f75e49d24131",
+      "bytes": 7966,
+      "imports": [
+        "ICO.AdaptiveSequentialProtocol",
+        "ICO.LabelledCircuitComposition"
+      ]
+    },
+    "ICO.CausalReverse": {
+      "path": "vendor/October/ICO/CausalReverse.lean",
+      "sha256": "a9925be95883d7e785b1603e9068811497ca01e55f6e0871e0e111931af39130",
+      "bytes": 13969,
+      "imports": [
+        "QIT.States.MaximallyEntangled",
+        "QIT.Util.SDP.HermitianPSDTraceDuality"
+      ]
+    },
+    "ICO.ChoiDiamond": {
+      "path": "vendor/October/ICO/ChoiDiamond.lean",
+      "sha256": "eb6cd2d973d9c8ddbc479c66f8bde0c4c67a51e69291c2596d855fe0cdf97360",
+      "bytes": 3495,
+      "imports": [
+        "ICO.ChoiWitnessState",
+        "ICO.CommonPartDistance",
+        "QIT.Channels.Diamond"
+      ]
+    },
+    "ICO.ChoiMass": {
+      "path": "vendor/October/ICO/ChoiMass.lean",
+      "sha256": "02cc63180a6622366dc6a7b7f726eee086dc1bbb4f34b307d115723fd4f74d1d",
+      "bytes": 4025,
+      "imports": [
+        "ICO.ControlOutcomeReverse",
+        "QIT.States.TraceNorm.Spectral"
+      ]
+    },
+    "ICO.ChoiWitnessState": {
+      "path": "vendor/October/ICO/ChoiWitnessState.lean",
+      "sha256": "202864b751f1dfebab3a4989c9d3094b39c2f2a280fff380cfd76e6bd35bf155",
+      "bytes": 3880,
+      "imports": [
+        "ICO.CompositionGram",
+        "ICO.GramControl",
+        "ICO.ReverseCompositionGram",
+        "ICO.TreeCoherence"
+      ]
+    },
+    "ICO.CircuitComb": {
+      "path": "vendor/October/ICO/CircuitComb.lean",
+      "sha256": "e5115d891c779d06cb40ddd72b7b9bdcbde3fc2106b64d83c9e9545463187652",
+      "bytes": 5888,
+      "imports": [
+        "ICO.ReverseFidelity"
+      ]
+    },
+    "ICO.CircuitOutput": {
+      "path": "vendor/October/ICO/CircuitOutput.lean",
+      "sha256": "8dfc70d4b9a310c5607813027ea6c48d4038055e7ac3de5ff4ff4800430bb3d0",
+      "bytes": 5082,
+      "imports": [
+        "ICO.CircuitComb",
+        "ICO.ReverseIntegral"
+      ]
+    },
+    "ICO.ClassicalDilation": {
+      "path": "vendor/October/ICO/ClassicalDilation.lean",
+      "sha256": "3bc9b79be52aa0fadf408188c55c056a4ab1585108dbd3e0d3f12b4f12d17ca7",
+      "bytes": 10068,
+      "imports": [
+        "ICO.OneQueryTree",
+        "ICO.OrderedCircuit"
+      ]
+    },
+    "ICO.CoincidentBudgetLabels": {
+      "path": "vendor/October/ICO/CoincidentBudgetLabels.lean",
+      "sha256": "1fb67f05c91f2a60687af532a8a3af3ff2c37efbb54992fbea09e3229cdd5d05",
+      "bytes": 2621,
+      "imports": [
+        "ICO.AtMostLabelledQueryTree",
+        "ICO.BudgetQueryTree",
+        "ICO.PadLabelledCircuit"
+      ]
+    },
+    "ICO.CommonPartDistance": {
+      "path": "vendor/October/ICO/CommonPartDistance.lean",
+      "sha256": "b0625703ad2178befba2f096bc2adf6e31d3b99b550e731b48733e0c05be0d8b",
+      "bytes": 958,
+      "imports": [
+        "QIT.States.TraceNorm.Variational"
+      ]
+    },
+    "ICO.CompositionGram": {
+      "path": "vendor/October/ICO/CompositionGram.lean",
+      "sha256": "b75b462cf34033e603888cb26cad87ee6dcc646cad754c8388ca50a7198378c6",
+      "bytes": 3636,
+      "imports": [
+        "ICO.CompositionMoment",
+        "ICO.GramNorm"
+      ]
+    },
+    "ICO.CompositionGramAverage": {
+      "path": "vendor/October/ICO/CompositionGramAverage.lean",
+      "sha256": "24129d155bee59acf78a7e4348329cdd6d0f555aaf6aa44a38410a7b5b154669",
+      "bytes": 6855,
+      "imports": [
+        "ICO.CompositionGram"
+      ]
+    },
+    "ICO.CompositionMoment": {
+      "path": "vendor/October/ICO/CompositionMoment.lean",
+      "sha256": "fd206b23c0f65c633b10935e82e416208d28f7e798f848d5dc87e23ef10cc080",
+      "bytes": 5312,
+      "imports": [
+        "ICO.HaarFamily"
+      ]
+    },
+    "ICO.ControlCoherence": {
+      "path": "vendor/October/ICO/ControlCoherence.lean",
+      "sha256": "1c9d7b0398c42de0aa812e5c2578dd8c618f2969ec75d1bcb27a28ae0a2da1d7",
+      "bytes": 5965,
+      "imports": [
+        "ICO.ChoiMass",
+        "ICO.PositiveCoherence"
+      ]
+    },
+    "ICO.ControlOutcomeReverse": {
+      "path": "vendor/October/ICO/ControlOutcomeReverse.lean",
+      "sha256": "075267ff31d52e1e4c936a1caddaadc5523e91b0a22df479964cef4269ac6e19",
+      "bytes": 9752,
+      "imports": [
+        "ICO.AdaptiveReverse"
+      ]
+    },
+    "ICO.ControlledIsometry": {
+      "path": "vendor/October/ICO/ControlledIsometry.lean",
+      "sha256": "969ef95e93d4f7e88146fb681e56c1bf360a96ae6ea44e2eae50cb24a015f262",
+      "bytes": 3428,
+      "imports": [
+        "ICO.AllChannelDilation",
+        "Mathlib.Data.Matrix.Block"
+      ]
+    },
+    "ICO.DiamondPreprocessing": {
+      "path": "vendor/October/ICO/DiamondPreprocessing.lean",
+      "sha256": "8d7b9fa7d7ddd6467f9c19fc6c0174951886602ea2f524466fdbc18ec15c230e",
+      "bytes": 2968,
+      "imports": [
+        "ICO.ChoiDiamond",
+        "ICO.MemoryEmbedding"
+      ]
+    },
+    "ICO.EmbeddedSwitch": {
+      "path": "vendor/October/ICO/EmbeddedSwitch.lean",
+      "sha256": "78f708c7d9942bf5693934d2a3ab23cb1cd5ab83bb381ec0d49f6ec39972e720",
+      "bytes": 4251,
+      "imports": [
+        "ICO.QubitEmbedding",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker"
+      ]
+    },
+    "ICO.EmbeddingChannels": {
+      "path": "vendor/October/ICO/EmbeddingChannels.lean",
+      "sha256": "5bfc3ee3680fad38ef18fe9c525156ecc12c78354a4db1ff40bc9f8438ba2812",
+      "bytes": 4366,
+      "imports": [
+        "ICO.AllChannelDilation",
+        "ICO.EmbeddedSwitch"
+      ]
+    },
+    "ICO.EmbeddingSwitchChannels": {
+      "path": "vendor/October/ICO/EmbeddingSwitchChannels.lean",
+      "sha256": "2f6553cf764bf67720fd337bffd58c47827d92e64d93c15c0b5178c7d7c437b7",
+      "bytes": 2588,
+      "imports": [
+        "ICO.EmbeddingChannels"
+      ]
+    },
+    "ICO.EqualityTwirl": {
+      "path": "vendor/October/ICO/EqualityTwirl.lean",
+      "sha256": "f32972678d46b5e3a101bf2a9a75c8c9bdca10fd1113966761c3b00cecc164da",
+      "bytes": 2738,
+      "imports": [
+        "ICO.HaarFrame",
+        "ICO.HaarSecondMoment"
+      ]
+    },
+    "ICO.EqualityTwirlBell": {
+      "path": "vendor/October/ICO/EqualityTwirlBell.lean",
+      "sha256": "b7fda8c844898b7eddfe051b4c6bb4d8d877ac4bedfacc2de3a690503e0d8367",
+      "bytes": 2992,
+      "imports": [
+        "ICO.EqualityTwirlIntegral"
+      ]
+    },
+    "ICO.EqualityTwirlIntegral": {
+      "path": "vendor/October/ICO/EqualityTwirlIntegral.lean",
+      "sha256": "c706750894180de02e81c9dc7659f8c50d781275a93793bbbdc4ee57346ecd07",
+      "bytes": 4923,
+      "imports": [
+        "ICO.EqualityTwirl"
+      ]
+    },
+    "ICO.EqualityTwirlNorm": {
+      "path": "vendor/October/ICO/EqualityTwirlNorm.lean",
+      "sha256": "165f6ae7ad87ad44e50a1df9ab44e38ee0e2c7526b2aaaa734e638b38d0ab6e3",
+      "bytes": 3034,
+      "imports": [
+        "ICO.EqualityTwirlBell",
+        "ICO.GramWitness"
+      ]
+    },
+    "ICO.FirstLabelledQuery": {
+      "path": "vendor/October/ICO/FirstLabelledQuery.lean",
+      "sha256": "f28e9317e76c78ea407eb4aa4c03f6d7b86d1e4292ab1388a25a2b321e789d79",
+      "bytes": 4275,
+      "imports": [
+        "ICO.LabelledQueryTree",
+        "ICO.OneQueryTree"
+      ]
+    },
+    "ICO.FirstQueryInstrument": {
+      "path": "vendor/October/ICO/FirstQueryInstrument.lean",
+      "sha256": "59873f18183e60eed6025a932a3aa422f2224dd1522db59623f4dc245e58eb12",
+      "bytes": 6035,
+      "imports": [
+        "ICO.InstrumentCompression"
+      ]
+    },
+    "ICO.FreshOutputDistance": {
+      "path": "vendor/October/ICO/FreshOutputDistance.lean",
+      "sha256": "11f0a5ac3446df1b1573e0a8a1dc57acbed010368579e8ad45883df215493a28",
+      "bytes": 3559,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.GramControl": {
+      "path": "vendor/October/ICO/GramControl.lean",
+      "sha256": "16a609fcb1225dc616cb12e2c62dc9ee5a65dfe38740b6f9e0a0bccc5ff9975b",
+      "bytes": 8857,
+      "imports": [
+        "ICO.ControlCoherence",
+        "ICO.GramNorm"
+      ]
+    },
+    "ICO.GramNorm": {
+      "path": "vendor/October/ICO/GramNorm.lean",
+      "sha256": "48ed76e0928dd82451db877b952059f735c8441d1ca63b8e30458db780d082a7",
+      "bytes": 2858,
+      "imports": [
+        "ICO.GramWitness",
+        "QIT.States.TraceNorm.Spectral"
+      ]
+    },
+    "ICO.GramWitness": {
+      "path": "vendor/October/ICO/GramWitness.lean",
+      "sha256": "50303b1ef383710ab0c7a7001fa9ed9711428ee3c42ba632c63e6bc4b6ac6a98",
+      "bytes": 6478,
+      "imports": [
+        "ICO.CausalReverse",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "QIT.HypothesisTesting.Basic"
+      ]
+    },
+    "ICO.HaarFamily": {
+      "path": "vendor/October/ICO/HaarFamily.lean",
+      "sha256": "744d38060ca7e7cc42a29f91a2bc14372f25cc94b903ceb7506239b9cb891f24",
+      "bytes": 3447,
+      "imports": [
+        "ICO.HaarSecondMoment",
+        "Mathlib.MeasureTheory.Integral.Pi"
+      ]
+    },
+    "ICO.HaarFrame": {
+      "path": "vendor/October/ICO/HaarFrame.lean",
+      "sha256": "01f2d4a7797da04dda7f0b566b24f2dcccdd5f92327cba3accd6ca18860bec57",
+      "bytes": 5962,
+      "imports": [
+        "ICO.CausalReverse",
+        "ICO.HaarMoments"
+      ]
+    },
+    "ICO.HaarLink": {
+      "path": "vendor/October/ICO/HaarLink.lean",
+      "sha256": "380b95abbf2f3075798b38243b0d5ed0a4efe4254d503c811f7597acfa6fd958",
+      "bytes": 9324,
+      "imports": [
+        "ICO.HaarFrame"
+      ]
+    },
+    "ICO.HaarMoments": {
+      "path": "vendor/October/ICO/HaarMoments.lean",
+      "sha256": "e9181df2429c20a11f1ad1f5a0e19589cdff31390517e78a95520ceaefa01a4c",
+      "bytes": 6277,
+      "imports": [
+        "QIT.Symmetry.UnitaryTwirl",
+        "QIT.Util.CMatrixCLM"
+      ]
+    },
+    "ICO.HaarSecondMoment": {
+      "path": "vendor/October/ICO/HaarSecondMoment.lean",
+      "sha256": "5276404919c1e81dda82eb86325dde682a0e525ab1d25e830cea7c57584bd2b4",
+      "bytes": 5491,
+      "imports": [
+        "ICO.AverageCoherence",
+        "ICO.HaarMoments"
+      ]
+    },
+    "ICO.InstrumentCompression": {
+      "path": "vendor/October/ICO/InstrumentCompression.lean",
+      "sha256": "63bce2428bff6c6cd115b56c3502f591ae0a619144ce379a2e16644c69afcc4e",
+      "bytes": 5496,
+      "imports": [
+        "QIT.Core.Channel"
+      ]
+    },
+    "ICO.InstrumentProtocol": {
+      "path": "vendor/October/ICO/InstrumentProtocol.lean",
+      "sha256": "f40b04ba1c5af62fd037291669d4ac90d6883d2e482d00a406fd661eaf98dfc8",
+      "bytes": 3487,
+      "imports": [
+        "ICO.FirstLabelledQuery",
+        "ICO.ProtocolControl"
+      ]
+    },
+    "ICO.LabelledCircuitComposition": {
+      "path": "vendor/October/ICO/LabelledCircuitComposition.lean",
+      "sha256": "30cc3448cd664c212eb31000232f859b5f2208b0dcd756e0b7ffe2cb2652c96d",
+      "bytes": 3680,
+      "imports": [
+        "ICO.ClassicalDilation",
+        "ICO.LabelledQueryTree"
+      ]
+    },
+    "ICO.LabelledQueryTree": {
+      "path": "vendor/October/ICO/LabelledQueryTree.lean",
+      "sha256": "7fb49598dad0f5064b102d398595482bc26e5ef3aeaaa4aa1525a12d8d467e76",
+      "bytes": 6343,
+      "imports": [
+        "ICO.InstrumentCompression",
+        "Mathlib.LinearAlgebra.Multilinear.Basic"
+      ]
+    },
+    "ICO.LudersDilation": {
+      "path": "vendor/October/ICO/LudersDilation.lean",
+      "sha256": "ff6579170aae5b22ed0bcea050d749f2a4427591b7e41a5a4083c3f24dbd4f87",
+      "bytes": 3683,
+      "imports": [
+        "ICO.AllChannelDilation",
+        "ICO.SwitchObservable"
+      ]
+    },
+    "ICO.LudersPromise": {
+      "path": "vendor/October/ICO/LudersPromise.lean",
+      "sha256": "91e290115e9c164de28ccc4e6193aa94f6dc30f131cd77580a0a9c1a82341f96",
+      "bytes": 9969,
+      "imports": [
+        "ICO.HaarSecondMoment",
+        "ICO.SwitchObservable",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ]
+    },
+    "ICO.MHAveragedHybrid": {
+      "path": "vendor/October/ICO/MHAveragedHybrid.lean",
+      "sha256": "ac5e96e30bc9c66fd8fc31bf9a54d29d3d051c5ee22622d03642ae2f4e4e045e",
+      "bytes": 5659,
+      "imports": [
+        "ICO.PureHybrid",
+        "Mathlib.Analysis.InnerProductSpace.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.MHBadInsertion": {
+      "path": "vendor/October/ICO/MHBadInsertion.lean",
+      "sha256": "92b29cf2ffc30f4a6810ffe11e12b563896871158b6c53bd285db0ca6b72514c",
+      "bytes": 4163,
+      "imports": [
+        "ICO.MHCreationCoefficients",
+        "ICO.MHOccupationSupport",
+        "ICO.MHSparseNorm"
+      ]
+    },
+    "ICO.MHBellBlocks": {
+      "path": "vendor/October/ICO/MHBellBlocks.lean",
+      "sha256": "15b1d724dfa6963f18051b3628fd744d5d4b0bbf760f1526b8c44b07b78de8ea",
+      "bytes": 9841,
+      "imports": [
+        "ICO.MHBellCommute",
+        "ICO.MHUniqueNorm"
+      ]
+    },
+    "ICO.MHBellCommute": {
+      "path": "vendor/October/ICO/MHBellCommute.lean",
+      "sha256": "0b25c631ef6509dfa771ee4459853b6226a8743b0317a90f774aa01924becb2d",
+      "bytes": 2986,
+      "imports": [
+        "ICO.GramNorm",
+        "Mathlib.Analysis.CStarAlgebra.GelfandDuality"
+      ]
+    },
+    "ICO.MHBellEntries": {
+      "path": "vendor/October/ICO/MHBellEntries.lean",
+      "sha256": "624b661a08c92d5283320318ec0d89b2b8338a8fcbb9b034b0ea3dab40856168",
+      "bytes": 1847,
+      "imports": [
+        "ICO.MHWordDistinct"
+      ]
+    },
+    "ICO.MHBellProjectors": {
+      "path": "vendor/October/ICO/MHBellProjectors.lean",
+      "sha256": "7b7cf70e86281daaef4c1ff419f99cbed07c78992e05175a9bf67802ae77889f",
+      "bytes": 5233,
+      "imports": [
+        "ICO.MHBellBlocks",
+        "ICO.MHProjectionCompression"
+      ]
+    },
+    "ICO.MHBijectionProfiles": {
+      "path": "vendor/October/ICO/MHBijectionProfiles.lean",
+      "sha256": "d58ae222746303e93fb546210b13d35265cd20e01727e559e71e3371ae7e29a5",
+      "bytes": 4431,
+      "imports": [
+        "ICO.MHFockLabels",
+        "ICO.MHWPartial"
+      ]
+    },
+    "ICO.MHBlockNorm": {
+      "path": "vendor/October/ICO/MHBlockNorm.lean",
+      "sha256": "5eb0e2d9e131234290602f8a3e63b619cd22ef4d2aceca21eae7e72c87fed22d",
+      "bytes": 3012,
+      "imports": [
+        "ICO.MHUniqueNorm"
+      ]
+    },
+    "ICO.MHBoundedRecording": {
+      "path": "vendor/October/ICO/MHBoundedRecording.lean",
+      "sha256": "1ff8c46aada397d1c31ee792127508dd190f2cd8461984d7a1a4f0094d48e711",
+      "bytes": 2619,
+      "imports": [
+        "ICO.MHBlockNorm",
+        "ICO.MHERecordingApprox",
+        "ICO.MHOccupationCovariance"
+      ]
+    },
+    "ICO.MHControlledMixture": {
+      "path": "vendor/October/ICO/MHControlledMixture.lean",
+      "sha256": "53864a78b976db9174b398a44d5194048d4ed0c6073f853b0c4e0170fa56d889",
+      "bytes": 4763,
+      "imports": [
+        "ICO.MHPhasePermutation",
+        "ICO.PureHybrid"
+      ]
+    },
+    "ICO.MHCovarianceNorm": {
+      "path": "vendor/October/ICO/MHCovarianceNorm.lean",
+      "sha256": "60ade1f0992a17014c6830a6c5c63ee17d4f7dc4ad21d80c8be27b8f91cbbd31",
+      "bytes": 1651,
+      "imports": [
+        "ICO.MHBlockNorm"
+      ]
+    },
+    "ICO.MHCreationCoefficients": {
+      "path": "vendor/October/ICO/MHCreationCoefficients.lean",
+      "sha256": "d2e34dd15fe309f08f232e82f2803ad1c13e98555790f4f66c9313c7cca96c1d",
+      "bytes": 6281,
+      "imports": [
+        "ICO.MHCreationCovariance",
+        "ICO.MHOccupationCounts"
+      ]
+    },
+    "ICO.MHCreationCovariance": {
+      "path": "vendor/October/ICO/MHCreationCovariance.lean",
+      "sha256": "8c40a0830767349801f25293061c59c7987574f12159fc72fe73172fa2958381",
+      "bytes": 6560,
+      "imports": [
+        "ICO.MHSymmetric"
+      ]
+    },
+    "ICO.MHERecordingApprox": {
+      "path": "vendor/October/ICO/MHERecordingApprox.lean",
+      "sha256": "35e48a4b951c0a40d04dc599f63f9157dc8647bbeeb9e6b3bdd6f1042bf47a8f",
+      "bytes": 5908,
+      "imports": [
+        "ICO.MHFreshInsertion"
+      ]
+    },
+    "ICO.MHEmbeddingProjector": {
+      "path": "vendor/October/ICO/MHEmbeddingProjector.lean",
+      "sha256": "6ffd6b076e38c5a25746d94d79bdab8eb3efc662dd451bf84908888a69ce294c",
+      "bytes": 2177,
+      "imports": [
+        "ICO.MHFockSpace"
+      ]
+    },
+    "ICO.MHFockAlgebra": {
+      "path": "vendor/October/ICO/MHFockAlgebra.lean",
+      "sha256": "296298c0f3d026e072dd1fed2b04ea6057d68124caba1d4ab9842c971fde5877",
+      "bytes": 2901,
+      "imports": [
+        "ICO.MHFockSpace"
+      ]
+    },
+    "ICO.MHFockBothCovariance": {
+      "path": "vendor/October/ICO/MHFockBothCovariance.lean",
+      "sha256": "e0fdd847ab1f86d6150d958a6aa518cdc4628be8f06052afca4bf8146df67300",
+      "bytes": 5578,
+      "imports": [
+        "ICO.MHFockRotationSwap"
+      ]
+    },
+    "ICO.MHFockCovariance": {
+      "path": "vendor/October/ICO/MHFockCovariance.lean",
+      "sha256": "10916417b77dfab144664df592b6e44f10038b3696bad5cf87c7ff8aa5304b62",
+      "bytes": 5397,
+      "imports": [
+        "ICO.MHCovarianceNorm",
+        "ICO.MHFockTransport"
+      ]
+    },
+    "ICO.MHFockFullCovariance": {
+      "path": "vendor/October/ICO/MHFockFullCovariance.lean",
+      "sha256": "b580bc21b59aefdb98a68d6314b4237df4ac871593e0965ece6cd26bb4a54fb9",
+      "bytes": 7136,
+      "imports": [
+        "ICO.MHFockBothCovariance",
+        "ICO.MHOracleTransform"
+      ]
+    },
+    "ICO.MHFockLabels": {
+      "path": "vendor/October/ICO/MHFockLabels.lean",
+      "sha256": "f0881654c84604c37ab49eb73859aaa4e0f8fdfecf7a8167ed67182cf9661486",
+      "bytes": 5198,
+      "imports": [
+        "ICO.MHFockSpace",
+        "ICO.RecordingMultisetBridge"
+      ]
+    },
+    "ICO.MHFockOracle": {
+      "path": "vendor/October/ICO/MHFockOracle.lean",
+      "sha256": "56b7fb04249443b55ce19a9b1956e098a73675d85cf0e49bd9717adc6bcc2274",
+      "bytes": 4590,
+      "imports": [
+        "ICO.MHFockProjection",
+        "ICO.MHFockSwap",
+        "ICO.RecordingOracleAlgebra"
+      ]
+    },
+    "ICO.MHFockProjection": {
+      "path": "vendor/October/ICO/MHFockProjection.lean",
+      "sha256": "81b5c635d7ef27110567b0560a02ff2fb0d7a68b14a2516f4b3d9a5bf57c3867",
+      "bytes": 4074,
+      "imports": [
+        "ICO.MHEmbeddingProjector",
+        "ICO.MHFockAlgebra"
+      ]
+    },
+    "ICO.MHFockRotation": {
+      "path": "vendor/October/ICO/MHFockRotation.lean",
+      "sha256": "bf2c975d7542f1d7c336ffee155225667aba3b9da126f245c82348bdce55a8f5",
+      "bytes": 3563,
+      "imports": [
+        "ICO.MHFockSpace",
+        "ICO.MHSectorCovariance"
+      ]
+    },
+    "ICO.MHFockRotationSwap": {
+      "path": "vendor/October/ICO/MHFockRotationSwap.lean",
+      "sha256": "31224f56dd5c016b7f8918615d1fdb2f10c7dc34522cf7e178ddcfe679eac58a",
+      "bytes": 6052,
+      "imports": [
+        "ICO.MHFockCovariance",
+        "ICO.MHFockOracle",
+        "ICO.MHSymbolTranspose"
+      ]
+    },
+    "ICO.MHFockSpace": {
+      "path": "vendor/October/ICO/MHFockSpace.lean",
+      "sha256": "382f0b2a281e238dd300736a7aae40af8eaa92d57cd043b4d5642a0fda0636df",
+      "bytes": 5873,
+      "imports": [
+        "ICO.MHBoundedRecording",
+        "ICO.MHInsertionIsometry"
+      ]
+    },
+    "ICO.MHFockSwap": {
+      "path": "vendor/October/ICO/MHFockSwap.lean",
+      "sha256": "d7d45bc5f584b89d6a4417bf591a1f5897c5dcaa813360cc250131d96f8ce571",
+      "bytes": 3205,
+      "imports": [
+        "ICO.MHFockSpace",
+        "ICO.MHProfileTranspose"
+      ]
+    },
+    "ICO.MHFockTransport": {
+      "path": "vendor/October/ICO/MHFockTransport.lean",
+      "sha256": "b3bc1d1c844508f1d72f4f00df380740bdfbe3d844dfe325c8a83a0e577f95ab",
+      "bytes": 7153,
+      "imports": [
+        "ICO.MHFockProjection",
+        "ICO.MHFockRotation"
+      ]
+    },
+    "ICO.MHFreshInsertion": {
+      "path": "vendor/October/ICO/MHFreshInsertion.lean",
+      "sha256": "5d353668eac82126343d1d2f4ce9abc320a8655327dc17272f59d04f4b5ac14e",
+      "bytes": 4152,
+      "imports": [
+        "ICO.MHBadInsertion",
+        "ICO.MHUniqueNorm"
+      ]
+    },
+    "ICO.MHHaarAbsorption": {
+      "path": "vendor/October/ICO/MHHaarAbsorption.lean",
+      "sha256": "8dd0ff841ed33f825dcecc6e3cf916d5255a2d2b1fc9dff7549d18e22159f2c4",
+      "bytes": 1758,
+      "imports": [
+        "ICO.HaarFamily"
+      ]
+    },
+    "ICO.MHHaarInverseTransport": {
+      "path": "vendor/October/ICO/MHHaarInverseTransport.lean",
+      "sha256": "468a6ebb260e0a53ede6060efa2f9271e799283cfb01c108d62ceebb5db7c7a8",
+      "bytes": 4942,
+      "imports": [
+        "ICO.MHHaarAbsorption",
+        "ICO.MHProfileTwirl",
+        "Mathlib.MeasureTheory.Measure.Haar.Unique"
+      ]
+    },
+    "ICO.MHHaarPurifiedMixture": {
+      "path": "vendor/October/ICO/MHHaarPurifiedMixture.lean",
+      "sha256": "9240ff988168e684391dfff8043b32fac1afa18a2952bbbaa48b904c11dcb023",
+      "bytes": 3600,
+      "imports": [
+        "ICO.MHControlledMixture",
+        "ICO.MHOutputMixture"
+      ]
+    },
+    "ICO.MHHaarRecordingTrivial": {
+      "path": "vendor/October/ICO/MHHaarRecordingTrivial.lean",
+      "sha256": "9da6a1fd3cac5c83949a0778df02ebaa3bd5e5ad019835172277982fb85eb721",
+      "bytes": 2877,
+      "imports": [
+        "ICO.ProtocolResponseNorm"
+      ]
+    },
+    "ICO.MHInsertionIsometry": {
+      "path": "vendor/October/ICO/MHInsertionIsometry.lean",
+      "sha256": "9502c94016ac15237553c74bc30b38d98ea03b5a875e9b181dd128caa175af65",
+      "bytes": 3081,
+      "imports": [
+        "ICO.MHERecordingApprox"
+      ]
+    },
+    "ICO.MHIsometricHybrid": {
+      "path": "vendor/October/ICO/MHIsometricHybrid.lean",
+      "sha256": "fd56a4c2525d9e0361b2bfdaed61d3183154958b0a26737882ebfe126d37c647",
+      "bytes": 3504,
+      "imports": [
+        "ICO.MHProjectedProtocol"
+      ]
+    },
+    "ICO.MHOccupationCounts": {
+      "path": "vendor/October/ICO/MHOccupationCounts.lean",
+      "sha256": "9db2db0855014173710c285fda81195c9652887b408cf430ae52db27f31842fc",
+      "bytes": 4400,
+      "imports": [
+        "Mathlib.Tactic",
+        "QIT.Symmetry.SymmetricSubspace"
+      ]
+    },
+    "ICO.MHOccupationCovariance": {
+      "path": "vendor/October/ICO/MHOccupationCovariance.lean",
+      "sha256": "e1a3429cc0456e04501a740375b64339749fc35f3a13f5a138504316baf7b882",
+      "bytes": 6338,
+      "imports": [
+        "ICO.MHCreationCoefficients",
+        "ICO.MHRightCovariance"
+      ]
+    },
+    "ICO.MHOccupationSupport": {
+      "path": "vendor/October/ICO/MHOccupationSupport.lean",
+      "sha256": "b350ccf13b79c1b379db2585780bdf0e4996addc9f6e56e655089e0b86dafbdc",
+      "bytes": 6321,
+      "imports": [
+        "ICO.MHOccupationCounts"
+      ]
+    },
+    "ICO.MHOracleCovariance": {
+      "path": "vendor/October/ICO/MHOracleCovariance.lean",
+      "sha256": "772581f334f46bd4355375e3d7e8138254d43bde0f8e796a4fa556c155d6d59c",
+      "bytes": 3903,
+      "imports": [
+        "ICO.RecordingOracleAlgebra",
+        "QIT.Core.State"
+      ]
+    },
+    "ICO.MHOracleTransform": {
+      "path": "vendor/October/ICO/MHOracleTransform.lean",
+      "sha256": "ad0568c77733c7a45e0fea91098a007870bd0c90de121e9464d0d18b4dbceb1d",
+      "bytes": 1513,
+      "imports": [
+        "ICO.MHOracleCovariance"
+      ]
+    },
+    "ICO.MHOutputMixture": {
+      "path": "vendor/October/ICO/MHOutputMixture.lean",
+      "sha256": "fbd418d4c0d998fbe915ddbff89c44e067395cea75180e76d78dee1f25742d03",
+      "bytes": 3532,
+      "imports": [
+        "ICO.MHTraceIntegral"
+      ]
+    },
+    "ICO.MHOverlapStep": {
+      "path": "vendor/October/ICO/MHOverlapStep.lean",
+      "sha256": "3681010dba300621eed198814cd6823ae8230ace81d6b03c4a1692d296f4f8f7",
+      "bytes": 4379,
+      "imports": [
+        "ICO.MHFockFullCovariance",
+        "ICO.MHProtocolOverlap"
+      ]
+    },
+    "ICO.MHPermutationExtensions": {
+      "path": "vendor/October/ICO/MHPermutationExtensions.lean",
+      "sha256": "2d591e23471185bb539d791c81928ffaa5960d268cec477cfe7779b6412ffb28",
+      "bytes": 2382,
+      "imports": [
+        "ICO.PathRecordingSupport",
+        "Mathlib.Logic.Equiv.Fintype"
+      ]
+    },
+    "ICO.MHPhasePermutation": {
+      "path": "vendor/October/ICO/MHPhasePermutation.lean",
+      "sha256": "ed7cea92cd5a4239d5a7f9fdb570c853a455950e0a9fef7b95d92c6c79b6e824",
+      "bytes": 4784,
+      "imports": [
+        "ICO.MHHaarAbsorption",
+        "ICO.MHPurifiedFourier"
+      ]
+    },
+    "ICO.MHProfileTranspose": {
+      "path": "vendor/October/ICO/MHProfileTranspose.lean",
+      "sha256": "b79906a07360a917a7ebd438deec30d3adf4b7f5fa901efc007b4723b456a4f1",
+      "bytes": 1924,
+      "imports": [
+        "ICO.MHOccupationCounts"
+      ]
+    },
+    "ICO.MHProfileTwirl": {
+      "path": "vendor/October/ICO/MHProfileTwirl.lean",
+      "sha256": "0d80faf9d15bd0788287ba957a8991b1252603c1c082dfb7e614a771a7ea3c8c",
+      "bytes": 4345,
+      "imports": [
+        "ICO.MHWordSectorTwirl"
+      ]
+    },
+    "ICO.MHProjectedMeanLoss": {
+      "path": "vendor/October/ICO/MHProjectedMeanLoss.lean",
+      "sha256": "45b17b2aef7c7927816b66c31d5239e5441948d9efdd0d0016d547ce11470609",
+      "bytes": 3426,
+      "imports": [
+        "ICO.CausalReverse",
+        "ICO.MHOverlapStep",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+      ]
+    },
+    "ICO.MHProjectedProtocol": {
+      "path": "vendor/October/ICO/MHProjectedProtocol.lean",
+      "sha256": "baf9cbc835bc40a050a1b1a1dc0fc566f9950da56bd2a3b1008584a1858b42ab",
+      "bytes": 3747,
+      "imports": [
+        "ICO.MHAveragedHybrid",
+        "ICO.MHProjectedMeanLoss"
+      ]
+    },
+    "ICO.MHProjectionCompression": {
+      "path": "vendor/October/ICO/MHProjectionCompression.lean",
+      "sha256": "942cfc6fc698cc0dc91e252b34b1b6b86501bfe04f0de13d22f8dd61ad7bc6d0",
+      "bytes": 3644,
+      "imports": [
+        "ICO.CausalReverse",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.MHProtocolOverlap": {
+      "path": "vendor/October/ICO/MHProtocolOverlap.lean",
+      "sha256": "4aaca3c86089970c0e1d41b27ef04d3f4bcb26b224e85396cfa9b1cf0c76b169",
+      "bytes": 2581,
+      "imports": [
+        "ICO.MHAveragedHybrid",
+        "ICO.MHOracleTransform"
+      ]
+    },
+    "ICO.MHPurifiedFourier": {
+      "path": "vendor/October/ICO/MHPurifiedFourier.lean",
+      "sha256": "e27ead73f0611c6c328671d75a4a2cec7474879bc070ddca4a548cb470b3852f",
+      "bytes": 6246,
+      "imports": [
+        "ICO.MHTernaryFourier"
+      ]
+    },
+    "ICO.MHPurifiedOracle": {
+      "path": "vendor/October/ICO/MHPurifiedOracle.lean",
+      "sha256": "8bbc533f20986bfcbee35dbddda177028c614f8a4565f5d513d30dbe91c9e620",
+      "bytes": 2900,
+      "imports": [
+        "ICO.MHTernaryCompression",
+        "ICO.MemoryEmbedding"
+      ]
+    },
+    "ICO.MHPurifiedResponseNorm": {
+      "path": "vendor/October/ICO/MHPurifiedResponseNorm.lean",
+      "sha256": "01b2b4af39ac4c630b66becf63c9c448462522ba93c662486b1f301645cf0df8",
+      "bytes": 3557,
+      "imports": [
+        "ICO.MHHaarPurifiedMixture"
+      ]
+    },
+    "ICO.MHRightCovariance": {
+      "path": "vendor/October/ICO/MHRightCovariance.lean",
+      "sha256": "0c49939b9488e630324edb28575d9f7b38e1219eac3163eed3e1546394a4ac61",
+      "bytes": 3689,
+      "imports": [
+        "ICO.MHCreationCovariance"
+      ]
+    },
+    "ICO.MHSectorCovariance": {
+      "path": "vendor/October/ICO/MHSectorCovariance.lean",
+      "sha256": "a2017dcc21c75590e8563abf03676ce0538e42a4f36629adc743ffffcc3d5b90",
+      "bytes": 5703,
+      "imports": [
+        "ICO.MHBoundedRecording",
+        "ICO.MHCovarianceNorm"
+      ]
+    },
+    "ICO.MHSparseNorm": {
+      "path": "vendor/October/ICO/MHSparseNorm.lean",
+      "sha256": "faae963b3313cbaef41ce30c7ea7c26f2405fcac6a7452ef72da561d60242633",
+      "bytes": 3774,
+      "imports": [
+        "ICO.RecordingProcess",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.MHSpectatorTwirl": {
+      "path": "vendor/October/ICO/MHSpectatorTwirl.lean",
+      "sha256": "9d461362d643460b509d628bf5f80d687a6a6ac2ee1050d41b564ab0321e2713",
+      "bytes": 7064,
+      "imports": [
+        "ICO.EqualityTwirlNorm"
+      ]
+    },
+    "ICO.MHSymbolTranspose": {
+      "path": "vendor/October/ICO/MHSymbolTranspose.lean",
+      "sha256": "d5f9026839856e335fb69b2dd7b962c9d65c0e55c78bec463f02c994cb65e62a",
+      "bytes": 5288,
+      "imports": [
+        "ICO.MHProfileTranspose",
+        "ICO.MHSymmetric"
+      ]
+    },
+    "ICO.MHSymmetric": {
+      "path": "vendor/October/ICO/MHSymmetric.lean",
+      "sha256": "53a6b163181a1a6a7e9623c0c1a720fbf929868a8586a828108935d8556a2b56",
+      "bytes": 6032,
+      "imports": [
+        "ICO.RecordingPureCorrespondence",
+        "QIT.Symmetry.UnitaryTwirl"
+      ]
+    },
+    "ICO.MHTernaryCompression": {
+      "path": "vendor/October/ICO/MHTernaryCompression.lean",
+      "sha256": "0682772d38ba8f2d9960a9a6524ec7c461501bbc2fc50c024fa46fe899f55a49",
+      "bytes": 5071,
+      "imports": [
+        "ICO.MHTernaryProfile",
+        "Mathlib.Data.Fintype.Perm"
+      ]
+    },
+    "ICO.MHTernaryFourier": {
+      "path": "vendor/October/ICO/MHTernaryFourier.lean",
+      "sha256": "efd1c3fe45e0f4787c3fa2aa8b47502ad6ce7804c1a2a4557db32c3529da7922",
+      "bytes": 4360,
+      "imports": [
+        "ICO.MHPurifiedOracle",
+        "Mathlib.Analysis.Fourier.ZMod"
+      ]
+    },
+    "ICO.MHTernaryProfile": {
+      "path": "vendor/October/ICO/MHTernaryProfile.lean",
+      "sha256": "8f0c04db10df25689c15b79b7e4883665e3141623ff33d457414a9cbb5d4dd8b",
+      "bytes": 3167,
+      "imports": [
+        "ICO.MHPermutationExtensions",
+        "Mathlib.Data.ZMod.Basic"
+      ]
+    },
+    "ICO.MHTraceIntegral": {
+      "path": "vendor/October/ICO/MHTraceIntegral.lean",
+      "sha256": "0e2a10c063a096e889d88cd2c392dda4c6f7836e3f8cc716df75944fe7947057",
+      "bytes": 2346,
+      "imports": [
+        "ICO.PureHybrid",
+        "ICO.RecordingDistance",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+      ]
+    },
+    "ICO.MHUniqueNorm": {
+      "path": "vendor/October/ICO/MHUniqueNorm.lean",
+      "sha256": "03906315158a2b2f349d414ef6646700ecb589393749e5c2c41c3006a28a80d0",
+      "bytes": 3728,
+      "imports": [
+        "ICO.MHSparseNorm"
+      ]
+    },
+    "ICO.MHWPartial": {
+      "path": "vendor/October/ICO/MHWPartial.lean",
+      "sha256": "1372fd7d8c564c3a3a77a6e167b9157b7efed78d686ca68922dff2ac9a53ff00",
+      "bytes": 7134,
+      "imports": [
+        "ICO.RecordingOracleAlgebra",
+        "QIT.Core.State"
+      ]
+    },
+    "ICO.MHWordDistinct": {
+      "path": "vendor/October/ICO/MHWordDistinct.lean",
+      "sha256": "2c58a6fe5e1477176ab63b16747518fb6b2ab7db545e5ddd147543bddac4de0c",
+      "bytes": 10314,
+      "imports": [
+        "ICO.MHBellProjectors"
+      ]
+    },
+    "ICO.MHWordDomain": {
+      "path": "vendor/October/ICO/MHWordDomain.lean",
+      "sha256": "d0762e769721834b2f3dccf021418f304186581933a544039f8e5a9abdfe7f94",
+      "bytes": 3857,
+      "imports": [
+        "ICO.MHWordDistinct"
+      ]
+    },
+    "ICO.MHWordDomainTwirl": {
+      "path": "vendor/October/ICO/MHWordDomainTwirl.lean",
+      "sha256": "b2d2ac59186e9e331cd020661352cd3a2f4a9a9ac21c0871b9e4322c601f412f",
+      "bytes": 8551,
+      "imports": [
+        "ICO.MHWordDomain",
+        "ICO.MHWordTwirl"
+      ]
+    },
+    "ICO.MHWordOccupationTurn": {
+      "path": "vendor/October/ICO/MHWordOccupationTurn.lean",
+      "sha256": "0cff8d7a9018bbf4cefcc6e2bbb0b6fedd286485a3a5999d104fe096eea191d5",
+      "bytes": 3667,
+      "imports": [
+        "ICO.MHWordRotation"
+      ]
+    },
+    "ICO.MHWordProfileGram": {
+      "path": "vendor/October/ICO/MHWordProfileGram.lean",
+      "sha256": "be2070c6098a6c45ccc844e11bbc59370d18d703adbba2ce3f3affcb33f8fdb7",
+      "bytes": 2055,
+      "imports": [
+        "ICO.MHWordProfiles"
+      ]
+    },
+    "ICO.MHWordProfiles": {
+      "path": "vendor/October/ICO/MHWordProfiles.lean",
+      "sha256": "d0a894cf5e6be74dd7c602cbc7b3896e105667636c51600c9c4ffb2dd4b5b764",
+      "bytes": 5163,
+      "imports": [
+        "ICO.MHBijectionProfiles",
+        "ICO.MHSymmetric",
+        "ICO.MHWordDistinct"
+      ]
+    },
+    "ICO.MHWordRotation": {
+      "path": "vendor/October/ICO/MHWordRotation.lean",
+      "sha256": "1fb0a97228c8fd8ab87c874d448257e1f6e3fcd51d93f55ef5018d357ec5c5e3",
+      "bytes": 5839,
+      "imports": [
+        "ICO.EqualityTwirl",
+        "ICO.MHRightCovariance",
+        "ICO.MHWordProfileGram"
+      ]
+    },
+    "ICO.MHWordSectorTwirl": {
+      "path": "vendor/October/ICO/MHWordSectorTwirl.lean",
+      "sha256": "245964ce2661839086bd3cff46c9342978f69029b0f41c5ee517575f5e3d7b86",
+      "bytes": 3899,
+      "imports": [
+        "ICO.MHWordDomainTwirl",
+        "ICO.MHWordOccupationTurn"
+      ]
+    },
+    "ICO.MHWordTwirl": {
+      "path": "vendor/October/ICO/MHWordTwirl.lean",
+      "sha256": "0326e809ea31090b56552483ab000209121d79f2aea0d9f41819f168811d8b37",
+      "bytes": 7038,
+      "imports": [
+        "ICO.MHBellEntries",
+        "ICO.MHSpectatorTwirl",
+        "ICO.MHWordRotation"
+      ]
+    },
+    "ICO.MemoryEmbedding": {
+      "path": "vendor/October/ICO/MemoryEmbedding.lean",
+      "sha256": "b1e7e9938877bf53d745055e21511081e58e7bc8877bf385d329c74a11f302c6",
+      "bytes": 7830,
+      "imports": [
+        "ICO.OraclePadding"
+      ]
+    },
+    "ICO.OneQueryTree": {
+      "path": "vendor/October/ICO/OneQueryTree.lean",
+      "sha256": "1d64da6d50e518b5d2bc80d958bf9f6c4abf16803a0889d34c1f34c5d32303df",
+      "bytes": 5723,
+      "imports": [
+        "ICO.InstrumentCompression"
+      ]
+    },
+    "ICO.OracleLift": {
+      "path": "vendor/October/ICO/OracleLift.lean",
+      "sha256": "58717f2db314629eb5997eb271e65894a09a000634c816d2e5596fa7b6d23d64",
+      "bytes": 4011,
+      "imports": [
+        "ICO.AllChannelDilation"
+      ]
+    },
+    "ICO.OraclePadding": {
+      "path": "vendor/October/ICO/OraclePadding.lean",
+      "sha256": "954bafbd3dd1c7600fc20936ef7b15a22df63a6bea97e774c3c0a0b5f462e085",
+      "bytes": 5548,
+      "imports": [
+        "ICO.ClassicalDilation"
+      ]
+    },
+    "ICO.OrderedCircuit": {
+      "path": "vendor/October/ICO/OrderedCircuit.lean",
+      "sha256": "6b79d88a832821a208951f174165a8b9e2ebd580c8b57aa69990bf8d42a1059f",
+      "bytes": 14143,
+      "imports": [
+        "ICO.CircuitOutput"
+      ]
+    },
+    "ICO.PadLabelledCircuit": {
+      "path": "vendor/October/ICO/PadLabelledCircuit.lean",
+      "sha256": "600ebbab8fe60fa07cccf30553c097c6a7b8af78139d593183b92b2d81e50121",
+      "bytes": 4794,
+      "imports": [
+        "ICO.AllChannelPadding",
+        "ICO.AtMostLabelledQueryTree",
+        "ICO.LabelledCircuitComposition"
+      ]
+    },
+    "ICO.PathRecordingSupport": {
+      "path": "vendor/October/ICO/PathRecordingSupport.lean",
+      "sha256": "c85b647546bef57c32a126fc27adfa3b992e4d23428ffe08607b51cdf0eb4b2e",
+      "bytes": 32932,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Powerset",
+        "Mathlib.Data.Real.Sqrt",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.PositiveCoherence": {
+      "path": "vendor/October/ICO/PositiveCoherence.lean",
+      "sha256": "765b29c9da1247c0a0b14feea7526d74c9a79f76f03edbcef58c5b068d3de279",
+      "bytes": 1881,
+      "imports": [
+        "Mathlib.Analysis.Matrix.PosDef",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.PositiveSupport": {
+      "path": "vendor/October/ICO/PositiveSupport.lean",
+      "sha256": "8dd77ccd0d3d57be2716529a72a07f2d7442cdf8f3440fdddee4146ad0ba08a9",
+      "bytes": 5081,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.PrivateQueryStep": {
+      "path": "vendor/October/ICO/PrivateQueryStep.lean",
+      "sha256": "a4822b30669fc999d4ba99fce9798686d54f0eadc7b2b063fad354469eda736c",
+      "bytes": 4283,
+      "imports": [
+        "ICO.LudersDilation",
+        "ICO.ProtocolSchedule",
+        "ICO.RecordingPublicStep"
+      ]
+    },
+    "ICO.ProbabilityConstants": {
+      "path": "vendor/October/ICO/ProbabilityConstants.lean",
+      "sha256": "4edda34113fb40b3fc4b501f27234b34f978fa164dc06adcba04533f9023573d",
+      "bytes": 1602,
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.ProtocolChannel": {
+      "path": "vendor/October/ICO/ProtocolChannel.lean",
+      "sha256": "0d17d7953fa94e06c10749757ffaac1d7a852c734842875bb8901c486e0db8a3",
+      "bytes": 2818,
+      "imports": [
+        "ICO.ProtocolSchedule",
+        "ICO.RecordingDepolarizing"
+      ]
+    },
+    "ICO.ProtocolContinuity": {
+      "path": "vendor/October/ICO/ProtocolContinuity.lean",
+      "sha256": "b5e80b80d9be3b55c22c54052169a5cfb43a403fad179f6cf8b0845a4852789a",
+      "bytes": 1279,
+      "imports": [
+        "ICO.ProtocolLudersTrajectory",
+        "Mathlib.Topology.Instances.Matrix"
+      ]
+    },
+    "ICO.ProtocolControl": {
+      "path": "vendor/October/ICO/ProtocolControl.lean",
+      "sha256": "17235a3deae2348ae1160762fef4bf97dbc529cc52f93dfc9f1b13090f31a84c",
+      "bytes": 5863,
+      "imports": [
+        "ICO.ControlledIsometry",
+        "ICO.OracleLift",
+        "ICO.SequentialIsometry"
+      ]
+    },
+    "ICO.ProtocolHaarOutput": {
+      "path": "vendor/October/ICO/ProtocolHaarOutput.lean",
+      "sha256": "eca9a5acb73e549cbe436083633c89c4d29d17ee0afb3186201406a745de938f",
+      "bytes": 8888,
+      "imports": [
+        "ICO.MHHaarPurifiedMixture",
+        "ICO.ProtocolContinuity",
+        "ICO.ProtocolRecordingBound",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+        "Mathlib.Analysis.CStarAlgebra.Matrix"
+      ]
+    },
+    "ICO.ProtocolLudersTrajectory": {
+      "path": "vendor/October/ICO/ProtocolLudersTrajectory.lean",
+      "sha256": "05158ac70ee272c3642670cce065fb7b899cbfc84a2ab7342c9b731cd9316bc3",
+      "bytes": 3417,
+      "imports": [
+        "ICO.AdaptiveSequentialProtocol",
+        "ICO.PrivateQueryStep",
+        "ICO.RecordingPurifiedProtocol"
+      ]
+    },
+    "ICO.ProtocolRecordingBound": {
+      "path": "vendor/October/ICO/ProtocolRecordingBound.lean",
+      "sha256": "e50b5e55a2b1015e46c32d244554838a17b6b0154fbe1f28c3948ac26bac4bab",
+      "bytes": 4414,
+      "imports": [
+        "ICO.ProtocolChannel",
+        "ICO.ProtocolRecordingTrajectory"
+      ]
+    },
+    "ICO.ProtocolRecordingTrajectory": {
+      "path": "vendor/October/ICO/ProtocolRecordingTrajectory.lean",
+      "sha256": "328e1f1ae07e7f4725862c1835e20ee5ae02a0449f4490dd3766c9f89f22049b",
+      "bytes": 4011,
+      "imports": [
+        "ICO.ProtocolLudersTrajectory",
+        "ICO.RecordingVaryingTranscript"
+      ]
+    },
+    "ICO.ProtocolResponseNorm": {
+      "path": "vendor/October/ICO/ProtocolResponseNorm.lean",
+      "sha256": "74e57a53e1b2db6d3b0bfde02dfbec0202949c8223c0ec611ee6cca65fad36c8",
+      "bytes": 2412,
+      "imports": [
+        "ICO.MHPurifiedResponseNorm",
+        "ICO.ProtocolHaarOutput"
+      ]
+    },
+    "ICO.ProtocolSchedule": {
+      "path": "vendor/October/ICO/ProtocolSchedule.lean",
+      "sha256": "527a2ffdccd1cd66d33c53e76f1330188959f4c24aaa58ab32591f87361cd58f",
+      "bytes": 6633,
+      "imports": [
+        "ICO.ProtocolControl"
+      ]
+    },
+    "ICO.PureHybrid": {
+      "path": "vendor/October/ICO/PureHybrid.lean",
+      "sha256": "c455a73cc3adcace3b13c58ac3f6cf872c908cd820c1e25eba4bd9ed85a0124b",
+      "bytes": 6133,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Tactic",
+        "QIT.States.Geometry.FuchsVdG",
+        "QIT.States.TraceNorm.Variational"
+      ]
+    },
+    "ICO.QubitEmbedding": {
+      "path": "vendor/October/ICO/QubitEmbedding.lean",
+      "sha256": "c0094b358400464d37948d1fb81f61a9e390bb863a1ccefaa9ec5ce593a519de",
+      "bytes": 4917,
+      "imports": [
+        "ICO.PositiveSupport"
+      ]
+    },
+    "ICO.RecordingActiveWrapper": {
+      "path": "vendor/October/ICO/RecordingActiveWrapper.lean",
+      "sha256": "5c499939833d9152c3b0ed0fc359a607c64cbd8ed824fab19d57f41f6b16b4e1",
+      "bytes": 6540,
+      "imports": [
+        "ICO.RecordingProcess",
+        "ICO.RecordingWrapperDistance"
+      ]
+    },
+    "ICO.RecordingAdaptiveDistance": {
+      "path": "vendor/October/ICO/RecordingAdaptiveDistance.lean",
+      "sha256": "64ff57ccb7f74f08b9c7a94dd799d7bfc1e883d15132913e8f1e2817db5d4323",
+      "bytes": 3984,
+      "imports": [
+        "ICO.RecordingDepolarizing",
+        "ICO.RecordingKnownChannel"
+      ]
+    },
+    "ICO.RecordingCombination": {
+      "path": "vendor/October/ICO/RecordingCombination.lean",
+      "sha256": "018625bbab62664163953eaab4837218f346556060d970150a51584424785b02",
+      "bytes": 1693,
+      "imports": [
+        "ICO.PureHybrid",
+        "ICO.RecordingDistance"
+      ]
+    },
+    "ICO.RecordingCopyIdentity": {
+      "path": "vendor/October/ICO/RecordingCopyIdentity.lean",
+      "sha256": "4bf4e9027902cb185fa2a6c4662b4668243dd5df16b9ab823f374db51a63bfde",
+      "bytes": 6350,
+      "imports": [
+        "ICO.RecordingDephasedOracle"
+      ]
+    },
+    "ICO.RecordingDephasedOracle": {
+      "path": "vendor/October/ICO/RecordingDephasedOracle.lean",
+      "sha256": "724883222231f5a16f3b84ef29b7d527d4f4d368116b256e0bc4df7033d7679c",
+      "bytes": 3526,
+      "imports": [
+        "ICO.RecordingMultisetBridge",
+        "ICO.RecordingOracleChannel"
+      ]
+    },
+    "ICO.RecordingDepolarizing": {
+      "path": "vendor/October/ICO/RecordingDepolarizing.lean",
+      "sha256": "817b8a7c3aefa0cfe1c0dced120f706268a9d0e328a31d3ffcb5833b8c8fc314",
+      "bytes": 3653,
+      "imports": [
+        "ICO.RecordingWrapperDistance",
+        "ICO.SwitchExperiment"
+      ]
+    },
+    "ICO.RecordingDistance": {
+      "path": "vendor/October/ICO/RecordingDistance.lean",
+      "sha256": "dc7dd7b89aab69c235ab7f4cf73eb5ecfb1bae4f43cbc7173f104dacbee35d22",
+      "bytes": 14035,
+      "imports": [
+        "ICO.FreshOutputDistance",
+        "QIT.Channels.Diamond",
+        "QIT.Classical.CQState"
+      ]
+    },
+    "ICO.RecordingFreshOutput": {
+      "path": "vendor/October/ICO/RecordingFreshOutput.lean",
+      "sha256": "cef7195a1b9f2535c00891afabefe8450ad9a422d7c8990a5560dd185caff52a",
+      "bytes": 14948,
+      "imports": [
+        "ICO.PathRecordingSupport",
+        "ICO.RecordingDistance",
+        "QIT.Channels.Diamond",
+        "QIT.Classical.CQState"
+      ]
+    },
+    "ICO.RecordingHistory": {
+      "path": "vendor/October/ICO/RecordingHistory.lean",
+      "sha256": "69430591bdd6a29eeea5cc9fc9a6e6297b88d28e55ead804331b78a4f70553a9",
+      "bytes": 3146,
+      "imports": [
+        "ICO.RecordingKnownChannel",
+        "ICO.RecordingPureCorrespondence"
+      ]
+    },
+    "ICO.RecordingKnownChannel": {
+      "path": "vendor/October/ICO/RecordingKnownChannel.lean",
+      "sha256": "8c5f67cc0fe93e9a0050d8e1e6d8d8057831219b34f52545c8c89f4ff5d67791",
+      "bytes": 3940,
+      "imports": [
+        "ICO.RecordingRetainedProcess"
+      ]
+    },
+    "ICO.RecordingKnownOperation": {
+      "path": "vendor/October/ICO/RecordingKnownOperation.lean",
+      "sha256": "3b118e01c70d4cc22980e04a9574e53bc29b41e186f238ea77ab5b9bfab6455a",
+      "bytes": 2798,
+      "imports": [
+        "ICO.RecordingOperatorSupport"
+      ]
+    },
+    "ICO.RecordingMultisetBridge": {
+      "path": "vendor/October/ICO/RecordingMultisetBridge.lean",
+      "sha256": "5c2cbc0d2869676940fe0c329effce0bba20aa33dd3e81ebabf8173cd8d7efd2",
+      "bytes": 7876,
+      "imports": [
+        "ICO.RecordingDistance",
+        "ICO.RecordingOperatorSupport"
+      ]
+    },
+    "ICO.RecordingOperatorSupport": {
+      "path": "vendor/October/ICO/RecordingOperatorSupport.lean",
+      "sha256": "be87425d5b8ceed63277415a1b9eae1bfeda13d8d4fefdbcb80cedf10235f330",
+      "bytes": 14960,
+      "imports": [
+        "ICO.PathRecordingSupport"
+      ]
+    },
+    "ICO.RecordingOracleAlgebra": {
+      "path": "vendor/October/ICO/RecordingOracleAlgebra.lean",
+      "sha256": "6fc552aa94ee24bf2563e1f4fbc6ecb859d900c2329ce9a86720b1723da03134",
+      "bytes": 6972,
+      "imports": [
+        "ICO.RecordingPartialIsometry"
+      ]
+    },
+    "ICO.RecordingOracleChannel": {
+      "path": "vendor/October/ICO/RecordingOracleChannel.lean",
+      "sha256": "a8cbd98b4e451e09737720ec03e4cd804130fde9239cb58c08ad746631faf8b4",
+      "bytes": 3043,
+      "imports": [
+        "ICO.RecordingDistance",
+        "ICO.RecordingOracleAlgebra"
+      ]
+    },
+    "ICO.RecordingPartialIsometry": {
+      "path": "vendor/October/ICO/RecordingPartialIsometry.lean",
+      "sha256": "af39c08e9e19f7f20cdeda969670e40c4da7a7b8267599b8b304f1d0019372e3",
+      "bytes": 10723,
+      "imports": [
+        "ICO.RecordingOperatorSupport"
+      ]
+    },
+    "ICO.RecordingProcess": {
+      "path": "vendor/October/ICO/RecordingProcess.lean",
+      "sha256": "fbbf0b1f492263bda06fda0b2c1474c2f070397af5f74832283b8fe1836f8742",
+      "bytes": 13206,
+      "imports": [
+        "ICO.PureHybrid",
+        "ICO.RecordingKnownOperation",
+        "ICO.RecordingRemovalNorm",
+        "ICO.RecordingSupportCompression"
+      ]
+    },
+    "ICO.RecordingPublicHistory": {
+      "path": "vendor/October/ICO/RecordingPublicHistory.lean",
+      "sha256": "0060a51c11183ad712139e579358eed1ca81a3343c9c2c4cac26ec5969008c03",
+      "bytes": 4753,
+      "imports": [
+        "ICO.RecordingHistory"
+      ]
+    },
+    "ICO.RecordingPublicStep": {
+      "path": "vendor/October/ICO/RecordingPublicStep.lean",
+      "sha256": "65cf50828c1532bf5e147f42d170b662758402f995a09354e277800f1d7ef690",
+      "bytes": 3957,
+      "imports": [
+        "ICO.RecordingPublicHistory"
+      ]
+    },
+    "ICO.RecordingPureCorrespondence": {
+      "path": "vendor/October/ICO/RecordingPureCorrespondence.lean",
+      "sha256": "40b4eff36eead865d5f48e2945322f29f356baf7f57b5cbb2cadb4636332b3c8",
+      "bytes": 6703,
+      "imports": [
+        "ICO.RecordingRetainedProcess",
+        "QIT.Core.Pure"
+      ]
+    },
+    "ICO.RecordingPurifiedProtocol": {
+      "path": "vendor/October/ICO/RecordingPurifiedProtocol.lean",
+      "sha256": "892be00b6bd4a28db2b82ca14dba2daff423fdf91bfe1a109fb6bc3dbe418a63",
+      "bytes": 4975,
+      "imports": [
+        "ICO.RecordingAdaptiveDistance",
+        "ICO.RecordingCombination",
+        "ICO.RecordingPublicStep"
+      ]
+    },
+    "ICO.RecordingRemovalNorm": {
+      "path": "vendor/October/ICO/RecordingRemovalNorm.lean",
+      "sha256": "53978d5fb6e708891a6851a59f734b996366e78d0f74f74e66ce816d6be77144",
+      "bytes": 8648,
+      "imports": [
+        "ICO.RecordingCopyIdentity",
+        "ICO.RecordingOracleAlgebra"
+      ]
+    },
+    "ICO.RecordingRetainedProcess": {
+      "path": "vendor/October/ICO/RecordingRetainedProcess.lean",
+      "sha256": "41e39cc28c9df95087b877ff658f3928c2c41b3e77812136bdb3379a87aa63db",
+      "bytes": 5359,
+      "imports": [
+        "ICO.RecordingActiveWrapper"
+      ]
+    },
+    "ICO.RecordingSupportCompression": {
+      "path": "vendor/October/ICO/RecordingSupportCompression.lean",
+      "sha256": "89983de715014b5129fe366aaab94fbcdf2c6e45879cf54c51d6e35ceba229da",
+      "bytes": 3855,
+      "imports": [
+        "ICO.RecordingCopyIdentity",
+        "ICO.RecordingFreshOutput"
+      ]
+    },
+    "ICO.RecordingTranscript": {
+      "path": "vendor/October/ICO/RecordingTranscript.lean",
+      "sha256": "4cb023ffac06fc773f89bbecddc3ffb4e87e8189069750dc3aa8c95def6af503",
+      "bytes": 5528,
+      "imports": [
+        "ICO.PureHybrid",
+        "ICO.RecordingPurifiedProtocol"
+      ]
+    },
+    "ICO.RecordingVaryingDistance": {
+      "path": "vendor/October/ICO/RecordingVaryingDistance.lean",
+      "sha256": "fbf37c8709faceba0a77d97831e83cd773ac2e064078184aa180b60797763658",
+      "bytes": 4707,
+      "imports": [
+        "ICO.RecordingDepolarizing",
+        "ICO.RecordingKnownChannel"
+      ]
+    },
+    "ICO.RecordingVaryingPurification": {
+      "path": "vendor/October/ICO/RecordingVaryingPurification.lean",
+      "sha256": "f0e705ecfab1726a8fdb2c90950492faa7b3bae6e922f26272a8f9371fbea560",
+      "bytes": 4223,
+      "imports": [
+        "ICO.RecordingPurifiedProtocol",
+        "ICO.RecordingVaryingDistance"
+      ]
+    },
+    "ICO.RecordingVaryingTranscript": {
+      "path": "vendor/October/ICO/RecordingVaryingTranscript.lean",
+      "sha256": "286a0b0aa5f8f6228793fbfc9d5551a275c090db020a911f1a65299eef7d9db9",
+      "bytes": 4481,
+      "imports": [
+        "ICO.RecordingTranscript",
+        "ICO.RecordingVaryingPurification"
+      ]
+    },
+    "ICO.RecordingWrapperDistance": {
+      "path": "vendor/October/ICO/RecordingWrapperDistance.lean",
+      "sha256": "f0775d616b6ebb1d3c6b9989e856a4960b63dc28352b0cdf984800fbfba90462",
+      "bytes": 5867,
+      "imports": [
+        "ICO.RecordingFreshOutput",
+        "ICO.RecordingMultisetBridge",
+        "ICO.RecordingOracleChannel"
+      ]
+    },
+    "ICO.ReverseCompositionGram": {
+      "path": "vendor/October/ICO/ReverseCompositionGram.lean",
+      "sha256": "06df8068b28d4190ba86c1c4ce0f5e06ce832fe12e5de89bb26ee016d64a663d",
+      "bytes": 3809,
+      "imports": [
+        "ICO.CompositionGramAverage"
+      ]
+    },
+    "ICO.ReverseFidelity": {
+      "path": "vendor/October/ICO/ReverseFidelity.lean",
+      "sha256": "e42400114e4e2c6c62c869c062ea22ed497f822c60b3cf6d8ec05e034e9bbb4a",
+      "bytes": 7004,
+      "imports": [
+        "ICO.HaarLink"
+      ]
+    },
+    "ICO.ReverseIntegral": {
+      "path": "vendor/October/ICO/ReverseIntegral.lean",
+      "sha256": "a63978acbcbc58a39ab5ceab512222fc40e0b5708c0f964ffbc55336b9fc56ab",
+      "bytes": 13117,
+      "imports": [
+        "ICO.ReverseFidelity"
+      ]
+    },
+    "ICO.SequentialIsometry": {
+      "path": "vendor/October/ICO/SequentialIsometry.lean",
+      "sha256": "3810b2d89676a6e00916a05221275601d312461738a61952d0fb52f066c5e314",
+      "bytes": 3848,
+      "imports": [
+        "ICO.AllChannelDilation"
+      ]
+    },
+    "ICO.SequentialPureSemantics": {
+      "path": "vendor/October/ICO/SequentialPureSemantics.lean",
+      "sha256": "d21e7b7af5987781a292383f2b450b9c26020ca92ae2162e00e95213f8cd5467",
+      "bytes": 5894,
+      "imports": [
+        "ICO.MHIsometricHybrid",
+        "ICO.SequentialIsometry"
+      ]
+    },
+    "ICO.SwitchExperiment": {
+      "path": "vendor/October/ICO/SwitchExperiment.lean",
+      "sha256": "684e82a372b7996f2b5d6e9eaee0fa56d9d875ae57d03cea7cf7193e5f24db71",
+      "bytes": 6653,
+      "imports": [
+        "ICO.SwitchObservable",
+        "ICO.SwitchSampling",
+        "QIT.Core.POVMProbability",
+        "QIT.Util.BlockMatrix"
+      ]
+    },
+    "ICO.SwitchObservable": {
+      "path": "vendor/October/ICO/SwitchObservable.lean",
+      "sha256": "da950d348e020efafd6b9a9d0b3f2fe11764583150212e81044ea2973dcc8921",
+      "bytes": 16418,
+      "imports": [
+        "Mathlib.Data.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.SwitchSampling": {
+      "path": "vendor/October/ICO/SwitchSampling.lean",
+      "sha256": "f9918d835c482d1ec1f3795769b3f2e9d6fd90b1bf1b2cb6008aecfa6149453c",
+      "bytes": 2677,
+      "imports": [
+        "ICO.SwitchStatistics",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.Probability.ProbabilityMassFunction.Integrals"
+      ]
+    },
+    "ICO.SwitchStatistics": {
+      "path": "vendor/October/ICO/SwitchStatistics.lean",
+      "sha256": "992107c53598f18df47edfe23ff7db16e65aaf2480b36d585441b4f1eddad8d8",
+      "bytes": 5711,
+      "imports": [
+        "ICO.ProbabilityConstants",
+        "Mathlib.Probability.Moments.SubGaussian",
+        "Mathlib.Tactic"
+      ]
+    },
+    "ICO.TreeCoherence": {
+      "path": "vendor/October/ICO/TreeCoherence.lean",
+      "sha256": "c452c208815cc5ac7107edcb07da7bd01eb231eed1fa08808e0edd7c936096f9",
+      "bytes": 10533,
+      "imports": [
+        "ICO.AverageCoherence",
+        "ICO.TwoQueryTree"
+      ]
+    },
+    "ICO.TwoQueryTree": {
+      "path": "vendor/October/ICO/TwoQueryTree.lean",
+      "sha256": "539e9ef1de44657b6988554ed8744cbd6f76942e732af8e98907f35537246b92",
+      "bytes": 6920,
+      "imports": [
+        "ICO.OneQueryTree"
+      ]
+    },
+    "QIT.Channels.Diamond": {
+      "path": "vendor/Lean-QIT/QIT/Channels/Diamond.lean",
+      "sha256": "a77c54d5ddd06170de856ff9433bf6e5940b7e17ab05e7f56850b071a855c2fc",
+      "bytes": 92773,
+      "imports": [
+        "QIT.Classical.Bridge",
+        "QIT.Core.Channel",
+        "QIT.States.TraceNorm.PositivePart",
+        "QIT.States.TraceNorm.Variational",
+        "QIT.Util.BlockMatrix",
+        "QIT.Util.SDP.HermitianPSDTraceDuality"
+      ]
+    },
+    "QIT.Classical.Bridge": {
+      "path": "vendor/Lean-QIT/QIT/Classical/Bridge.lean",
+      "sha256": "a3c60910c6c89dd5aa14e557042a8bcc3a6c27e882349b7c7de47bda799860c5",
+      "bytes": 6335,
+      "imports": [
+        "QIT.Classical.CQState",
+        "QIT.Core.POVMProbability"
+      ]
+    },
+    "QIT.Classical.CQState": {
+      "path": "vendor/Lean-QIT/QIT/Classical/CQState.lean",
+      "sha256": "5dc290a42dbae973c6c0494a6f32f763fbf8576c4968ddb609263245f1aa4f0a",
+      "bytes": 19235,
+      "imports": [
+        "QIT.Classical.Ensemble",
+        "QIT.States.TraceNorm.Distance",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Classical.Ensemble": {
+      "path": "vendor/Lean-QIT/QIT/Classical/Ensemble.lean",
+      "sha256": "e35f7476289ec05eb6f0fcd41788e430f57baf78cdb28e926ad39c4d7a203680",
+      "bytes": 5151,
+      "imports": [
+        "Mathlib.Data.NNReal.Basic",
+        "QIT.Core.State",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Core.Channel": {
+      "path": "vendor/Lean-QIT/QIT/Core/Channel.lean",
+      "sha256": "be43faf284adcc46cc8fc279314e6b5a27b329a67af4b9fad0270fa8cbe17959",
+      "bytes": 16198,
+      "imports": [
+        "QIT.Core.Map",
+        "QIT.Core.Measurement"
+      ]
+    },
+    "QIT.Core.Map": {
+      "path": "vendor/Lean-QIT/QIT/Core/Map.lean",
+      "sha256": "02daf636739c4dffbacc7da4a50de1c8576e3047cb7fac3e401deca8c64cdc25",
+      "bytes": 35338,
+      "imports": [
+        "QIT.Core.State"
+      ]
+    },
+    "QIT.Core.Measurement": {
+      "path": "vendor/Lean-QIT/QIT/Core/Measurement.lean",
+      "sha256": "576868caa157a77fdb8388e00c4be931aa718dbbeb2a66dda7e56c94448a439a",
+      "bytes": 4950,
+      "imports": [
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Core.POVMProbability": {
+      "path": "vendor/Lean-QIT/QIT/Core/POVMProbability.lean",
+      "sha256": "55fec0006b2954097a5b8afc6a31a6ffa47f143473c47ba4d1d78ae85439f08c",
+      "bytes": 5072,
+      "imports": [
+        "Mathlib.Data.Complex.BigOperators",
+        "Mathlib.Data.NNReal.Basic",
+        "QIT.Core.Channel"
+      ]
+    },
+    "QIT.Core.Pure": {
+      "path": "vendor/Lean-QIT/QIT/Core/Pure.lean",
+      "sha256": "49e3e78b1717ac9325afb3b1f5beab719b44e0c6c0a7dc37874fa93f017ea62c",
+      "bytes": 12503,
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Rank",
+        "QIT.Core.State"
+      ]
+    },
+    "QIT.Core.State": {
+      "path": "vendor/Lean-QIT/QIT/Core/State.lean",
+      "sha256": "6e6023c173cf3b68318c487455fb840479343a4674600a336a9da4114c1fa8de",
+      "bytes": 18827,
+      "imports": [
+        "QIT.Core.System",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Core.System": {
+      "path": "vendor/Lean-QIT/QIT/Core/System.lean",
+      "sha256": "55169374565837bd7df7c6bdc5613a4547282f13d5cc5918ebacef9187b66411",
+      "bytes": 2516,
+      "imports": [
+        "Mathlib.Data.Fintype.Prod",
+        "QIT.Init"
+      ]
+    },
+    "QIT.HypothesisTesting.Basic": {
+      "path": "vendor/Lean-QIT/QIT/HypothesisTesting/Basic.lean",
+      "sha256": "ce5d0afe39a1e3fd802ee82038be0568de4a5162ccdf6a685b2e15ab5c3a7705",
+      "bytes": 13584,
+      "imports": [
+        "QIT.Core.POVMProbability",
+        "QIT.States.TraceNorm.PositivePart"
+      ]
+    },
+    "QIT.Init": {
+      "path": "vendor/Lean-QIT/QIT/Init.lean",
+      "sha256": "d65a5b4fb4247095926366557f763dff071a8d966a99860fa6617b73271fbda5",
+      "bytes": 294,
+      "imports": [
+        "Mathlib.Data.Fintype.Basic"
+      ]
+    },
+    "QIT.States.Geometry.Fidelity": {
+      "path": "vendor/Lean-QIT/QIT/States/Geometry/Fidelity.lean",
+      "sha256": "e8fea1f1db872b54f018b17f878b6aeeb95597a829133244ee3e6f9559bd7d18",
+      "bytes": 3315,
+      "imports": [
+        "QIT.States.TraceNorm.Distance"
+      ]
+    },
+    "QIT.States.Geometry.FuchsVdG": {
+      "path": "vendor/Lean-QIT/QIT/States/Geometry/FuchsVdG.lean",
+      "sha256": "e6a632b33bd2669e51130ab93d990486f3b7bdd67ffe7659622565369c92ffaa",
+      "bytes": 19001,
+      "imports": [
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "QIT.States.Geometry.Fidelity",
+        "QIT.States.Purification.PureGeometry",
+        "QIT.States.Purification.Uhlmann",
+        "QIT.States.TraceNorm.Audenaert",
+        "QIT.States.TraceNorm.Distance",
+        "QIT.States.TraceNorm.Spectral"
+      ]
+    },
+    "QIT.States.MaximallyEntangled": {
+      "path": "vendor/Lean-QIT/QIT/States/MaximallyEntangled.lean",
+      "sha256": "a493477e7a65901094939b8624c84242941492dfb0e0a884a893a7428de35419",
+      "bytes": 7349,
+      "imports": [
+        "QIT.Core.Pure",
+        "QIT.States.MaximallyMixed"
+      ]
+    },
+    "QIT.States.MaximallyMixed": {
+      "path": "vendor/Lean-QIT/QIT/States/MaximallyMixed.lean",
+      "sha256": "2b908dc69b49c2a1b292e1408e149a05815295c584a85492ee9550f866a80007",
+      "bytes": 7530,
+      "imports": [
+        "QIT.States.Schatten"
+      ]
+    },
+    "QIT.States.PosSqrt": {
+      "path": "vendor/Lean-QIT/QIT/States/PosSqrt.lean",
+      "sha256": "cead81c84c6736153a7d1f5bcac98c8d58f1090f2cb04ee17393b87456ddee26",
+      "bytes": 1355,
+      "imports": [
+        "QIT.Core.State",
+        "QIT.Util.Matrix.PosSqrt"
+      ]
+    },
+    "QIT.States.Purification.Canonical": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/Canonical.lean",
+      "sha256": "2ddbcda1ce879122b83c8eb7aa0227421fc54a9d9ab11f42853d2c8294caeb53",
+      "bytes": 3238,
+      "imports": [
+        "QIT.Core.Pure",
+        "QIT.States.MaximallyEntangled",
+        "QIT.States.MaximallyMixed",
+        "QIT.States.PosSqrt",
+        "QIT.States.Purification.Equivalence",
+        "QIT.States.Purification.Predicate"
+      ]
+    },
+    "QIT.States.Purification.Equivalence": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/Equivalence.lean",
+      "sha256": "97b437a585e25aab9224e1f25c03a6cfa698aa271a8ed2697970d1a803104062",
+      "bytes": 2350,
+      "imports": [
+        "QIT.States.Purification.Gram",
+        "QIT.States.Purification.GramFactorization"
+      ]
+    },
+    "QIT.States.Purification.Gram": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/Gram.lean",
+      "sha256": "429495b8c3d893f4fa758af0b1d88e1261e390a58eac0db25be699f50880af71",
+      "bytes": 3133,
+      "imports": [
+        "QIT.States.Purification.Predicate"
+      ]
+    },
+    "QIT.States.Purification.GramFactorization": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/GramFactorization.lean",
+      "sha256": "1ec472910c04cc1f7b53a6b309853844083e5ee725c5ccb1cb1d65f1bec2fe0f",
+      "bytes": 4991,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "QIT.States.Purification.ReferenceExtension",
+        "QIT.States.Purification.ReferenceIsometry"
+      ]
+    },
+    "QIT.States.Purification.GramFacts": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/GramFacts.lean",
+      "sha256": "92bf3632bd9501425d3608ce60df7e640e6af68f637fc1669e98f91e34288d4f",
+      "bytes": 3444,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.Adjoint"
+      ]
+    },
+    "QIT.States.Purification.PartialIsometry": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/PartialIsometry.lean",
+      "sha256": "6e5081197775101df276638cca194fd6c595824b16b19ebe5ea499c9c29b582b",
+      "bytes": 6633,
+      "imports": [
+        "QIT.States.Purification.GramFacts"
+      ]
+    },
+    "QIT.States.Purification.Predicate": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/Predicate.lean",
+      "sha256": "260ddef68d1ea573c568585c6d322e2fc5692c4f63822b7d5b4431afa3ba1f03",
+      "bytes": 2596,
+      "imports": [
+        "QIT.Core.Pure"
+      ]
+    },
+    "QIT.States.Purification.PureGeometry": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/PureGeometry.lean",
+      "sha256": "7505f6f6f76cb611cde5b0a39949a38e72d8db77312fe92b43cd9610f4dd2659",
+      "bytes": 8150,
+      "imports": [
+        "QIT.States.Purification.ReferenceUnitary",
+        "QIT.Util.SDP.HermitianPSDTraceDuality"
+      ]
+    },
+    "QIT.States.Purification.ReferenceExtension": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/ReferenceExtension.lean",
+      "sha256": "506c2dc75ac057fc1c97b57943451cfe97b0a388fc28c83020ca3cd5061fc460",
+      "bytes": 6068,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "QIT.States.Purification.PartialIsometry"
+      ]
+    },
+    "QIT.States.Purification.ReferenceIsometry": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/ReferenceIsometry.lean",
+      "sha256": "5615244535ca3adacf3b744df6eb38eaffd3482e6d3e4f8b741b44da546c8fd4",
+      "bytes": 15062,
+      "imports": [
+        "QIT.States.Purification.Predicate"
+      ]
+    },
+    "QIT.States.Purification.ReferenceUnitary": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/ReferenceUnitary.lean",
+      "sha256": "c6a2395fcf25212b7b706a568317e59ac364c5f6afa72a7a317576c3d5135484",
+      "bytes": 3200,
+      "imports": [
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "QIT.States.Purification.ReferenceIsometry"
+      ]
+    },
+    "QIT.States.Purification.Uhlmann": {
+      "path": "vendor/Lean-QIT/QIT/States/Purification/Uhlmann.lean",
+      "sha256": "f07f15350e1e4e1c3d16f67c21a6bc6c6929ac904fbd93260bb0b9cd8e18f606",
+      "bytes": 37885,
+      "imports": [
+        "Mathlib.Data.Fintype.EquivFin",
+        "QIT.Core.Channel",
+        "QIT.States.Geometry.Fidelity",
+        "QIT.States.Purification.Canonical",
+        "QIT.States.Purification.Equivalence",
+        "QIT.States.Purification.ReferenceUnitary",
+        "QIT.States.TraceNorm.Variational"
+      ]
+    },
+    "QIT.States.Schatten": {
+      "path": "vendor/Lean-QIT/QIT/States/Schatten.lean",
+      "sha256": "51c8d157962764e199314c31968c183743be6c4e313aeff6af4927d543e13417",
+      "bytes": 250073,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Pow",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+        "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.LinearAlgebra.Lagrange",
+        "QIT.States.TraceNorm.Distance"
+      ]
+    },
+    "QIT.States.TraceNorm.Audenaert": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/Audenaert.lean",
+      "sha256": "69e24da17c3dee23338a30dedd60a238740a26b8fd1e44bc920be14dee86413e",
+      "bytes": 70607,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Basic",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Matrix.Order",
+        "Mathlib.Analysis.Normed.Group.Continuity",
+        "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.Topology.Algebra.Module.FiniteDimension",
+        "QIT.States.TraceNorm.PositivePartBlock",
+        "QIT.Util.Matrix",
+        "QIT.Util.SDP.HermitianPSDTraceDuality"
+      ]
+    },
+    "QIT.States.TraceNorm.BlockMatrix": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/BlockMatrix.lean",
+      "sha256": "ed084cfa18d82c049e91b29a3abe63845895212689331499d78a3d4237ff5728",
+      "bytes": 2647,
+      "imports": [
+        "QIT.States.TraceNorm.Distance",
+        "QIT.Util.BlockMatrix"
+      ]
+    },
+    "QIT.States.TraceNorm.Distance": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/Distance.lean",
+      "sha256": "5ebc18d36f4bf46a4335ef699ceee4054930f433b161df6833cca91c374716a7",
+      "bytes": 8046,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Classes",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric",
+        "Mathlib.Topology.Instances.Matrix",
+        "QIT.States.PosSqrt"
+      ]
+    },
+    "QIT.States.TraceNorm.PositivePart": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/PositivePart.lean",
+      "sha256": "86b4948af827508c3bc9dc0a9642140ed81250a8beeb12cd1463212aa6b80a5c",
+      "bytes": 26912,
+      "imports": [
+        "QIT.States.TraceNorm.Spectral"
+      ]
+    },
+    "QIT.States.TraceNorm.PositivePartBlock": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/PositivePartBlock.lean",
+      "sha256": "284a365b8fd5e20bfac8bfbe9c2e88ab8837e1d96218213e1466ae81f34193fc",
+      "bytes": 20171,
+      "imports": [
+        "QIT.States.TraceNorm.PositivePart",
+        "QIT.Util.BlockMatrix"
+      ]
+    },
+    "QIT.States.TraceNorm.Spectral": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/Spectral.lean",
+      "sha256": "af8332fa6f78d889aea00c5f8276dbb8246b5237cc08169ca776050bcfd7b948",
+      "bytes": 25495,
+      "imports": [
+        "Mathlib.Algebra.Star.UnitaryStarAlgAut",
+        "Mathlib.Analysis.InnerProductSpace.SingularValues",
+        "Mathlib.Analysis.Matrix.HermitianFunctionalCalculus",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.MeasureTheory.Integral.Average",
+        "QIT.States.TraceNorm.Distance",
+        "QIT.Util.SDP.HermitianPSDTraceDuality"
+      ]
+    },
+    "QIT.States.TraceNorm.Variational": {
+      "path": "vendor/Lean-QIT/QIT/States/TraceNorm/Variational.lean",
+      "sha256": "534b4d624a704c9b0a2a476ac0f50476dcc1baf00ed80574ccb806aed28f038f",
+      "bytes": 46059,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "QIT.States.Purification.GramFactorization",
+        "QIT.States.Purification.ReferenceIsometry",
+        "QIT.States.Purification.ReferenceUnitary",
+        "QIT.States.TraceNorm.BlockMatrix",
+        "QIT.States.TraceNorm.Spectral"
+      ]
+    },
+    "QIT.Symmetry.SymmetricSubspace": {
+      "path": "vendor/Lean-QIT/QIT/Symmetry/SymmetricSubspace.lean",
+      "sha256": "3436cb4a00e211e0ba2675d10c7058e7737c126d5381417e51a474f773956d20",
+      "bytes": 133970,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Group.Action.Defs",
+        "Mathlib.Algebra.Group.End",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Data.Finsupp.Multiset",
+        "Mathlib.Data.Nat.Choose.Multinomial",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.LinearAlgebra.Matrix.Permutation",
+        "Mathlib.Logic.Equiv.Basic",
+        "QIT.Core.Channel",
+        "QIT.Core.Pure",
+        "QIT.Util.TensorPower"
+      ]
+    },
+    "QIT.Symmetry.UnitaryTwirl": {
+      "path": "vendor/Lean-QIT/QIT/Symmetry/UnitaryTwirl.lean",
+      "sha256": "279734b15390a5e0d00b5f4efdfda652b32f72b727d64341013da9f9bbc6317e",
+      "bytes": 210466,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Basic",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.Fourier.ZMod",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.Topology.Algebra.Group.Basic",
+        "Mathlib.Topology.MetricSpace.ProperSpace",
+        "Mathlib.Topology.Sets.Compacts",
+        "QIT.Symmetry.SymmetricSubspace",
+        "QIT.Util.CMatrixCLM"
+      ]
+    },
+    "QIT.Util.BlockMatrix": {
+      "path": "vendor/Lean-QIT/QIT/Util/BlockMatrix.lean",
+      "sha256": "f2f86e377506e371c3b43645d2fa54dad87cde9b9c013878e0c4b20f1c078ae7",
+      "bytes": 29230,
+      "imports": [
+        "Mathlib.Data.Matrix.ColumnRowPartitioned",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Util.CMatrixCLM": {
+      "path": "vendor/Lean-QIT/QIT/Util/CMatrixCLM.lean",
+      "sha256": "75d0b1fd945e89838d2261a8d0a8fbdebabcf9dd31c3adbfbcb045b28fcc8fd2",
+      "bytes": 2966,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Util.Matrix": {
+      "path": "vendor/Lean-QIT/QIT/Util/Matrix.lean",
+      "sha256": "93ccd6025824a1565a7cab0cb027a0732bb9423b3dc314e6bef06b8edd181fcd",
+      "bytes": 19779,
+      "imports": [
+        "Mathlib.Analysis.Matrix.Order",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "QIT.Init"
+      ]
+    },
+    "QIT.Util.Matrix.PosSqrt": {
+      "path": "vendor/Lean-QIT/QIT/Util/Matrix/PosSqrt.lean",
+      "sha256": "a735f8b1fb2d3b40643756796c8c7bb3b999d247029bd02a9343ca8c7fa371e8",
+      "bytes": 14239,
+      "imports": [
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Util.SDP.HermitianPSDTraceDuality": {
+      "path": "vendor/Lean-QIT/QIT/Util/SDP/HermitianPSDTraceDuality.lean",
+      "sha256": "df0881ed7dbe949d9b5e651137bb8c328fdef8cdd0880bacd653bd88637956fb",
+      "bytes": 15757,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.Dual",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.LinearAlgebra.Matrix.FiniteDimensional",
+        "QIT.Core.Pure",
+        "QIT.Util.Matrix.PosSqrt",
+        "QIT.Util.SDP.PSDCone"
+      ]
+    },
+    "QIT.Util.SDP.PSDCone": {
+      "path": "vendor/Lean-QIT/QIT/Util/SDP/PSDCone.lean",
+      "sha256": "fb6be25fadb44c4640239d4f765805bf77678a7bce5ecc010e811ff06d7db054",
+      "bytes": 4509,
+      "imports": [
+        "Mathlib.Analysis.Convex.Cone.Basic",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Analysis.Matrix.Order",
+        "QIT.Util.Matrix"
+      ]
+    },
+    "QIT.Util.TensorPower": {
+      "path": "vendor/Lean-QIT/QIT/Util/TensorPower.lean",
+      "sha256": "f396e7b59fc95fa68bfb8f2fdbb5d1dae48e7e924dbad92897a9f29ce4768a29",
+      "bytes": 2467,
+      "imports": [
+        "Mathlib.Data.Fin.Tuple.Basic",
+        "Mathlib.Logic.Equiv.Basic",
+        "QIT.Core.System"
+      ]
+    }
+  }
+}

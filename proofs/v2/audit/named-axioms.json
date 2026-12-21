@@ -1,0 +1,3232 @@
+{
+  "ICO.BudgetQueryTree.Tree.channel_map_eq_ofKraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ICO.BudgetQueryTree.Tree.twistForm_antisymm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "ICO.BudgetQueryTree.Tree.twistForm_core": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.HM.circuit_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.HM.one_recorded_measurement": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.IsMeasurementMixture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.BHtSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Design.moment3_eq_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Design.quartic_moment_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Design.shadow_mean_eq_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Design.shadow_second_eq_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.DvLow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Coeff.DU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Coeff.DVG": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Coeff.DW": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Coeff.a_second_of_path_score": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.U_centeredTestInstance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.U_centeredTestInstance_coeff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.U_centeredTestInstance_gen": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.U_centeredTestInstance_mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.U_centeredTestInstance_normD_add_normM": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.kernel_eq_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.mark_agreement": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.marked_factors_relabel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.order_slots_relabel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.ordinary_factors_relabel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.output_operator_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.tests_design_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.tests_on_records": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.Unequal.weighted_tests_relabel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.XorGood": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.aStar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.aStar_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.a_second_bound_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.abs_signed_loss": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.abs_star_loss": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.bellXorCorrected_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.bellXorCorrected_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.bellXorFinal_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.bellXorFinal_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.controlXor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.cook": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.corr": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.corrected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.ctrlBotProj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.ctrlPathProj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.design_kernel_eq_weight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.gen_isHermitian": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.hasDerivAt_corr_uFlow2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.ideal_parity_trace": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.isClosed_good": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.joint_operator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.kernel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.kernel_eq_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.lemma17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.lemma17_physical": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.lemma17_physical_xor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.lemma17_records": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.normFirst": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.normSecond": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.normW": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.normW_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.norm_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.norm_bounds_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.norm_set": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.observedLaw_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.observedTest_independent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.recordBase": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.recordDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.recorded_branch": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.sandwich": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.score_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.signed_Msecond": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.signed_loss_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.signed_wrong_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_derivatives_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_design_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_eq_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_integrable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_mem_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_on_records": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_output_rms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.tests_variations_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.weightedScoreBothPt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.weightedScoreBoth_ge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorAStar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorCorrected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorFinal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorGood_tests_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorNormFirst": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorNormSecond": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Full.xorNormW": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Instrument.integral_norm_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Instrument.isometry": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Instrument.law": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Instrument.law_isProbabilityMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.PhysicalOracleLaw17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.bound_relabel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.priorInputs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.short_measurement_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.short_ordinary_factors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Unequal.weights": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Weights.ePair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Weights.jOut": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.Weights.jRef": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.born": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.constants": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.contribution": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.dirK": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.dirK_adjoint_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.effect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.filterInv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.first": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.input_test_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.inputs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.integral_effect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.lemma17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.mark": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.normU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.norm_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.observedLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.observedLaw_unit_vectors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.outcomeLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.outcomeLaw_quartic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.outcomeLaw_shadow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.outcomeLaw_shadow_second": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.physical17_oracleLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.physical17_protocol": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.rFilt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.rawEnv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.rawTests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.recordProtocol17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.regime2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.regime2_from_path17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.regime2_instance_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.regime_high": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.response": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.sampleLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.sampleLaw_isProbabilityMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.sampleLaw_unit_vectors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.second": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.uFilt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.varG": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.varU": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.varV": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.varW": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Haar.weights": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LAppDerivUVAAux.sum_normSq_B_orth_eq_sup_of_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LAppDerivUVAAux.supA_bad_mass_le_exp_of_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LAppDerivUVAAux.supA_mass_sum_of_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LAppDerivUVAAux.supSlotMatrix_iso_of_lt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LAppDerivUVAux.supSlotMatrixB'_iso": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.Mtest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.Mtest_eq_pathProj_mul_dataOp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.abs_wrongMean_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.bellXorCorrected_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.bellXorFinal_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.c0Full": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.c0Full_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.ideal_expect_corr_congr": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.lowCorr": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.lowGen": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.lowGen_eq_pathProj_mul_dataOp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.mean_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.mean_ge_full": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.mean_withControl_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.mixed_corrected_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.normM": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.normM_le_CLemma9": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.pullback_low_unsigned": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.scaled_instance_of_lowTest2_of_pathZero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.sigma_insert_of_pathZero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.signedMean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.signedMean_withControl_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.tagged_pairs_of_path_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.toBackwardData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.toCenteredTestInstance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.w": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.wrongMean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.wrongVector": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.wrong_L2_le_equal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.wrong_integral_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.LowFull.wrong_mass_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.derivU_le_equal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.derivVG_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.highWeightData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.highWeightData_Jout_A_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.highWeightData_Jout_B_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.highWeightData_Ui_A_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.Sampled.highWeightData_Ui_B_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.derivU_h_sq_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.derivU_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.derivU_sq_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.derivVG_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.exists_weighted_design": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.highC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.highCu": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.highWeightData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma10TwoListOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma10_concrete_design": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma10_concrete_score": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma9StatementOn_of_pathZero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma9StatementOn_of_portBound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.lemma9_concrete_BHtSet": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LApp.weighted_tests_equal_budget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.BackwardData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.WeightData.aStar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.branchB2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.haar2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.krausOf_boxB2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.LC.mu1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.OrdTest.otMix_visibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.PBT.portBound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.SupplyCounterexamples.not_sum_normSq_B_orth_eq_sup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.SupplyCounterexamples.not_supA_mass_sum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.SupplyCounterexamples.not_supSlotMatrix_iso": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.CenteredTestInstance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.CenteredTestInstance.le_two_mul_sqrt_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.CenteredTestInstance.mean": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.ErrLEOnFam2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.lemma10": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.lemma10StatementOn_of_twoListOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.lemma11": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.lemma4": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TC.lemma9": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.coin_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.contraction_eq_average_unitaries": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.contraction_sign_realization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.estimate_med2_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.estimate_med2_lower_bound_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.estimate_med_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.estimate_med_lower_bound_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.exact_simulation_of_flaggedFlip": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.exists_uniform_approx": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.exists_uniform_plusError_gt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.exists_uniform_simulationError_gt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.flaggedFlipAt_known_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.flaggedFlipWith_pure_prob_eq_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.flaggedFlip_prob_eq_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.flaggedFlip_zero_satisfiable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.knownV_factorisation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.knownV_factorisation_registers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.known_basis_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.known_basis_test_kraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.no_bounded_circuit_full": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.no_zero_error_full": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.ordinary_lower_bound_kraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.pauliChannel_choi_rank": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.pauli_switch_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.pauli_switch_exact_second": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.plusError_le_of_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.plusError_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.replace_switches": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.replaced_ordinary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.selector_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.selector_isUnitaryMixture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.simulationError_le_of_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.simulationError_lipschitz": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.svd_sign_realization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_calls_accept_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_calls_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_calls_gap_tendsto": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_two_uses_close": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_two_uses_close_dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.TD.switch_two_uses_close_depolarizing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ThreeBatch": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ThreeBatch.channel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ThreeBatch.exists_tree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.PortData.progT": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.PortData.progT_expect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.PortData.retrieval_gram": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.TwoProg.finite_word_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.TwoProg.list_prod_commutator_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.TwoProg.word_factor_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.UBTheoremsAux.equal_batch_param": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.crossP": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.crossX": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.exists_oneA_tree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.exists_tree_oneA": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.expect_Zop_sq_le_sq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.lemma11": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.lemma11_iv": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.norm_Dop_mul_progT_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.norm_expect_Zop_sq_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.norm_postD_mul_postBProj_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneAChannel_oneACircuit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneACircuitChannel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneALam_norm": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_ctrl": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_exact_branch": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_exact_branch_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.oneA_route_one_pt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.one_kronecker_postBProj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.postBProj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.postBProj_mul_postD_mul_postBProj": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.postCalls_finite_word_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.separate_budgets_upper'": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.simulation_upper_bound_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.three_batch_exists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.trace_hermCoord_mul": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.twoProgOf_finite_word_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.twoProgPostCalls": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.UB.twoProgPostCalls_operators": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.AccurateOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.BackwardMixedFullPauliTarget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.BackwardMixedFullPauliTarget.toBackwardMixedTarget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.BackwardMixedTarget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.BackwardMixedTarget.cubic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.BlockSwitchTree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.FamilyIn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.FixedMixedTarget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.FullPauliWitness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.FullPauliWitness.expansions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.HaarL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.LowBellPairsOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.LowFullTaggedPairsOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.LowFullTaggedPairsOn.bell": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.LowFullTaggedPairsOnXor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.MixedPair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.OrdinaryEstimateTarget": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.channel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.estimate_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.gate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.gate_blocks": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.povmLaw_estimates_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.povm_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.route": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PairSwitchTree.toPairLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.ChannelLower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.High": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.Low": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.Lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.channels": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.large": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathSeparate.minimax": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.ExactLowPair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.exact_low_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.keyPad": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowActiveBox_eq_ensemble": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowCoins_exist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowEnsemble": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowK": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowKAvg": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.lowKAvg_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.mixed_low_ensemble": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.moment_cross": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.moment_out": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PathZero.moment_ret": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.PauliCoordinates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ReachableWord": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.RealizesActive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.SamplesControlBit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ThreeBatchAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ThreeBatchAt.feasible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.Zslice_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.accurateOn_mixedPair_of_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.accurateOn_reduceTreeGen_of_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.adaptive_tree_switch_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.adaptive_tree_switch_lower_bound_fresh": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.adaptive_tree_to_queryProcess_acceptProbability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.backward_from_path_tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.backward_mixed_full_pauli": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.backward_mixed_target": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.binaryControlTV": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.binaryControlTV_eq_abs_minus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockEstimationFeasible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockEstimationFeasible.to_tree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitchDistinguishes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitchTree_min_call_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitchTree_switch_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitchTree_switch_lower_bound_fresh": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitchTree_switch_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.blockSwitch_to_pairLaw_prob_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.block_switch_query_cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.boxCalls_le_iff_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.channelError_highReduceTreeAdapt_boxA2_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.channelError_highReduceTreeAdapt_mixA2_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.condAffineSubspace": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.control_bit_sampler_comparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.control_bit_sampler_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.control_bit_sampler_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.convexClosure_mixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.corollary20": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.cubic_error_from_path_tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.dependsOnL2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.diamond_iff_all_references": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.errLEOnFam2_of_highReduceTreeAdapt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.error_eq_of_representatives": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixedBoxA_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixedBoxB_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixedFam_in_mixedPair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixedMembersMixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_basis_visibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_family_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_mixed_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_mixed_lower_bound_padded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_uniform_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fixed_uniform_of_members": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fourier_med": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fourier_med2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.freshBasisLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fresh_basis_visibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fullReturnGenerator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fullReturnRotation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fullReturnRotation_off": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.fullReturnRotation_on": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.full_high_of_signed_loss": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.full_tagged_pairs_on_original_protocol": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highActiveBoxA_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highActiveBoxA_realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highActive_realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highBoxB_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highBoxB_pass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highBoxB_realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highBoxB_sectors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highMark_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.highPolicy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.high_full_pauli_witness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.high_full_reduction_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.high_must_change": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identicalPlusError": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identicalPlusError_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identicalPlusError_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identicalPlusError_le_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identical_all_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.identical_from_path_tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.incoming": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.le_simulationMinimaxError_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lemma16": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lemma16_bell": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lemma16_xor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.liftLowBell_Mlow": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.linProjL2_eq_self_iff_column_representatives": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.linProjL2_eq_starProjection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.linProjL2_opNorm_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowActiveBox_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowActiveBox_realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowActive_realizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowFullTaggedPairsOnXor_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowGo_live_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowPairAlpha": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowPairAlpha_pos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowPairAlpha_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.lowPolicy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.low_full_pauli_witness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.low_full_reduction_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.low_full_reduction_v2_of_eight_mul_le": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.low_must_change": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.low_path_reduction_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.markMap_coreOp_bot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.meanDisturbance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.meanDisturbance_eq_visibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.med2_estimate_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.med_estimate_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.mem_dependsOnL2_iff_ae_dependsOn": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.mem_dependsOnL2_iff_exists_representative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.mixActiveBox_isMixedUnitary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.mixActiveBox_map": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.mixed_from_path_tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.nonzero_pauli_properties": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.one_recorded_measurement_L2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ordinary_estimate_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ordinary_estimate_med2_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.ordinary_estimate_med_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.orthogonal_discarded_remainder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.orthogonal_discarded_remainder_state": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.orthogonal_discarded_remainder_unitary_covariant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pairEstimationFeasible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pairTreeFeasible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pairTrialTree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pairTrialTree_event": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pair_estimate_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.promise_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.proposition21": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.prune_forbidden_queries": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pullback_high_instance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pullback_low_instance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.pullback_low_pauli_full": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.queryProcess_estimate_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.queryProcess_to_pairLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.queryProcess_to_pairLaw_event": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.radial_factorization_integral": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.recost_of_path_lengths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.regime_high_sep_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.regime_low_sep_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.regime_low_sep_from_paths_of_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.restrict_paths_on_promise": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.return_flow_get": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.samplerMinusGap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.selectorChannelGen_congr": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.selector_unified": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.selector_unified_channel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.selector_unified_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separateBudgetErrors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separateBudgetErrors_iff_reachable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separateLarge_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separate_budgets_errLE_mixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separate_budgets_lower_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separate_budgets_lower_mixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separate_budgets_lower_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separate_channels_lower_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.separated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationFeasible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationFeasible_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationMinimaxError": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationMinimaxError_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationMinimaxError_bounds_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_bounds": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_eq_top_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_finite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_half": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_le_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_le_iff_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_le_iff_reachable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_path_attained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationQueryCost_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationWorstCaseError": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulationWorstCaseError_le_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulation_all_channels_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulation_lower_bound_mixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulation_lower_bound_plus_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulation_lower_bound_plus_uniform_of_mixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.simulation_lower_bound_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.sliceCoordMap_isometry": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.small_error_mixed_8n": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.switchTrialTree": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.switchTrialTree_accept": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.switch_eq_of_representatives": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.switch_estimate_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.theorem2_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.theorem4_v2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.threeBatchAt_explicit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneDensity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneLaw_isProbabilityMeasure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneLaw_moments": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneLaw_program": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneLaw_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneMiddleData_eq_middleData": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.traceOneWeight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.tree_to_pairLaw": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.tree_to_pairLaw_estimateWithinProbability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.two_device_adaptive_minima": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.unequal_bound_from_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.unequal_path_response_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.unequal_path_score_loss": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.uniform_from_path_tests": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.wishart_traceOne_clipped_moments": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.wishart_traceOne_clipped_moments_uniform": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.wishart_traceOne_moments_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.V2.wishart_unnormalized_moments_gamma_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.allPlusProbability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.batch": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.batchKraus_complete": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.bellPairInput": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.blockTrialProcess": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.block_minus_dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.block_minus_depolarizing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.block_strength": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.boxCalls": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.coinMixtureKraus_complete": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.coin_mixture_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.exact_simulation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.haar_average_dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.haar_average_dephasing_nonempty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.haar_average_promise": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.hidden_measurement": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.hidden_measurement_fixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.hidden_measurement_haar": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.infidelity_promiseDephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.infidelity_promiseDepolarizing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.isMeasurementMixture_dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.isMeasurementMixture_twirledDephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.kraus_two_decomposition": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.mean_one_sub_med2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.measureControl_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.med2_estimate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.med2_estimate_bundled": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.med2_estimate_calls": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.med2_large_whp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.mixKraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.mixKraus_mem_unitaryGroup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.no_bounded_circuit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ofKraus_coinMixtureKraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ordinary_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ordinary_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.ordinary_test_noise": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.piKraus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.piKraus_complete": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.plusSwitchChannel": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.process_distance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.process_distance_fresh": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.process_fresh_basis": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.promiseDephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.promiseDepolarizing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.qubit_cubic_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.qubits_query_cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.response_x": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.response_y": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.selector_switch": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.separate_budgets_lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.separate_budgets_upper": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.simulationError": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.simulation_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.simulation_lower_bound_plus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.simulation_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_lower_bound_fresh": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_reflection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_reflection_apply": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_reflection_apply_mix": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_test_is_process": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.switch_upper_bound_process": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.three_batch_simulation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.twirledDephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.two_device_blocks": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.two_device_lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.two_device_strength": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.two_device_trials_process": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.two_minusProbability_eq_visibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.visibility_coin_mixture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.visibility_dephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.visibility_depolarizing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.visibility_eq_commutator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.visibility_twirledDephasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Indefinite.zero_call_error": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

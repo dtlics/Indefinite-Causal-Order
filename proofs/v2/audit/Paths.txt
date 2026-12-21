@@ -1,0 +1,446 @@
+CONTROL_IDENTITY target=.zero,.bot rotations=both selectors=mark,first,second weights=sampled,short-list
+SCOPE manuscript_modules=135 manuscript_decls=2243 public_defs=299 reachable_project_decls=14309 reachable_defs=2934 reachable_theorems=11237
+EDGES types=76586 data_values=19034 proof_bodies=121200
+TRANSFER imported_blocked=[Indefinite.LApp.transferWeight, Indefinite.LApp.transNormalizer, Indefinite.LApp.transU, Indefinite.LApp.transJ, Indefinite.LApp.transJPlus, Indefinite.LApp.transURef, Indefinite.LApp.transJRef, Indefinite.LApp.transUOut, Indefinite.LApp.transJOut, Indefinite.LApp.highCu, Indefinite.LApp.highC, Indefinite.LApp.highWeightData]
+UNEQUAL scope=declaration namespaces=Haar.Unequal,Haar.Full.Unequal extra=[Indefinite.LApp.Haar.Full.ofWeight_MW_eq_unequal, Indefinite.LApp.Haar.Full.aStar_eq_unequal, Indefinite.LApp.Haar.Full.normW_bound_unequal, Indefinite.LApp.Haar.regime_high, Indefinite.LApp.Haar.transferred_Tθ_eq_sampled, Indefinite.LApp.Haar.transferred_ET_eq_sampled, Indefinite.LApp.Haar.transition_eq_ET_of_transferred, Indefinite.LApp.highWeightData.congr_simp] declarations=112 protected=2131
+UNEQUAL_PATHS transfer_type_or_data=80 transfer_proof_only=3
+ENDPOINT Indefinite.LApp.Haar.Full.lemma17 unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.lemma17_physical_xor unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.norm_bounds unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.score_ge unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.tests unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.recorded_branch unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.tests_eq_observed unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.joint_operator unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.kernel unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.corr unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.ctrlBotProj unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.ctrlPathProj unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.lemma17_physical unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.observedTest unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.observedTest_independent unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.OutputTest.operator_eq unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.VariationTest.operator_eq unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.OutputTest.path unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.observedLaw unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.integral_observedLaw unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.kernel unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.tests unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.tests -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.tests -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.score_ge unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.Haar.Full.Unequal.tests -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.highWeightData
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds -> Indefinite.LApp.Haar.Full.Unequal.tests -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds -> Indefinite.LApp.Haar.Full.Unequal.tests_mem_closed -> Indefinite.LApp.highWeightData
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed -> Indefinite.LApp.Haar.Full.Unequal.observedTest -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.observedTest unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.observedTest -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.observedTest -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.output_operator_eq unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.tests_on_records unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.recordDensity unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.recordBase unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.tests_on_records unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.observedTest -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.continuous_cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+ENDPOINT Indefinite.LApp.Haar.Full.lemma17_records unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.bellXorCorrected_split unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.aStar_eq unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.weightedScoreBoth_ge unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.norm_bounds_finite unequal=false transfer_direct=false transfer_type_or_data=false transfer_full=false
+ENDPOINT Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite unequal=true transfer_direct=true transfer_type_or_data=true transfer_full=true
+ENDPOINT_DATA_PATH Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite -> Indefinite.LApp.highWeightData
+ENDPOINT_FULL_PATH Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite -> Indefinite.LApp.highWeightData
+HAAR Indefinite.LApp.Haar.Full.lemma17 finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.lemma17_physical_xor finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.norm_bounds finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.score_ge finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.tests finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.recorded_branch finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.tests_eq_observed finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.joint_operator finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.kernel finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.corr finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.ctrlBotProj finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.ctrlPathProj finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.lemma17_physical finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.observedTest finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.observedTest_independent finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.OutputTest.operator_eq finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.VariationTest.operator_eq finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.OutputTest.path finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.observedLaw finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.integral_observedLaw finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.kernel finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.tests finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.score_ge finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.observedTest finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.output_operator_eq finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.tests_on_records finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.recordDensity finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.recordBase finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.Unequal.tests_on_records finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.lemma17_records finite_carrier_type_or_data=false
+HAAR Indefinite.LApp.Haar.Full.bellXorCorrected_split finite_carrier_type_or_data=false
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to Indefinite.LApp.Haar.Full.kernel path=Indefinite.LApp.Haar.Full.tests -> Indefinite.LApp.Haar.Full.kernel
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to Indefinite.LApp.Haar.unitLaw path=Indefinite.LApp.Haar.Full.tests -> Indefinite.LApp.Haar.unitLaw
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to Indefinite.LC.haar path=Indefinite.LApp.Haar.Full.tests -> Indefinite.LApp.Haar.unitLaw -> Indefinite.LC.haar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to QIT.unitaryHaarMeasure path=Indefinite.LApp.Haar.Full.tests -> Indefinite.LApp.Haar.unitLaw -> Indefinite.LC.haar -> QIT.unitaryHaarMeasure
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to MeasureTheory.Measure.pi path=Indefinite.LApp.Haar.Full.tests -> MeasureTheory.Measure.pi
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests to MeasureTheory.integral path=Indefinite.LApp.Haar.Full.tests -> MeasureTheory.integral
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Full.ctrlPathProj path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlPathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Full.ctrlBotProj path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlBotProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Full.sandwich path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.Full.sandwich
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Full.cook path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.inputs path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.rawTests path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.weights path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.rawEnv path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawRef -> Indefinite.LApp.Haar.rawEnv
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.filterInv path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt -> Indefinite.LApp.Haar.filterInv
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.normU path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.normU
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.rFilt path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.dirK path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawRef -> Indefinite.LApp.Haar.rawEnv -> Indefinite.LApp.Haar.rawK -> Indefinite.LApp.Haar.dirK
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.contribution path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt -> Indefinite.LApp.Haar.filterInv -> Indefinite.LApp.Haar.partialSum -> Indefinite.LApp.Haar.contribution
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.mark path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.mark
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.first path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.first
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.second path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.second
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.varW path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varW
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.varU path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varU
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.varV path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varV
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.varG path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varG
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Weights.opU path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varU -> Indefinite.LApp.Haar.Weights.opU
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Weights.opD path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varG -> Indefinite.LApp.Haar.Weights.opD
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Weights.jOut path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.second -> Indefinite.LApp.Haar.Weights.jOut
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Weights.jRef path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.mark -> Indefinite.LApp.Haar.Weights.jRef
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.Weights.ePair path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests -> Indefinite.LApp.Haar.varU -> Indefinite.LApp.Haar.Weights.ePair
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.calibScalar path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.normU -> Indefinite.LApp.calibScalar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.normWeight path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt -> Indefinite.LApp.normWeight
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.shadow path=Indefinite.LApp.Haar.Full.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt -> Indefinite.LApp.Haar.filterInv -> Indefinite.LApp.Haar.partialSum -> Indefinite.LApp.Haar.contribution -> Indefinite.LApp.shadow
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.corr to Indefinite.LC.wtCorrTarget path=Indefinite.LApp.Haar.Full.corr -> Indefinite.LC.wtCorrTarget
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.ctrlPathProj to Indefinite.TC.Sectors.pathProj path=Indefinite.LApp.Haar.Full.ctrlPathProj -> Indefinite.TC.Sectors.pathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.ctrlBotProj to Indefinite.TC.Sectors.pathProj path=Indefinite.LApp.Haar.Full.ctrlBotProj -> Indefinite.TC.Sectors.pathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.kernel path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.kernel
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.aStar path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.aStar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.normW path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.normW
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.normFirst path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.normFirst
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.normSecond path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.normSecond
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.corrected path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.normFirst -> Indefinite.LApp.Haar.Full.corrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.normFirst -> Indefinite.LApp.Haar.Full.corrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.TC.ErrLEOnFam2 path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.TC.ErrLEOnFam2
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.aStar path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.corrected path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar -> Indefinite.LApp.Haar.Full.corrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar -> Indefinite.LApp.Haar.Full.corrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.TC.ErrLEOnFam2 path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.TC.ErrLEOnFam2
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.weightedScoreBoth_ge to Indefinite.LApp.Haar.Full.weightedScoreBothPt path=Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.weightedScoreBoth_ge to Indefinite.LApp.weightedMarkOpFull path=Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt -> Indefinite.LApp.weightedMarkOpFull
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.weightedScoreBoth_ge to Indefinite.LApp.Haar.Full.corrected path=Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt -> Indefinite.LApp.Haar.Full.corrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.aStar_eq to Indefinite.LApp.Haar.Full.weightedScoreBothPt path=Indefinite.LApp.Haar.Full.aStar_eq -> Indefinite.LApp.Haar.Full.weightedScoreBothPt
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.aStar_eq to Indefinite.LApp.Sampled.highWeightData path=Indefinite.LApp.Haar.Full.aStar_eq -> Indefinite.LApp.Sampled.highWeightData
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.aStar_eq to Indefinite.LApp.Haar.Full.ofWeight path=Indefinite.LApp.Haar.Full.aStar_eq -> Indefinite.LApp.Haar.Full.ofWeight
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.normW path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.normW
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.normFirst path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.normFirst
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.normSecond path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.normSecond
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.normFirst -> Indefinite.LApp.Haar.Full.corrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorAStar path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorAStar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorNormW path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormW
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorNormFirst path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormFirst
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorNormSecond path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormSecond
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorCorrected path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormFirst -> Indefinite.LApp.Haar.Full.xorCorrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.controlXor path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormFirst -> Indefinite.LApp.Haar.Full.controlXor
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorDU path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormSecond -> Indefinite.LApp.Haar.Full.xorDU
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorNormFirst -> Indefinite.LApp.Haar.Full.xorCorrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.recordProtocol17 path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.recordProtocol17
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.PhysicalOracleLaw17 path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.PhysicalOracleLaw17
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedTest to Indefinite.LApp.Haar.Full.cook path=Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.Full.cook
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedTest to Indefinite.LApp.Haar.recordedDraws path=Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.recordedDraws
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedTest to Indefinite.LApp.Haar.recordedMask path=Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.recordedMask
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedTest to Indefinite.LApp.Haar.rawTests path=Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawTests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedTest to Indefinite.LApp.Haar.rawOut path=Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.rawOut
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recorded_branch to Indefinite.LApp.Haar.Full.observedTest path=Indefinite.LApp.Haar.Full.recorded_branch -> Indefinite.LApp.Haar.Full.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recorded_branch to Indefinite.LApp.Haar.observe path=Indefinite.LApp.Haar.Full.recorded_branch -> Indefinite.LApp.Haar.observe
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recorded_branch to Indefinite.LApp.Haar.Instrument.density path=Indefinite.LApp.Haar.Full.recorded_branch -> Indefinite.LApp.Haar.Instrument.density
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_eq_observed to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.tests_eq_observed -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_eq_observed to Indefinite.LApp.Haar.Full.observedTest path=Indefinite.LApp.Haar.Full.tests_eq_observed -> Indefinite.LApp.Haar.Full.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_eq_observed to Indefinite.LApp.Haar.observe path=Indefinite.LApp.Haar.Full.tests_eq_observed -> Indefinite.LApp.Haar.observe
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.observedLaw to Indefinite.LApp.Haar.observe path=Indefinite.LApp.Haar.observedLaw -> Indefinite.LApp.Haar.observe
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.observedLaw to Indefinite.LApp.Haar.sampleLaw path=Indefinite.LApp.Haar.observedLaw -> Indefinite.LApp.Haar.sampleLaw
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.observedLaw to Indefinite.LApp.Haar.Instrument.law path=Indefinite.LApp.Haar.observedLaw -> Indefinite.LApp.Haar.sampleLaw -> Indefinite.LApp.Haar.Instrument.law
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.observedLaw to Indefinite.LApp.Haar.rawOut path=Indefinite.LApp.Haar.observedLaw -> Indefinite.LApp.Haar.sampleLaw -> Indefinite.LApp.Haar.rawOut
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.observedLaw to Indefinite.LApp.Haar.unitLaw path=Indefinite.LApp.Haar.observedLaw -> Indefinite.LApp.Haar.sampleLaw -> Indefinite.LApp.Haar.unitLaw
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.OutputTest.path path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.OutputTest.path
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.sampleOut path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.sampleOut
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.sampleRef path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.sampleRef
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Instrument.isometry path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.sampleRef -> Indefinite.LApp.Haar.Instrument.isometry
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.testAction path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.testAction
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.outcomeOperator path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.testAction -> Indefinite.LApp.Haar.outcomeOperator
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.weights path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.rawTests path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.testAction -> Indefinite.LApp.Haar.rawTests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.OutputTest.path to Indefinite.LApp.Haar.Full.ctrlBotProj path=Indefinite.LApp.Haar.Full.OutputTest.path -> Indefinite.LApp.Haar.Full.ctrlBotProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.OutputTest.path to Indefinite.LApp.Haar.Full.ctrlPathProj path=Indefinite.LApp.Haar.Full.OutputTest.path -> Indefinite.LApp.Haar.Full.ctrlPathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordDensity to Indefinite.LApp.Haar.Instrument.density path=Indefinite.LApp.Haar.Full.recordDensity -> Indefinite.LApp.Haar.Instrument.density
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordDensity to Indefinite.LApp.Haar.rawOut path=Indefinite.LApp.Haar.Full.recordDensity -> Indefinite.LApp.Haar.rawOut
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordDensity to Indefinite.LApp.Haar.recordedDraws path=Indefinite.LApp.Haar.Full.recordDensity -> Indefinite.LApp.Haar.recordedDraws
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordDensity to Indefinite.LApp.Haar.recordedMask path=Indefinite.LApp.Haar.Full.recordDensity -> Indefinite.LApp.Haar.recordedMask
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity to Indefinite.LApp.Haar.observedLaw path=Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity -> Indefinite.LApp.Haar.observedLaw
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity to Indefinite.LApp.Haar.Full.recordBase path=Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity -> Indefinite.LApp.Haar.Full.recordBase
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity to Indefinite.LApp.Haar.Full.recordDensity path=Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity -> Indefinite.LApp.Haar.Full.recordDensity
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordBase to Indefinite.LApp.Haar.observe path=Indefinite.LApp.Haar.Full.recordBase -> Indefinite.LApp.Haar.observe
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordBase to MeasureTheory.Measure.pi path=Indefinite.LApp.Haar.Full.recordBase -> MeasureTheory.Measure.pi
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.recordBase to QIT.unitaryHaarMeasure path=Indefinite.LApp.Haar.Full.recordBase -> Indefinite.LApp.Haar.unitLaw -> Indefinite.LC.haar -> QIT.unitaryHaarMeasure
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.observedTest path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.recordBase path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.recordBase
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.tests_on_records to MeasureTheory.integral path=Indefinite.LApp.Haar.Full.tests_on_records -> MeasureTheory.integral
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.Unequal.tests path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.Unequal.observedTest path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.recordBase path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.recordBase
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to MeasureTheory.integral path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> MeasureTheory.integral
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.recordBase path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.recordBase
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.recordDensity path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.recordDensity
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.observedTest path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.tests path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.xorNormW path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.xorNormW
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.xorNormFirst path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.xorNormFirst
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.xorNormSecond path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.xorNormSecond
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.xorAStar path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.xorAStar
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.xorNormFirst -> Indefinite.LApp.Haar.Full.xorCorrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.ctrlBotProj path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlBotProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.ctrlPathProj path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.observedTest -> Indefinite.LApp.Haar.Full.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlPathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.observedLaw path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.observedLaw
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.PhysicalOracleLaw17 path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.PhysicalOracleLaw17
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.xorCorrected path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.xorCorrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.bellXorCorrected path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorCorrected
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.bellXorFinal path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorCorrected -> Indefinite.LApp.Haar.Full.bellXorFinal
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.bellXor path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorCorrected -> Indefinite.LApp.Haar.Full.bellXorFinal -> Indefinite.LApp.Haar.Full.bellXor
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.bellUndo path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorCorrected -> Indefinite.LApp.Haar.Full.bellUndo
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.xorCorrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.kernel path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.cook path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Unequal.weights path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Unequal.priorInputs path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.Haar.Unequal.priorInputs
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.rawTests path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.rawTests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.rawEnv path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.rawRef -> Indefinite.LApp.Haar.rawEnv
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.weights path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.Haar.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.filterInv path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt -> Indefinite.LApp.Haar.filterInv
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.rFilt path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.inputs -> Indefinite.LApp.Haar.rFilt
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.ctrlPathProj path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlPathProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.ctrlBotProj path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Full.sandwich -> Indefinite.LApp.Haar.Full.ctrlBotProj
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.corr path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.normFirst -> Indefinite.LApp.Haar.Full.corrected -> Indefinite.LApp.Haar.Full.corr
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.transferWeight path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.transNormalizer path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.kernel -> Indefinite.LApp.Haar.Full.Unequal.cook -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transNormalizer
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to QIT.unitaryHaarMeasure path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.unitLaw -> Indefinite.LC.haar -> QIT.unitaryHaarMeasure
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to MeasureTheory.Measure.pi path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> MeasureTheory.Measure.pi
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to MeasureTheory.integral path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> MeasureTheory.integral
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed to Indefinite.LApp.Haar.Full.Unequal.tests path=Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed -> Indefinite.LApp.Haar.Full.Unequal.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed to Indefinite.LApp.Haar.Full.Unequal.observedTest path=Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed -> Indefinite.LApp.Haar.Full.Unequal.observedTest
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed to Indefinite.LApp.Haar.observe path=Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed -> Indefinite.LApp.Haar.observe
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.Haar.Full.Unequal.tests path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Full.Unequal.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.Haar.Unequal.weights path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Unequal.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.Haar.testAction path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.testAction
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.transferWeight path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.transNormalizer path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transNormalizer
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.Haar.Full.Unequal.tests path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Full.Unequal.tests
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.Haar.Unequal.weights path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Unequal.weights
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.Haar.testAction path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.testAction
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.transferWeight path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transferWeight
+CONTROL include_proofs=false present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.transNormalizer path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Unequal.weights -> Indefinite.LApp.transNormalizer
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.norm_bounds path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.norm_bounds
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.score_ge path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.score_ge
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.tests_integrable path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.tests_integrable
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Sampled.highWeightData path=Indefinite.LApp.Haar.Full.lemma17 -> Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Sampled.highWeightData
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.aStar_eq path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.ofWeight_MW_eq path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar_eq -> Indefinite.LApp.Haar.Full.ofWeight_MW_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.parity_markTestBoth path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.aStar_eq -> Indefinite.LApp.Haar.Full.parity_markTestBoth
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.weightedScoreBoth_ge path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.weightedScoreBothPt_ge path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt_ge
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt_ge -> Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.ctrl1_mass_eq path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt_ge -> Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error -> Indefinite.LApp.Haar.Full.ctrl1_mass_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.sampled_bot_mass_eq path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge -> Indefinite.LApp.Haar.Full.weightedScoreBothPt_ge -> Indefinite.LApp.Haar.Full.abs_weightedScoreBothPt_sub_weightedScorePt_le_of_error -> Indefinite.LApp.Haar.Full.sampled_bot_mass_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.tests_mem_closed path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.tests_mem_closed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.tests_design_tendsto path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.tests_mem_closed -> Indefinite.LApp.Haar.Full.tests_design_tendsto
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.design_kernel_eq_weight path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.tests_mem_closed -> Indefinite.LApp.Haar.Full.tests_design_tendsto -> Indefinite.LApp.Haar.Full.design_kernel_eq_weight
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Sampled.highWeightData path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Sampled.highWeightData
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.exists_design_approx path=Indefinite.LApp.Haar.Full.score_ge -> Indefinite.LApp.Haar.Full.tests_mem_closed -> Indefinite.LApp.Haar.Full.tests_design_tendsto -> Indefinite.LApp.Haar.exists_design_approx
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.norm_bounds_finite path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.normW_bound path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite -> Indefinite.LApp.Haar.Full.normW_bound
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.ofWeight_output_rms path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite -> Indefinite.LApp.Haar.Full.ofWeight_output_rms
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.ofWeight_derivative_rms path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite -> Indefinite.LApp.Haar.Full.ofWeight_derivative_rms
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.tests_mem_closed path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.tests_mem_closed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.design_kernel_eq_weight path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.tests_mem_closed -> Indefinite.LApp.Haar.Full.tests_design_tendsto -> Indefinite.LApp.Haar.Full.design_kernel_eq_weight
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Sampled.derivU_le_equal path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite -> Indefinite.LApp.Haar.Full.ofWeight_derivative_rms -> Indefinite.LApp.Sampled.derivU_le_equal
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Sampled.derivVG_le path=Indefinite.LApp.Haar.Full.norm_bounds -> Indefinite.LApp.Haar.Full.norm_bounds_finite -> Indefinite.LApp.Haar.Full.ofWeight_derivative_rms -> Indefinite.LApp.Sampled.derivVG_le
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.lemma17 path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.lemma17_physical -> Indefinite.LApp.Haar.Full.lemma17
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.lemma17_physical path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.lemma17_physical
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorGood_tests_iff path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorGood_tests_iff
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorNormSecond_eq path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorGood_tests_iff -> Indefinite.LApp.Haar.Full.xorGood_iff -> Indefinite.LApp.Haar.Full.xorNormSecond_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.xorDU_eq path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorGood_tests_iff -> Indefinite.LApp.Haar.Full.xorGood_iff -> Indefinite.LApp.Haar.Full.xorNormSecond_eq -> Indefinite.LApp.Haar.Full.xorDU_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.controlXor_commute_tests path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorGood_tests_iff -> Indefinite.LApp.Haar.Full.controlXor_commute_tests
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.controlXor_commute_kernel path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.xorGood_tests_iff -> Indefinite.LApp.Haar.Full.controlXor_commute_tests -> Indefinite.LApp.Haar.Full.controlXor_commute_kernel
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.physical17_protocol path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.lemma17_physical -> Indefinite.LApp.Haar.physical17_protocol
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.physical17_oracleLaw path=Indefinite.LApp.Haar.Full.lemma17_physical_xor -> Indefinite.LApp.Haar.Full.lemma17_physical -> Indefinite.LApp.Haar.physical17_protocol -> Indefinite.LApp.Haar.physical17_oracleLaw
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.recorded_branch to Indefinite.LApp.Haar.density_eq_recorded path=Indefinite.LApp.Haar.Full.recorded_branch -> Indefinite.LApp.Haar.density_eq_recorded
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.recorded_branch to Indefinite.LApp.Haar.Full.observedTest_observe path=Indefinite.LApp.Haar.Full.recorded_branch -> Indefinite.LApp.Haar.Full.observedTest_observe
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.observedTest_independent to Indefinite.LApp.Haar.observe_recorded path=Indefinite.LApp.Haar.Full.observedTest_independent -> Indefinite.LApp.Haar.observe_recorded
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.observedTest_independent to Indefinite.LApp.Haar.Full.observedTest_observe path=Indefinite.LApp.Haar.Full.observedTest_independent -> Indefinite.LApp.Haar.Full.observedTest_observe
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.tests_eq_observed to Indefinite.LApp.Haar.Full.kernel_eq_observed path=Indefinite.LApp.Haar.Full.tests_eq_observed -> Indefinite.LApp.Haar.Full.kernel_eq_observed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.tests_eq_observed to Indefinite.LApp.Haar.Full.cook_eq_of_active path=Indefinite.LApp.Haar.Full.tests_eq_observed -> Indefinite.LApp.Haar.Full.kernel_eq_observed -> Indefinite.LApp.Haar.Full.observedTest_observe -> Indefinite.LApp.Haar.Full.cook_eq_of_active
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure to Indefinite.LApp.Haar.sampleLaw_isProbabilityMeasure path=Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure -> Indefinite.LApp.Haar.sampleLaw_isProbabilityMeasure
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.integral_observedLaw to Indefinite.LApp.Haar.integral_sampleLaw path=Indefinite.LApp.Haar.integral_observedLaw -> Indefinite.LApp.Haar.integral_sampleLaw
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.OutputTest.operator_eq path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.OutputTest.operator_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.VariationTest.operator_eq path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.VariationTest.operator_eq
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.OutputTest.joint_operator path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.OutputTest.operator_eq -> Indefinite.LApp.Haar.Full.OutputTest.joint_operator
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.VariationTest.joint_operator path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.VariationTest.operator_eq -> Indefinite.LApp.Haar.Full.VariationTest.joint_operator
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.projected_sandwich path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.OutputTest.operator_eq -> Indefinite.LApp.Haar.Full.OutputTest.joint_operator -> Indefinite.LApp.Haar.projected_sandwich
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.sampleOut_apply path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.OutputTest.operator_eq -> Indefinite.LApp.Haar.Full.OutputTest.joint_operator -> Indefinite.LApp.Haar.sampleOut_apply
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.sampleRef_apply path=Indefinite.LApp.Haar.Full.joint_operator -> Indefinite.LApp.Haar.Full.VariationTest.operator_eq -> Indefinite.LApp.Haar.Full.VariationTest.joint_operator -> Indefinite.LApp.Haar.sampleRef_apply
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.integral_recordBase path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.integral_recordBase
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.tests_eq_observed path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.tests_eq_observed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.tests_on_records to Indefinite.LApp.Haar.Full.observedTest_observe path=Indefinite.LApp.Haar.Full.tests_on_records -> Indefinite.LApp.Haar.Full.observedTest_observe
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.integral_recordBase path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.integral_recordBase
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.tests_eq_observed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.tests_on_records to Indefinite.LApp.Haar.Full.Unequal.observedTest_observe path=Indefinite.LApp.Haar.Full.Unequal.tests_on_records -> Indefinite.LApp.Haar.Full.Unequal.observedTest_observe
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.lemma17_physical_xor path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.lemma17_physical_xor
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.norm_bounds path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.norm_bounds
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.tests_on_records path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.tests_on_records
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.Full.observedLaw_eq_withDensity
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure path=Indefinite.LApp.Haar.Full.lemma17_records -> Indefinite.LApp.Haar.observedLaw_isProbabilityMeasure
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.bellXorFinal_split path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorFinal_split
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.controlXor_apply path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.bellXorFinal_split -> Indefinite.LApp.Haar.Full.controlXor_apply
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.bellXorCorrected_split to Indefinite.LApp.Haar.Full.undo_apply path=Indefinite.LApp.Haar.Full.bellXorCorrected_split -> Indefinite.LApp.Haar.Full.undo_apply
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.score_ge path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds -> Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.tests_mem_closed path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.Haar.Full.Unequal.tests_mem_closed
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.Unequal.design_kernel_eq_weight path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.Haar.Full.Unequal.tests_mem_closed -> Indefinite.LApp.Haar.Full.Unequal.tests_design_tendsto -> Indefinite.LApp.Haar.Full.Unequal.design_kernel_eq_weight
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.weightedScoreBoth_ge path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.Haar.Full.weightedScoreBoth_ge
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.Full.aStar_eq_unequal path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.Haar.Full.aStar_eq_unequal
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.highWeightData path=Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests -> Indefinite.LApp.Haar.Full.Unequal.weighted_tests_integrable -> Indefinite.LApp.Haar.Full.Unequal.score_ge -> Indefinite.LApp.highWeightData
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.output_operator_eq to Indefinite.LApp.Haar.projected_sandwich path=Indefinite.LApp.Haar.Full.Unequal.output_operator_eq -> Indefinite.LApp.Haar.Full.OutputTest.joint_operator -> Indefinite.LApp.Haar.projected_sandwich
+CONTROL include_proofs=true present=true Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq to Indefinite.LApp.Haar.projected_sandwich path=Indefinite.LApp.Haar.Full.Unequal.variation_operator_eq -> Indefinite.LApp.Haar.Full.VariationTest.joint_operator -> Indefinite.LApp.Haar.projected_sandwich
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds_finite to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.kernel to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LC.wtCtrlPathProj path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LC.alignGen path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LC.wtCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LC.alignCorr path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.joint_operator to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.Unequal.kernel path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Full.Unequal.tests path=none
+EXCLUSION include_proofs=false absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.Unequal.weights path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds_finite to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.Unequal.haar_norm_bounds to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.Unequal.norm_bounds_finite to Indefinite.TC.ErrLEOnFam2 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.highWeightData path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.transferWeight path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.transNormalizer path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.highWeightData path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.transferWeight path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.transNormalizer path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.highWeightData path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.transferWeight path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.transNormalizer path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.highWeightData path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.transferWeight path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.transNormalizer path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.highWeightData path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.transferWeight path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.transNormalizer path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.lemma17 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17 to Indefinite.LApp.Haar.Full.Unequal.weighted_tests_explicit path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.lemma17_physical path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_physical_xor to Indefinite.LApp.Haar.lemma17 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.lemma17_physical path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.lemma17_records to Indefinite.LApp.Haar.lemma17 path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.aStar_eq_unequal path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.score_ge to Indefinite.LApp.Haar.Full.ofWeight_MW_eq_unequal path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.normW_bound_unequal path=none
+EXCLUSION include_proofs=true absent=true Indefinite.LApp.Haar.Full.norm_bounds to Indefinite.LApp.Haar.Full.score_ge path=none
+TOTAL transfer_direct=0 transfer_type_or_data=0 public_defs_affected=0 transfer_proof_only=0 finite_carrier_in_haar=0 failed_positive_controls=0 failed_exclusions=0

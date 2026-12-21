@@ -1,0 +1,115 @@
+{
+  "lean": "leanprover/lean4:v4.30.0",
+  "packages": {
+    "mathlib": {
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f"
+    },
+    "plausible": {
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "a456461b368b71d2accd95234832cd9c174b5437"
+    },
+    "LeanSearchClient": {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+    },
+    "importGraph": {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1"
+    },
+    "proofwidgets": {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8"
+    },
+    "aesop": {
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "558915ae105bfd8074e22d597613d1961822adc2"
+    },
+    "Qq": {
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c"
+    },
+    "batteries": {
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "32dc18cde3684679f3c003de608743b57498c56f"
+    },
+    "Cli": {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c"
+    }
+  },
+  "input_configuration_sha256": {
+    "ICO": {
+      "lakefile.toml": "1a64f3587cf25f6d865ce78e4f4d52ab0ed294c49f7cf3b76659711d386bd416",
+      "lake-manifest.json": "63aede4db42296cfefab0c2fef3c9bb96936223b79613e757df01de12c148ef9",
+      "lean-toolchain": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325"
+    },
+    "QIT": {
+      "lakefile.toml": "6bed512f5f7bd3c9a9e6f5180b41a167dbd0d7966aed766dbd2352d226af801d",
+      "lake-manifest.json": "a1d4dcb36940be93fdc9a68ba42c9d353c837b7f4b76e1671fd5a180a9482025",
+      "lean-toolchain": "03352121ca61524623601e8e014251b99d5c03bf2a64faeed078c499affee3ad"
+    }
+  },
+  "ICO": "Original October icoQuantum workspace. The module index records exact file digests.",
+  "QIT": {
+    "url": "https://github.com/QuAIR/Lean-QIT.git",
+    "rev": "c1d59b133b56e3d79efb11ee46a728d290f761f5",
+    "version": "0.1.0",
+    "comparison": "Local CRLF converted to LF for Git blob comparison only. Files in the kit preserve checkout bytes.",
+    "verified_git_blobs": {
+      "CITATION.cff": "44592314ba4c2bf5f254019f8ef58db265ecbeab",
+      "LICENSE": "d31fab919155e334e2a9853f6d7f09c989a8ba2d",
+      "QIT/Channels/Diamond.lean": "06a92095966aa39d9fcc0733730ba83fd949e7e0",
+      "QIT/Classical/Bridge.lean": "bffd6964270707628795d3813ba173b1e7f1a79f",
+      "QIT/Classical/CQState.lean": "3ed4af3b406eaef17dcdd15b3d9f3222df8bd0ac",
+      "QIT/Classical/Ensemble.lean": "510b366c450d9991b9e9c7990af3e7033fb73d2d",
+      "QIT/Core/Channel.lean": "d036efa6888615f8f0997a058939cf6e2d401025",
+      "QIT/Core/Map.lean": "2f3e3af7be8f7287c07049e15c6ab870c2f2eb6e",
+      "QIT/Core/Measurement.lean": "666fb9f6c1e7d1d1dc011c0d7d9f40de660624b3",
+      "QIT/Core/POVMProbability.lean": "2eb4c675db8cca22de907bd59379364ffcf97d1f",
+      "QIT/Core/Pure.lean": "1ad718bed65cc869fad016598076cb31bdd4a43a",
+      "QIT/Core/State.lean": "035121116986b2c05df1ec00c573e6a91b4a83d4",
+      "QIT/Core/System.lean": "009b8c01154ccb69c6252909c0ff72e0bd66243e",
+      "QIT/HypothesisTesting/Basic.lean": "0c7a0e269dfcee782b90378b8bb61a287d797f33",
+      "QIT/Init.lean": "569a270559df083a497a7c12ac607482ab914dce",
+      "QIT/States/Geometry/Fidelity.lean": "ae9058cfaccc2984c92b10b2a14bf1d30203e0ce",
+      "QIT/States/Geometry/FuchsVdG.lean": "2b45c50a16d00fa005d004edee8dc9800d56f0e7",
+      "QIT/States/MaximallyEntangled.lean": "7edda4d265b51f959021489178327b2ef6fed109",
+      "QIT/States/MaximallyMixed.lean": "c6594812c1ff3bc28e5e0db5093a2a56616b2e6c",
+      "QIT/States/PosSqrt.lean": "ffe364b2b3580388967cd89427ea4131b2fa20e8",
+      "QIT/States/Purification/Canonical.lean": "668a21f4aa24d52d5cc94c88ea4bf80dac61231b",
+      "QIT/States/Purification/Equivalence.lean": "ff707f936368911a9331c1cc8c4374a8245142e1",
+      "QIT/States/Purification/Gram.lean": "83e21e0b185eb389beaea1a954593d9d95a7925e",
+      "QIT/States/Purification/GramFactorization.lean": "11faa30d7d4676c4b8aa67d45cba1332ebea8719",
+      "QIT/States/Purification/GramFacts.lean": "cb88d7e26ca5432b5f68c032b2fb90d1e69c75a1",
+      "QIT/States/Purification/PartialIsometry.lean": "31e7b29fc1f3f040d2595596d09631d21c0c8408",
+      "QIT/States/Purification/Predicate.lean": "45490330715bb9883e65f0a3b3994af17ada02b1",
+      "QIT/States/Purification/PureGeometry.lean": "b94490ddaaf4d3ea76e2e0536d77b845f98680e5",
+      "QIT/States/Purification/ReferenceExtension.lean": "806751b710b0e4478a33daeab460c9c2fe98eb18",
+      "QIT/States/Purification/ReferenceIsometry.lean": "3242b6470156b1b0043e51880cb6bbe05d91f292",
+      "QIT/States/Purification/ReferenceUnitary.lean": "6e98a09771202845507d4f37acecb0b9bbbb774b",
+      "QIT/States/Purification/Uhlmann.lean": "cba20f3f7653381d3b30b22c9cc3bb6c6bdb1d43",
+      "QIT/States/Schatten.lean": "a7dcaee35e32adc214640f474e7100bec02ef099",
+      "QIT/States/TraceNorm/Audenaert.lean": "a0846e333a2f8388c284efb4273c79a911cf089b",
+      "QIT/States/TraceNorm/BlockMatrix.lean": "3cbb8f3689df82985969cc77744e67c565f5d39f",
+      "QIT/States/TraceNorm/Distance.lean": "08902d44617526758f9169432a0075d5c8d5c1b4",
+      "QIT/States/TraceNorm/PositivePart.lean": "cd1140bf32c4dca1811a0a6e7727f8883b68b5fd",
+      "QIT/States/TraceNorm/PositivePartBlock.lean": "24b19fc14838817d839c9e8cb0f499f2febc11b4",
+      "QIT/States/TraceNorm/Spectral.lean": "43a33f23a9a9668f6e4b071ec224f1a99a659b9b",
+      "QIT/States/TraceNorm/Variational.lean": "0df7357b736e773a05e02377075322cc4feab797",
+      "QIT/Symmetry/SymmetricSubspace.lean": "11b39b7fd82006ca1d865fb36d61de42364ae3d4",
+      "QIT/Symmetry/UnitaryTwirl.lean": "b0efb5a8c359c03a3f04b73570db8f98581cad5b",
+      "QIT/Util/BlockMatrix.lean": "0ff2a9546bc11bbc634350bfbe52f0921c73f647",
+      "QIT/Util/CMatrixCLM.lean": "eff6c968c3fddc9cda14dabe5eae48679c4a5c5d",
+      "QIT/Util/Matrix.lean": "46fb7fa6422b0f278a1c3a742481c121e2184eb4",
+      "QIT/Util/Matrix/PosSqrt.lean": "769dc62090b786681a8afa9e6e42355f746d1ff9",
+      "QIT/Util/SDP/HermitianPSDTraceDuality.lean": "a4da6b28618a3935f3c28d81d090a91fd4d655e8",
+      "QIT/Util/SDP/PSDCone.lean": "9219c92dc7c790121edb67942e7dc9fa803c2706",
+      "QIT/Util/TensorPower.lean": "2f54c4cffa272cdb7ebece1b4fa8d2cc62edb319",
+      "lake-manifest.json": "286eac77931b428f40985bdf13d1b7e6add2eef1",
+      "lakefile.toml": "ac0c9cba49c75cf77dc672f6732ac9a53412131e",
+      "lean-toolchain": "09420a4874020db2cbdefea92016456577278bf6"
+    }
+  },
+  "license": "The included Lean-QIT modules are unmodified. Their license and citation are in vendor/Lean-QIT."
+}

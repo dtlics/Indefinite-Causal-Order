@@ -1,0 +1,68 @@
+{
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "constants": 38368,
+  "dependencies": {
+    "Alignment": {
+      "endpoints": 19,
+      "excluded": 12,
+      "haar": 13,
+      "required": 86,
+      "script": "c7ce62ab19ae3ed3ff8d0416ae9873aead55d768da58257832c8f168c7ff5dee"
+    },
+    "Lineage": {
+      "excluded": 30,
+      "required": 66,
+      "script": "09bd19f12c97c2dcd0ca31412b012c1a2494b468bc5b340a77bd44376367571e"
+    },
+    "Paths": {
+      "endpoints": 41,
+      "excluded": 99,
+      "haar": 37,
+      "required": 240,
+      "script": "de573fb8219bff514236b09a0a807673eada0b29e6ee5631f313d71afada2d92"
+    }
+  },
+  "environmentNames": 38368,
+  "helperFiles": {
+    "NonVacuous": "75866155fac575c94ffa5f780d6943652cf258822e6f3477b005f22e9a791696",
+    "PathZero": "0ac12099e78bcc95317a918f1fc6cbc1fb777df246d23181e4ca0ce4d75fb574"
+  },
+  "helperReports": {
+    "NonVacuous": {
+      "Indefinite.NonVacuous.fixed_U_realizable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Indefinite.NonVacuous.switchKraus_complete": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PathZero": {
+      "Indefinite.LApp.lemma9_concrete_BHtSet_of_pathZero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "interfaces": 1690,
+  "manuscript": 21,
+  "mappedNames": 522,
+  "matched": 531,
+  "moduleEntries": 38640,
+  "modules": 630,
+  "named": 646,
+  "publicNames": 20295,
+  "publicRows": 20559,
+  "sourceLines": 490248,
+  "theoremEntries": 30930,
+  "theorems": 30658,
+  "violations": 0
+}
