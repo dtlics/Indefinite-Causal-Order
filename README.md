@@ -4,7 +4,11 @@
 
 The quantum switch uses two unknown channels once each in a coherent superposition of their two orders. How many calls does an ordinary adaptive circuit need to reproduce that channel? The answer depends on both the input dimension and the error tolerance.
 
-[All 21 results](proofs/v2/THEOREMS.md) · [Lean index](proofs/v2/Paper.lean) · [Offline explorer](proofs/v2/README.md#offline-explorer) · [Definitions and assumptions](proofs/v2/ALIGNMENT.md) · [Verification](proofs/v2/README.md#verification)
+**[Download v2.0 with proofs, verification data and offline explorer](https://github.com/dtlics/Indefinite-Causal-Order/archive/812bf87bcefa11966d8cf380f76af5164dd4cda5.zip)**
+
+Extract the ZIP and open `artifacts/Quantum-switch-v2.0.html` in a browser to search the results and read their Lean types and proof excerpts. No Lean installation is needed to use the explorer. The [downloads and checksums](https://github.com/dtlics/Indefinite-Causal-Order/tree/812bf87bcefa11966d8cf380f76af5164dd4cda5/artifacts) accompany the [verified source revision](https://github.com/dtlics/Indefinite-Causal-Order/tree/6b5bcb709c5f3ad5ec1a47e662ee9d72aa018808).
+
+[All 21 results](proofs/v2/THEOREMS.md) · [Lean index](proofs/v2/Paper.lean) · [Definitions and assumptions](proofs/v2/ALIGNMENT.md) · [Verification](proofs/v2/README.md#verification)
 
 ## Main results
 
